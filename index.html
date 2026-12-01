@@ -1225,14 +1225,14 @@ const GAME_DATA = {
       actLabel: 'Act I · The Commission',
       actLabelAfter: 'Act II · Three Days in Paris',
       actAfterFlag:  'commission',
-      image:    'art/committee_day.svg',
+      image:    'art/committee_day.jpg',
 
       hotspots: [
-        { id:'to_map_from_committee', label:'Out into Paris', x:0.035, y:0.86, type:'navigation', goto:'paris_map', requires:['commission'] },
+        { id:'to_map_from_committee', label:'Out into Paris', x:0.075, y:0.300, type:'navigation', goto:'paris_map', requires:['commission'] },
 
-        { id:'gendarme_door', label:'The Gendarme', x:0.065, y:0.55, type:'dialogue', kind:'ambiance', noPoi:true,
+        { id:'gendarme_door', label:'The Gendarme', x:0.050, y:0.620, type:'dialogue', kind:'ambiance', noPoi:true,
           content:{ title:'The Gendarme at the Door',
-            desc:"A gendarme of the Convention in a blue coat with red cuffs and a bicorne hat. He has been on his feet all night.",
+            desc:"A gendarme of the Convention in a blue coat with red cuffs and a bicorne hat. He has been at this door all night.",
             lines:[
               "You're the man of law? Go on in, citizen. They've been waiting for you since four.",
               "A word of advice, since you're new here. Drag left and right to look around the room. Anything that catches your eye, click it: people, papers, things on the table. Whatever you learn goes into your dossier.",
@@ -1241,19 +1241,19 @@ const GAME_DATA = {
               "And don't say 'Monsieur' in here. It's 'Citizen' for everyone now. A man who still says 'Monsieur' gets written down."
             ] } },
 
-        { id:'denouncers', label:'The Bench by the Door', x:0.135, y:0.66, type:'object', kind:'ambiance',
+        { id:'denouncers', label:'The Bench by the Door', x:0.180, y:0.620, type:'object', kind:'ambiance',
           content:{ title:'The Bench by the Door',
             text:"A long bench of citizens who have been waiting since before dawn, each with a folded letter in their hands. A baker in a floury apron has written against the baker across the street, who he says is hiding flour. A woman has written against her husband. An old man won't say who his letter is about.\n\nIn Paris this summer, reporting an enemy of the Republic is a citizen's duty. The Committee receives hundreds of letters like these every week, and somebody has to read them all." } },
 
-        { id:'decree_june', label:'The Decree of 2 June', x:0.215, y:0.36, type:'document', kind:'clue',
+        { id:'decree_june', label:'The Decree of 2 June', x:0.160, y:0.330, type:'document', kind:'clue',
           content:{ title:'The Decree of 2 June',
             text:"A printed poster pasted on the panelling, curling at the corners.\n\nDECREE OF THE NATIONAL CONVENTION, 2 JUNE 1793. The following deputies are placed under arrest in their homes... Then twenty-nine names in two columns: Gensonné, Guadet, Brissot, Vergniaud, Pétion, Barbaroux, Buzot, Louvet, and the rest. Two ministers besides.\n\nThat day, armed men from the Paris sections surrounded the Convention with cannon and would not let the deputies leave until they voted the arrests. Marat was there, demanding them. These are the Girondins, the deputies who tried to have him put on trial in April.\n\nSome of them are still under guard in Paris. Others slipped away to Caen, in Normandy, and are calling on France to rise against Paris." } },
 
-        { id:'map_france', label:'The Map of France', x:0.305, y:0.34, type:'object', kind:'clue',
+        { id:'map_france', label:'The Map of France', x:0.700, y:0.300, type:'object', kind:'clue',
           content:{ title:'The Map of France',
             text:"A big map of France's eighty-three departments, stuck with pins. Black pins all along the frontiers, where the armies of Austria, Prussia, Britain, Spain and their allies are pushing in. Red pins inside the country: the Vendée in the west, where peasants have risen for the King and the Church; Lyon, Marseille and Bordeaux, which have thrown out their Jacobins; and Caen, in Normandy, where the deputies who escaped from Paris are raising an army.\n\nSomeone has written in the margin: 'At war with half of Europe, and half of France.'\n\nIt is not an exaggeration. In July 1793 the Republic really might not survive the summer." } },
 
-        { id:'gaspard', label:'Gaspard the Clerk', x:0.385, y:0.50, type:'dialogue', kind:'clue',
+        { id:'gaspard', label:'Gaspard the Clerk', x:0.300, y:0.470, type:'dialogue', kind:'clue',
           content:{ title:'Gaspard the Clerk',
             desc:"An old copying clerk at a high desk, in a powdered wig that went out of fashion five years ago. His cuffs are black with ink.",
             lines:[
@@ -1294,31 +1294,31 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'barbaroux_letter', label:"Barbaroux's Letter", x:0.435, y:0.70, type:'document', kind:'clue', requires:['gaspard_seized'],
+        { id:'barbaroux_letter', label:"Barbaroux's Letter", x:0.400, y:0.720, type:'document', kind:'clue', requires:['gaspard_seized'],
           content:{ title:"Barbaroux's Letter",
             text:"Seized among Lauze de Perret's papers and laid on the table for you by Gaspard.\n\nA short letter from Charles Barbaroux, one of the deputies who escaped to Caen in June, to his friend Lauze de Perret. The bearer, Citizen Corday, is trying to recover some papers for a friend from her convent school, a former nun who needs her pension. Would Lauze de Perret please take her to the Ministry of the Interior and help her? There is also a packet of printed pamphlets for him.\n\nThat is the whole letter." } },
 
-        { id:'knife', label:'The Knife', x:0.475, y:0.72, type:'object', kind:'clue',
+        { id:'knife', label:'The Knife', x:0.470, y:0.735, type:'object', kind:'clue',
           content:{ title:'The Knife',
             text:"In a small wooden box on the green cloth: an ordinary kitchen knife with a black wooden handle, the kind every household in France uses to cut bread and meat. It has been cleaned. Its cheap sheath lies beside it.\n\nThe blade is about as long as your hand, and new. Stamped near the handle is a cutler's mark and the words PALAIS-ROYAL." } },
 
-        { id:'corday_papers', label:'What She Carried', x:0.525, y:0.73, type:'document', kind:'clue',
+        { id:'corday_papers', label:'What She Carried', x:0.530, y:0.710, type:'document', kind:'clue',
           content:{ title:'What She Carried',
             text:"Everything found on the prisoner, listed by the police and laid out in a row:\n\nA passport issued in Caen to Marie-Anne-Charlotte Corday, aged twenty-four.\nSome banknotes and a few coins.\nA thimble and a spool of thread. A little gold watch. A fan.\nHer baptismal certificate.\n\nWhy would anyone carry a baptismal certificate on a trip to Paris? It is the paper that proves who you are." } },
 
-        { id:'address_french', label:'Address to the French', x:0.57, y:0.71, type:'document', kind:'clue',
+        { id:'address_french', label:'Address to the French', x:0.585, y:0.725, type:'document', kind:'clue',
           content:{ title:'Address to the French',
             text:"Several pages, folded small, found pinned inside her dress. At the top: ADDRESS TO THE FRENCH, FRIENDS OF THE LAWS AND OF PEACE.\n\n'How long, O unhappy French, will you take pleasure in trouble and division?'\n\nIt reads like a Girondin pamphlet. The Mountain are 'anarchists' who rule Paris by fear. The deputies arrested in June were the true representatives of the people. The departments are rising, and Paris must be stopped. 'Frenchmen, you know your enemies. Rise up! March!'\n\nThen Marat: she has killed him, she writes, so that France can have peace. 'O France! Your rest depends on the laws being obeyed. I do not break them by killing Marat.'\n\nAt the bottom, one signature." } },
 
-        { id:'commission', label:'Your Commission', x:0.615, y:0.73, type:'document', kind:'clue',
+        { id:'commission', label:'Your Commission', x:0.660, y:0.720, type:'document', kind:'clue',
           content:{ title:'Your Commission',
             text:"A sheet of good paper with the Committee's seal: a woman holding a pike with a red cap on top.\n\nCOMMITTEE OF GENERAL SECURITY OF THE NATIONAL CONVENTION. Paris, 14 July 1793, Year II of the French Republic, One and Indivisible.\n\nCitizen Morel, man of law, is appointed commissioner of inquiry, to discover the conspiracy that armed the hand of the assassin of Marat, and to name her accomplices. All authorities will give him every assistance. He will report to the Committee in writing before the woman Corday goes before the Revolutionary Tribunal, on the morning of the 17th." } },
 
-        { id:'seal', label:'The Seal of the Republic', x:0.53, y:0.20, type:'object', kind:'trivial',
+        { id:'seal', label:'The Seal of the Republic', x:0.525, y:0.190, type:'object', kind:'trivial',
           content:{ title:'The Seal of the Republic',
             text:"Painted large on the wall above the table: the seal of the Republic. A woman stands holding a long pike, and on top of the pike sits a red cap, the cap that freed slaves wore in ancient Rome. She is Liberty.\n\nThe red cap is everywhere this summer: on statues, on letterheads, on the heads of the sans-culottes, the working men of Paris who wear long trousers instead of the knee breeches of the rich." } },
 
-        { id:'maubert', label:'Citizen Maubert', x:0.665, y:0.47, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'maubert', label:'Citizen Maubert', x:0.500, y:0.560, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Citizen Maubert',
             desc:"A deputy of the Convention and a member of the Committee: big, grey-haired, collar open in the heat, a tricolour sash round his middle. His eyes are red. He has not slept.",
             lines:[
@@ -1351,15 +1351,15 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'lilies', label:'The Chiselled Lilies', x:0.70, y:0.14, type:'object', kind:'trivial',
+        { id:'lilies', label:'The Chiselled Lilies', x:0.395, y:0.270, type:'object', kind:'trivial',
           content:{ title:'The Chiselled Lilies',
-            text:"High on the gilded panelling, rough pale scars where somebody has chiselled away the carved lilies, the badge of the kings of France.\n\nThis house belonged to a great noble family. They fled abroad when the Revolution turned dangerous, like thousands of other nobles. The Republic took their houses. The Committee of General Security, which acts as the Convention's police, moved in, and somebody fetched a chisel." } },
+            text:"High on the panelling, among the plaster ornaments, are rough pale patches where somebody has chiselled away the carved lilies, the badge of the kings of France.\n\nThis house belonged to a great noble family. They fled abroad when the Revolution turned dangerous, like thousands of other nobles. The Republic took their houses. The Committee of General Security, which acts as the Convention's police, moved in, and somebody fetched a chisel." } },
 
-        { id:'corday_trunk', label:'Her Trunk', x:0.715, y:0.84, type:'object', kind:'clue', requires:['hostess'],
+        { id:'corday_trunk', label:'Her Trunk', x:0.700, y:0.900, type:'object', kind:'clue', requires:['hostess'],
           content:{ title:'Her Trunk',
             text:"Brought over from the Hôtel de la Providence and searched by the Committee's agents. They have left it open on the floor.\n\nTwo plain dresses. Stockings, a nightcap, a comb. A volume of Plutarch's Lives of famous Greeks and Romans, worn soft from reading. A few coins.\n\nNo letters from anyone. No addresses in Paris. No names. No money beyond what a careful young woman would bring for a week away from home. The agents have written their verdict at the bottom of the inventory, in one word: Nothing." } },
 
-        { id:'fouquier', label:'Fouquier-Tinville', x:0.755, y:0.47, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'fouquier', label:'Fouquier-Tinville', x:0.870, y:0.450, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Antoine Fouquier-Tinville',
             desc:"The Public Accuser of the Revolutionary Tribunal: a thin, dark, careful man in black, with the Tribunal's black-plumed hat under his arm.",
             lines:[
@@ -1377,15 +1377,15 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'brutus', label:'Bust of Brutus', x:0.835, y:0.40, type:'object', kind:'trivial',
+        { id:'brutus', label:'Bust of Brutus', x:0.605, y:0.420, type:'object', kind:'trivial',
           content:{ title:'Bust of Brutus',
             text:"A white marble bust of Brutus, the Roman who drove out the last king of Rome. The Revolution adores him. His bust stands in the Convention, his name is in every speech, and parents are naming their babies Brutus.\n\nCenturies later, another Brutus stabbed Julius Caesar to save the Roman Republic from a man he thought would make himself king. Every schoolchild in France knows both stories." } },
 
-        { id:'window_tuileries', label:'The Fourteenth of July', x:0.92, y:0.36, type:'object', kind:'trivial',
+        { id:'window_tuileries', label:'The Fourteenth of July', x:0.890, y:0.250, type:'object', kind:'trivial',
           content:{ title:'The Fourteenth of July',
             text:"Through the tall window, dawn over the Tuileries garden and the long grey palace beyond it. Kings lived there until last August, when the people of Paris stormed it and the monarchy fell. The Convention put King Louis XVI on trial, and in January he was guillotined. Now the Convention meets in his palace.\n\nToday is the fourteenth of July. Four years ago today, Paris took the Bastille. Last year the whole city danced in the streets on this day. This morning nobody is dancing." } },
 
-        { id:'skip_to_map', label:'Skip to the Map', x:0.95, y:0.10, type:'navigation', goto:'paris_map', dev:true }
+        { id:'skip_to_map', label:'Skip to the Map', x:0.950, y:0.080, type:'navigation', goto:'paris_map', dev:true }
       ],
 
       progression: {
@@ -1400,14 +1400,14 @@ const GAME_DATA = {
       name:     'Paris',
       subtitle: 'From the towers of Notre-Dame',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/paris_map.svg',
+      image:    'art/paris_map.jpg',
 
       hotspots: [
-        { id:'pantheon', label:'The Panthéon', x:0.04, y:0.36, type:'object', kind:'trivial',
+        { id:'pantheon', label:'The Panthéon', x:0.080, y:0.170, type:'object', kind:'trivial',
           content:{ title:'The Panthéon',
             text:"Far off to the left, on its hill, the new dome of Sainte-Geneviève, which the Revolution has turned into the Panthéon: a tomb for the great men of France. Mirabeau, the great speaker of 1789, was buried there in 1791.\n\nIn 1794 Mirabeau will be thrown out, because letters turned up showing he had secretly taken money from the King, and Marat will be carried in to take his place. A few months after that, Marat will be carried out again. Glory moves fast this year." } },
 
-        { id:'cordeliers_church', label:"Marat's Funeral", x:0.105, y:0.56, type:'object', kind:'ambiance', showLabel:true,
+        { id:'cordeliers_church', label:"Marat's Funeral", x:0.240, y:0.500, type:'object', kind:'ambiance', showLabel:true,
           goto:'cordeliers_night', gotoText:'Go to the Funeral at Nightfall',
           gotoNote:"Once night falls, the inquiry in the city is over. Make sure you have seen everything you need first.",
           gotoRequires:['simonne', 'cutler', 'maubert_rostrum', 'jb_hue', 'corday'],
@@ -1421,43 +1421,43 @@ const GAME_DATA = {
           content:{ title:'The Church of the Cordeliers',
             text:"Down in the Left Bank, the old church of the Cordeliers convent, where the Cordeliers Club meets. All day, workmen have been carrying in black cloth and tricolour bunting.\n\nMarat's body will lie in state here on the evening of the 16th, before his funeral. The painter David is arranging everything. All Paris will be there when the bells ring." } },
 
-        { id:'go_marat', label:"Marat's Rooms", x:0.19, y:0.64, type:'navigation', goto:'marat_rooms' },
+        { id:'go_marat', label:"Marat's Rooms", x:0.240, y:0.740, type:'navigation', goto:'marat_rooms' },
 
-        { id:'sections', label:'The Forty-Eight Sections', x:0.265, y:0.74, type:'object', kind:'trivial',
+        { id:'sections', label:'The Forty-Eight Sections', x:0.120, y:0.420, type:'object', kind:'trivial',
           content:{ title:'The Forty-Eight Sections',
             text:"Paris is divided into forty-eight neighbourhoods called sections, each with its own assembly, its own revolutionary committee, and its own battalion of the National Guard. The sections meet in the evenings, in old churches with the saints taken down. Anyone may speak.\n\nWhen the sections march together, as they did on the 2nd of June, the Convention does what they say. Marat lived in the section of the Théâtre-Français. Within weeks it will be renamed the section of Marat." } },
 
-        { id:'go_abbaye', label:'The Abbaye Prison', x:0.33, y:0.50, type:'navigation', goto:'abbaye' },
+        { id:'go_abbaye', label:'The Abbaye Prison', x:0.275, y:0.250, type:'navigation', goto:'abbaye' },
 
-        { id:'bells', label:'The Bells', x:0.36, y:0.90, type:'object', kind:'trivial',
+        { id:'bells', label:'The Bells', x:0.040, y:0.450, type:'object', kind:'trivial',
           content:{ title:'The Bells',
-            text:"Beside you in the tower hangs one of the bells of Notre-Dame. Across Paris, church bells are being taken down and melted into cannon for the armies. Notre-Dame will keep only its great bell, Emmanuel.\n\nWhen the bells of Paris ring all together now, it is not for Mass. It is the tocsin: the alarm that calls the sections into the streets." } },
+            text:"Somewhere above you in this tower hang the bells of Notre-Dame. Across Paris, church bells are being taken down and melted into cannon for the armies. Notre-Dame will keep only its great bell, Emmanuel.\n\nWhen the bells of Paris ring all together now, it is not for Mass. It is the tocsin: the alarm that calls the sections into the streets." } },
 
-        { id:'kings_judah', label:'The Stone Kings', x:0.45, y:0.92, type:'object', kind:'trivial',
+        { id:'kings_judah', label:'The Stone Kings', x:0.200, y:0.920, type:'object', kind:'trivial',
           content:{ title:'The Stone Kings',
             text:"Lean over the parapet and you can see them, below you on the front of the cathedral: a long row of twenty-eight stone kings. They are the kings of Judah from the Bible, but most Parisians think they are kings of France.\n\nIn October a crowd will pull them down and knock off their heads. In 1977, workmen digging under a Paris courtyard will find twenty-one of those heads, buried carefully side by side by someone who could not bear to see them thrown away." } },
 
-        { id:'conciergerie', label:'The Conciergerie', x:0.48, y:0.66, type:'object', kind:'trivial',
+        { id:'conciergerie', label:'The Conciergerie', x:0.450, y:0.350, type:'object', kind:'trivial',
           content:{ title:'The Conciergerie',
             text:"Right below you on the island stand the pointed towers of the old royal palace, now the Palais de Justice. The Revolutionary Tribunal sits there. Underneath it is the Conciergerie, its prison.\n\nOn the 16th Charlotte Corday will be moved there. On the morning of the 17th she will be tried upstairs. Most people who go into the Conciergerie this year will not come out again." } },
 
-        { id:'pont_neuf', label:'The Pont-Neuf', x:0.52, y:0.52, type:'object', kind:'trivial',
+        { id:'pont_neuf', label:'The Pont-Neuf', x:0.600, y:0.480, type:'object', kind:'trivial',
           content:{ title:'The Pont-Neuf',
             text:"Where the river meets the tip of the island, the Pont-Neuf: the 'New Bridge,' which is in fact the oldest bridge in Paris. It is always crowded with hawkers, tooth-pullers, singers and pickpockets.\n\nIn the middle of it stood a bronze statue of King Henri IV on horseback. Last August a crowd pulled it down, and it was melted for cannon. The empty pedestal is still there." } },
 
-        { id:'go_vernon', label:'The Road to Normandy', x:0.56, y:0.27, type:'navigation', goto:'vernon', requires:['post_order'],
+        { id:'go_vernon', label:'The Road to Normandy', x:0.520, y:0.180, type:'navigation', goto:'vernon', requires:['post_order'],
           lockedTitle:'The Road to Normandy',
           lockedText:"Far to the west, beyond the hills, the road runs to Normandy and Caen. It is a hard night's ride to the army's lines near Vernon.\n\nYou would need an order for fresh post horses from the Committee, and a reason to go." },
 
-        { id:'laundry_boats', label:'The Washing Boats', x:0.60, y:0.72, type:'object', kind:'trivial',
+        { id:'laundry_boats', label:'The Washing Boats', x:0.560, y:0.680, type:'object', kind:'trivial',
           content:{ title:'The Washing Boats',
             text:"Long, flat washing boats moored along the Seine, roofed with canvas. Hundreds of laundresses earn their living on them, beating other people's linen clean in the river.\n\nParis drinks this water too. Water carriers fill their buckets a little upstream and sell it door to door." } },
 
-        { id:'go_convention', label:'The Convention', x:0.65, y:0.46, type:'navigation', goto:'convention' },
-        { id:'go_committee', label:'The Committee', x:0.725, y:0.52, type:'navigation', goto:'committee_day' },
-        { id:'go_palais', label:'The Palais-Royal', x:0.83, y:0.48, type:'navigation', goto:'palais_royal' },
+        { id:'go_convention', label:'The Convention', x:0.665, y:0.270, type:'navigation', goto:'convention' },
+        { id:'go_committee', label:'The Committee', x:0.830, y:0.420, type:'navigation', goto:'committee_day' },
+        { id:'go_palais', label:'The Palais-Royal', x:0.955, y:0.470, type:'navigation', goto:'palais_royal' },
 
-        { id:'montmartre', label:'Montmartre', x:0.94, y:0.25, type:'object', kind:'trivial',
+        { id:'montmartre', label:'Montmartre', x:0.860, y:0.150, type:'object', kind:'trivial',
           content:{ title:'Montmartre',
             text:"Away to the north, on its green hill, the windmills of the village of Montmartre turn slowly in the hot wind. They grind flour for the bakers of Paris, when there is wheat to grind.\n\nBefore the year is out the village will be renamed Mont-Marat." } }
       ]
@@ -1468,12 +1468,12 @@ const GAME_DATA = {
       name:     "Marat's Rooms",
       subtitle: 'No. 30, rue des Cordeliers',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/marat_rooms.svg',
+      image:    'art/marat_rooms.jpg',
 
       hotspots: [
-        { id:'back_from_marat', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_marat', label:'Back into Paris', x:0.035, y:0.900, type:'navigation', goto:'paris_map' },
 
-        { id:'portiere', label:'The Doorkeeper', x:0.075, y:0.54, type:'dialogue', kind:'herring',
+        { id:'portiere', label:'The Doorkeeper', x:0.065, y:0.430, type:'dialogue', kind:'herring',
           debunk:"The 'man in grey' was the water carrier, who climbed those stairs with water for the bath every morning. After a famous crime, witnesses often remember ordinary things as sinister ones, once they know what happened later.",
           content:{ title:'The Doorkeeper',
             desc:"The doorkeeper of number 30, a sharp-eyed woman who sees everyone who comes up these stairs, and wants you to know it.",
@@ -1483,7 +1483,7 @@ const GAME_DATA = {
               "You find the man in grey, citizen, and you'll find who sent her."
             ] } },
 
-        { id:'water_carrier', label:'The Water Carrier', x:0.145, y:0.54, type:'dialogue', kind:'clue', requires:['portiere'],
+        { id:'water_carrier', label:'The Water Carrier', x:0.165, y:0.450, type:'dialogue', kind:'clue', requires:['portiere'],
           content:{ title:'The Water Carrier',
             desc:"A broad, quiet man from the Auvergne in a grey coat, with a wooden yoke and two buckets. He has carried water to this house for six years.",
             lines:[
@@ -1492,11 +1492,11 @@ const GAME_DATA = {
               "He was a good customer, Marat. Paid on the nail, which is more than I can say for some."
             ] } },
 
-        { id:'newspaper', label:'The Newspaper', x:0.205, y:0.80, type:'object', kind:'trivial',
+        { id:'newspaper', label:'The Newspaper', x:0.265, y:0.680, type:'object', kind:'trivial',
           content:{ title:'The Newspaper',
             text:"Bales of the latest issue, tied with string, waiting for the post. Marat started his paper, The Friend of the People, in 1789, and kept writing it through poverty, illness, and months of hiding from the police in cellars. It has a new name now, but everybody still calls him by the old one.\n\nA paper like this is set in type by hand, one letter at a time, printed on a hand press, folded by people like Laurent, and cried in the streets by sellers. Marat wrote for the poor of Paris, against grain hoarders, crooked army suppliers, and generals who changed sides. They loved him for it." } },
 
-        { id:'laurent_bas', label:'Laurent Bas', x:0.245, y:0.50, type:'dialogue', kind:'clue',
+        { id:'laurent_bas', label:'Laurent Bas', x:0.315, y:0.400, type:'dialogue', kind:'clue',
           content:{ title:'Laurent Bas',
             desc:"A young man in shirtsleeves who folds Marat's newspapers for the post. His hand is bandaged and he cannot keep it still.",
             lines:[
@@ -1505,11 +1505,11 @@ const GAME_DATA = {
               "Here's what I keep thinking about. She didn't run. The door was open, the stairs were right there, and she didn't even try. She stood by the window like a person who's finished a job of work."
             ] } },
 
-        { id:'chair', label:'The Broken Chair', x:0.30, y:0.84, type:'object', kind:'ambiance',
+        { id:'chair', label:'The Broken Chair', x:0.380, y:0.800, type:'object', kind:'ambiance',
           content:{ title:'The Broken Chair',
             text:"A plain rush-seated chair on its side, one leg cracked through. Laurent Bas knocked her down with it. Nobody has thought to pick it up." } },
 
-        { id:'simonne', label:'Simonne Évrard', x:0.355, y:0.49, type:'dialogue', kind:'clue',
+        { id:'simonne', label:'Simonne Évrard', x:0.415, y:0.420, type:'dialogue', kind:'clue',
           content:{ title:'Simonne Évrard',
             desc:"Marat's companion for three years. He declared her his wife privately, 'before the Supreme Being,' and the neighbours call her Citizeness Marat. She is twenty-nine, in black, and perfectly upright.",
             lines:[
@@ -1535,35 +1535,35 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'last_list', label:"Marat's Last List", x:0.47, y:0.60, type:'document', kind:'clue',
+        { id:'last_list', label:"Marat's Last List", x:0.565, y:0.620, type:'document', kind:'clue',
           content:{ title:"Marat's Last List",
             text:"A sheet of paper on the plank across the bath, in Marat's hurried hand, a little stained by water. A list of names:\n\nBarbaroux. Pétion. Buzot. Louvet. Guadet. Gorsas...\n\nThe deputies in Caen. She sat beside the bath and told them to him one by one, and he wrote them down. By her own account, when he had finished he said: 'Good. In a few days I will have them all guillotined in Paris.'\n\nThat was when she took out the knife.\n\nThe last thing Marat ever did was write down a list of names." } },
 
-        { id:'bath', label:'The Bath', x:0.50, y:0.72, type:'object', kind:'clue',
+        { id:'bath', label:'The Bath', x:0.510, y:0.800, type:'object', kind:'clue',
           content:{ title:'The Bath',
             text:"A copper bath shaped like a big slipper, so that a man can sit in it with only his head and shoulders showing. It has been emptied and scrubbed, and a sheet laid over it. A plank rests across the top as a desk.\n\nMarat had a skin disease that itched and burned all over his body, and the only relief was a medicinal bath. So he spent hours in it every day, with a cloth soaked in vinegar wrapped round his head. He wrote his newspaper in it, and received visitors in it.\n\nThat is where he was when she came in. He was writing. She sat on a stool beside the bath and told him about Caen." } },
 
-        { id:'corday_note', label:'Her Note', x:0.565, y:0.70, type:'document', kind:'clue',
+        { id:'corday_note', label:'Her Note', x:0.660, y:0.750, type:'document', kind:'clue',
           content:{ title:'Her Note',
             text:"On the wooden crate beside the bath, the note she sent up that morning to get in:\n\n'Citizen, I have arrived from Caen. Your love for your country makes me think you will want to know about the unhappy events in that part of the Republic. I will put you in a position to do France a great service.'\n\nShe carried a second note too, found on her later, saying that being so unhappy gave her the right to his kindness.\n\nMarat spent his life listening to informers. His newspaper begged readers every day to bring him the names of traitors." } },
 
-        { id:'heads_issue', label:'An Old Issue', x:0.635, y:0.36, type:'document', kind:'clue',
+        { id:'heads_issue', label:'An Old Issue', x:0.665, y:0.360, type:'document', kind:'clue',
           content:{ title:'An Old Issue of His Paper',
             text:"On a shelf, piles of old numbers of The Friend of the People, kept for reference. One from July 1790 is marked in the margin.\n\nIn it Marat wrote that if five or six hundred heads had been cut off a year earlier, the Revolution would now be safe and happy. In later issues the number grew. He asked for thousands, then tens of thousands.\n\nPeople who loved Marat said he only wrote that way to frighten the Revolution's enemies. People who hated him read every word as a promise.\n\nCharlotte Corday read his newspaper in Caen." } },
 
-        { id:'september_circular', label:'The September Letter', x:0.69, y:0.50, type:'document', kind:'clue',
+        { id:'september_circular', label:'The September Letter', x:0.795, y:0.300, type:'document', kind:'clue',
           content:{ title:'The September Letter',
             text:"Pinned above the writing desk, a printed letter Marat was proud of.\n\nIn September 1792, as Prussian armies marched toward Paris, crowds broke into the city's prisons and killed more than a thousand prisoners in four days: priests, soldiers, thieves, and some women and boys.\n\nWhile it was still going on, the surveillance committee of the Paris Commune, with Marat among its members, sent this letter to the towns of France. It called the killings an act of justice, and urged the rest of the country to do the same.\n\nFor many people in France, the September massacres were the moment the Revolution turned into something frightening. Many of them blamed one man above all." } },
 
-        { id:'science', label:'Marat the Scientist', x:0.745, y:0.33, type:'object', kind:'trivial',
+        { id:'science', label:'Marat the Scientist', x:0.762, y:0.480, type:'object', kind:'trivial',
           content:{ title:'Marat the Scientist',
             text:"A shelf of books and brass instruments: a prism, a lens, a small electrical machine. Before the Revolution Marat was a doctor, and he wrote books about fire, light and electricity. He badly wanted to be elected to the Academy of Sciences. The scientists there turned him down.\n\nHe never forgave them, least of all the great chemist Antoine Lavoisier, whom he attacked in print. Lavoisier also worked as a royal tax collector. In May 1794 he will be guillotined." } },
 
-        { id:'window_crowd', label:'The Street Below', x:0.81, y:0.36, type:'object', kind:'trivial',
+        { id:'window_crowd', label:'The Street Below', x:0.920, y:0.420, type:'object', kind:'trivial',
           content:{ title:'The Street Below',
             text:"Down in the rue des Cordeliers, a crowd that has not gone home all night. Women weeping. A man in a red cap swearing that Caen will burn for this. A boy selling Marat's last issue at double the price.\n\nThis is the quarter of printers, booksellers and surgeons. The School of Surgery is right across the street. The Cordeliers Club meets in the old convent church round the corner, and Danton lives just up the road." } },
 
-        { id:'commissioner', label:'The Police Commissioner', x:0.875, y:0.50, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'commissioner', label:'The Police Commissioner', x:0.880, y:0.550, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'The Police Commissioner',
             desc:"The police commissioner of the section, still in last night's clothes, finishing his report at Marat's dining table.",
             lines:[
@@ -1580,11 +1580,11 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'twenty_five_sous', label:'Twenty-Five Sous', x:0.86, y:0.74, type:'object', kind:'trivial',
+        { id:'twenty_five_sous', label:'Twenty-Five Sous', x:0.860, y:0.780, type:'object', kind:'trivial',
           content:{ title:'Twenty-Five Sous',
             text:"On the table, Simonne has laid out all the money that was found in the flat: a single paper banknote worth twenty-five sous. That is about the price of a few loaves of bread.\n\nMarat had plenty of enemies who called him bloodthirsty and mad. Nobody could ever show that he was rich. Whatever else he was, he died poor." } },
 
-        { id:'police_report', label:'The Police Report', x:0.925, y:0.73, type:'document', kind:'clue',
+        { id:'police_report', label:'The Police Report', x:0.915, y:0.740, type:'document', kind:'clue',
           content:{ title:'The Police Report',
             text:"The commissioner's report of the arrest, written that night.\n\n'Asked if she had any accomplices: replied that she had none, and that she alone had made the plan.'\n\n'Asked how long she had had this plan: replied, since the 31st of May, when the representatives of the people were arrested.'\n\n'Asked whether anyone had advised her to do it: replied that nobody had, and that she was quite capable of having her own ideas.'" } }
       ]
@@ -1595,16 +1595,16 @@ const GAME_DATA = {
       name:     'The Palais-Royal',
       subtitle: 'Now the Palais-Égalité',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/palais_royal.svg',
+      image:    'art/palais_royal.jpg',
 
       hotspots: [
-        { id:'back_from_palais', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_palais', label:'Back into Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'cafe_foy', label:'The Café de Foy', x:0.075, y:0.38, type:'object', kind:'trivial',
+        { id:'cafe_foy', label:'The Café de Foy', x:0.068, y:0.330, type:'object', kind:'trivial',
           content:{ title:'The Café de Foy',
             text:"On 12 July 1789, two days before the Bastille fell, a young journalist named Camille Desmoulins jumped up on a table outside this café and called Paris to arms. The crowd pulled leaves off the chestnut trees and wore them as badges.\n\nGreen was soon dropped, because it turned out to be the colour of the King's brother. Paris chose red and blue, the colours of the city, with the white of the King between them. That is the tricolour." } },
 
-        { id:'pamphleteer', label:'The Pamphlet Seller', x:0.15, y:0.54, type:'dialogue', kind:'herring',
+        { id:'pamphleteer', label:'The Pamphlet Seller', x:0.235, y:0.600, type:'dialogue', kind:'herring',
           debunk:"William Pitt, the British prime minister, and the Austrian general Coburg were blamed for almost everything that went wrong in Paris in 1793. No evidence ever connected Corday to British money. Her own words, pinned inside her dress, said the opposite. Pamphlets like this one were written overnight by people who had never met her.",
           content:{ title:'The Pamphlet Seller',
             desc:"A shabby young man with an armful of fresh pamphlets, the ink still smudging his fingers.",
@@ -1614,7 +1614,7 @@ const GAME_DATA = {
               "Everyone knows the English are behind everything. The English and the Austrians. Pitt and Coburg! It stands to reason."
             ] } },
 
-        { id:'nanette', label:'Nanette', x:0.215, y:0.62, type:'dialogue', kind:'ambiance',
+        { id:'nanette', label:'Nanette', x:0.275, y:0.690, type:'dialogue', kind:'ambiance',
           content:{ title:'Nanette',
             desc:"A barefoot girl of twelve with a bag of newspapers, who shouts the headlines louder than any of the grown men.",
             lines:[
@@ -1624,11 +1624,11 @@ const GAME_DATA = {
               "Are they going to kill her? Everybody says they are."
             ] } },
 
-        { id:'prints', label:'Portraits of Marat', x:0.29, y:0.42, type:'object', kind:'trivial',
+        { id:'prints', label:'Portraits of Marat', x:0.300, y:0.570, type:'object', kind:'trivial',
           content:{ title:'Portraits of Marat',
             text:"The printsellers already have Marat's portrait in their windows, the ink still damp: Marat in his headscarf, Marat with his pen, Marat with a halo of light round his head. Underneath, in big letters: THE FRIEND OF THE PEOPLE.\n\nHe has been dead less than a day. The cult has already begun." } },
 
-        { id:'cutler', label:'Citizen Pujol, Cutler', x:0.375, y:0.52, type:'dialogue', kind:'clue',
+        { id:'cutler', label:'Citizen Pujol, Cutler', x:0.385, y:0.640, type:'dialogue', kind:'clue',
           content:{ title:'Citizen Pujol, Cutler',
             desc:"A nervous cutler in a leather apron, in the doorway of his little shop under the arcade. He has been questioned twice already.",
             lines:[
@@ -1638,17 +1638,17 @@ const GAME_DATA = {
               "I sell a dozen of those a week, citizen. How was I to know? Am I to ask every customer who they're planning to stab?"
             ] } },
 
-        { id:'cannon', label:'The Noon Cannon', x:0.465, y:0.66, type:'object', kind:'trivial',
+        { id:'cannon', label:'The Noon Cannon', x:0.515, y:0.700, type:'object', kind:'trivial',
           content:{ title:'The Noon Cannon',
             text:"In the middle of the garden, on a stone pedestal, sits a tiny bronze cannon with a magnifying glass on a bracket above it. At noon on a sunny day the sun shines through the glass onto the fuse, and the cannon fires itself. Parisians set their watches by it." } },
 
-        { id:'egalite', label:'Philippe Égalité', x:0.50, y:0.15, type:'object', kind:'trivial',
+        { id:'egalite', label:'Philippe Égalité', x:0.545, y:0.320, type:'object', kind:'trivial',
           content:{ title:'Philippe Égalité',
             text:"The palace above the arcades belongs to the Duke of Orléans, the King's own cousin. In 1792 he gave up his title, called himself Philippe Égalité, 'Equality,' and was elected to the Convention. In January he voted for his cousin's death.\n\nIt did not save him. Since April he has been in prison in Marseille, because his son went over to the enemy. In November he will be guillotined." } },
 
-        { id:'agathe', label:'Agathe Ribault', x:0.555, y:0.52, type:'dialogue', kind:'clue',
+        { id:'agathe', label:'Agathe Ribault', x:0.635, y:0.700, type:'dialogue', kind:'clue',
           content:{ title:'Agathe Ribault',
-            desc:"The wife of Ribault the printer, whom you defended last winter. She is at the jeweller's window with a bundle of silver spoons, and she looks as if she has not slept.",
+            desc:"The wife of Ribault the printer, whom you defended last winter. She is at the money-changer's window with a bundle of silver spoons, and she looks as if she has not slept.",
             lines:[
               "Citizen Morel. I'm selling the spoons. Don't look like that. They were my mother's, and she'd understand.",
               "Since the spring nobody will give my husband work. In March a crowd came and broke his presses with hammers. They do that now, to anyone who printed for the Girondins.",
@@ -1664,15 +1664,15 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'slogan', label:'Writing on the Wall', x:0.625, y:0.26, type:'object', kind:'trivial',
+        { id:'slogan', label:'Writing on the Wall', x:0.725, y:0.180, type:'object', kind:'trivial',
           content:{ title:'Writing on the Wall',
             text:"Painted in big letters along the wall above the arcade:\n\nLIBERTÉ, ÉGALITÉ, FRATERNITÉ, OU LA MORT.\nLiberty, equality, brotherhood, or death.\n\nYou can see the same words on half the public buildings in Paris. Nobody has painted out the last two words yet." } },
 
-        { id:'assignats', label:'Paper Money', x:0.675, y:0.46, type:'object', kind:'trivial',
+        { id:'assignats', label:'Paper Money', x:0.720, y:0.540, type:'object', kind:'trivial',
           content:{ title:'Paper Money',
-            text:"A money-changer's board shows today's rates. The Republic pays its bills in assignats, paper money printed against the value of the Church lands it took over. It has printed so many that each one buys less every month.\n\nShopkeepers would rather be paid in coin. People who are caught refusing paper money can be arrested. In September the Convention will fix maximum prices for bread, meat, firewood and dozens of other goods, and shopkeepers who charge more will be treated as enemies of the Republic." } },
+            text:"A money-changer's window, papered with notes and today's rates. The Republic pays its bills in assignats, paper money printed against the value of the Church lands it took over. It has printed so many that each one buys less every month.\n\nShopkeepers would rather be paid in coin. People who are caught refusing paper money can be arrested. In September the Convention will fix maximum prices for bread, meat, firewood and dozens of other goods, and shopkeepers who charge more will be treated as enemies of the Republic." } },
 
-        { id:'cab_driver', label:'Cab Driver No. 147', x:0.745, y:0.56, type:'dialogue', kind:'clue',
+        { id:'cab_driver', label:'Cab Driver No. 147', x:0.805, y:0.630, type:'dialogue', kind:'clue',
           content:{ title:'Cab Driver No. 147',
             desc:"A hackney cab driver leaning on his tired horse. The number 147 is painted on the cab door. Every cab in Paris has a number, so the police can find its driver.",
             lines:[
@@ -1681,7 +1681,7 @@ const GAME_DATA = {
               "She paid. Tipped, even. Then the police came for me at midnight because of my number. That's what you get for an honest living."
             ] } },
 
-        { id:'hostess', label:'Widow Gautier, Hostess', x:0.855, y:0.52, type:'dialogue', kind:'clue',
+        { id:'hostess', label:'Widow Gautier, Hostess', x:0.900, y:0.550, type:'dialogue', kind:'clue',
           content:{ title:'Widow Gautier',
             desc:"The widow who keeps the Hôtel de la Providence, a respectable little hotel just round the corner in the rue des Vieux-Augustins. Keys at her belt, arms folded.",
             lines:[
@@ -1699,7 +1699,7 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'louise', label:'Louise the Chambermaid', x:0.92, y:0.55, type:'dialogue', kind:'clue',
+        { id:'louise', label:'Louise the Chambermaid', x:0.940, y:0.690, type:'dialogue', kind:'clue',
           content:{ title:'Louise the Chambermaid',
             desc:"The hotel's chambermaid, sixteen, in apron and cap. She is holding a pressed dress and doesn't know what to do with it.",
             lines:[
@@ -1716,16 +1716,16 @@ const GAME_DATA = {
       name:     'The National Convention',
       subtitle: 'The Tuileries Palace',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/convention.svg',
+      image:    'art/convention.jpg',
 
       hotspots: [
-        { id:'back_from_convention', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_convention', label:'Back into Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'mountain', label:'The Mountain', x:0.09, y:0.42, type:'object', kind:'trivial',
+        { id:'mountain', label:'The Mountain', x:0.080, y:0.550, type:'object', kind:'trivial',
           content:{ title:'The Mountain and the Plain',
             text:"The benches on the left rise steeply toward the ceiling, and the radical deputies sit up there at the top. Everyone calls them the Mountain. Marat sat with them, and so do Robespierre and Danton.\n\nThe deputies who don't belong to either side sit lower down, in the middle of the hall. People call them the Plain, or more rudely, the Marsh. Since the Girondins were thrown out in June, the Mountain usually gets its way, and the Plain usually keeps its head down." } },
 
-        { id:'marie_moulin', label:'Marie Moulin', x:0.175, y:0.22, type:'dialogue', kind:'herring',
+        { id:'marie_moulin', label:'Marie Moulin', x:0.145, y:0.220, type:'dialogue', kind:'herring',
           debunk:"Fauchet really was accused of having been seen with Corday, and he really did say he had never met her. Corday said the same at her trial. The laundress is invented, but the way her memory works is real: people often 'remember' what an official has already told them they saw.",
           content:{ title:'Marie Moulin',
             desc:"A laundress in a damp apron, leaning over the rail of the public gallery. She has been brought here to point, and she is pointing.",
@@ -1744,19 +1744,19 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'galleries', label:'The Galleries', x:0.27, y:0.16, type:'object', kind:'trivial',
+        { id:'galleries', label:'The Galleries', x:0.250, y:0.120, type:'object', kind:'trivial',
           content:{ title:'The Galleries',
             text:"The public galleries run all the way round the hall, under the roof, and anyone can come in and watch. Market women, workers, students and children pack them every day. They cheer the speakers they like and hiss the ones they don't, and the deputies hear every word.\n\nSome of the women bring their knitting. Women cannot vote or sit in the Convention, but nobody can stop them from watching it, or from shouting." } },
 
-        { id:'lepeletier', label:'The Portrait of Le Peletier', x:0.335, y:0.40, type:'object', kind:'clue',
+        { id:'lepeletier', label:'The Portrait of Le Peletier', x:0.500, y:0.220, type:'object', kind:'clue',
           content:{ title:'The Portrait of Le Peletier',
-            text:"A painting by David hangs on the wall: a pale young man lying on a bed, with a sword hanging over him by a thread. Louis-Michel Le Peletier was a deputy who voted for the King's death. On 20 January 1793, the night before the execution, a former royal guardsman found him eating dinner in the Palais-Royal and stabbed him to death.\n\nSo deputies had been murdered for their votes before. When the Convention heard that Marat had been killed, it remembered Le Peletier at once. The fear in this hall is not imaginary." } },
+            text:"A large painting hangs high on the wall: a pale young man lying dead, with grieving men around him. Louis-Michel Le Peletier was a deputy who voted for the King's death. On 20 January 1793, the night before the execution, a former royal guardsman found him eating dinner in the Palais-Royal and stabbed him to death.\n\nSo deputies had been murdered for their votes before. When the Convention heard that Marat had been killed, it remembered Le Peletier at once. The fear in this hall is not imaginary." } },
 
-        { id:'bell', label:"The President's Bell", x:0.445, y:0.36, type:'object', kind:'trivial',
+        { id:'bell', label:"The President's Bell", x:0.365, y:0.590, type:'object', kind:'trivial',
           content:{ title:"The President's Bell",
             text:"A brass bell on the president's desk. When the hall gets too loud, which is most of the time, the president rings it, and when that fails he puts on his hat, which means the session is suspended until people calm down.\n\nThe president changes every two weeks. Being president of the Convention is an honour, and lately also a good way to be noticed by people who keep lists." } },
 
-        { id:'maubert_rostrum', label:'Citizen Maubert', x:0.48, y:0.50, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'maubert_rostrum', label:'Citizen Maubert', x:0.465, y:0.570, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Maubert at the Rostrum',
             desc:"Maubert is at the speaker's rostrum, one fist raised. The galleries are packed to the roof, and silent for him.",
             lines:[
@@ -1767,11 +1767,11 @@ const GAME_DATA = {
               { narr:"You have not reported a single word to anyone." }
             ] } },
 
-        { id:'decree_perret', label:'The Decree', x:0.555, y:0.66, type:'document', kind:'clue', requires:['maubert_rostrum'],
+        { id:'decree_perret', label:'The Decree', x:0.315, y:0.820, type:'document', kind:'clue', requires:['maubert_rostrum'],
           content:{ title:'The Decree',
-            text:"An usher is handing round copies still damp from the press.\n\nDECREE OF THE NATIONAL CONVENTION. On the report of its Committee of General Security, and upon the findings of Citizen Morel, commissioner of inquiry, the Convention decrees that seals be placed upon the papers of the deputy Lauze de Perret, and that the deputy Fauchet be examined by the Committee.\n\nYour name is printed in the second line.\n\nIt is very good paper. By tomorrow it will be pasted on walls all over Paris." } },
+            text:"Copies are being passed along the benches, still damp from the press.\n\nDECREE OF THE NATIONAL CONVENTION. On the report of its Committee of General Security, and upon the findings of Citizen Morel, commissioner of inquiry, the Convention decrees that seals be placed upon the papers of the deputy Lauze de Perret, and that the deputy Fauchet be examined by the Committee.\n\nYour name is printed in the second line.\n\nIt is very good paper. By tomorrow it will be pasted on walls all over Paris." } },
 
-        { id:'duperret', label:'Lauze de Perret', x:0.62, y:0.52, type:'dialogue', kind:'clue',
+        { id:'duperret', label:'Lauze de Perret', x:0.395, y:0.740, type:'dialogue', kind:'clue',
           content:{ title:'Lauze de Perret',
             desc:"Claude-Romain Lauze de Perret, deputy for the Bouches-du-Rhône, a dignified man from Provence in his forties. He has just heard his name read out. His hands are shaking, and he has made them into fists so nobody will see.",
             lines:[
@@ -1789,7 +1789,7 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'fauchet', label:'Claude Fauchet', x:0.70, y:0.52, type:'dialogue', kind:'clue',
+        { id:'fauchet', label:'Claude Fauchet', x:0.665, y:0.670, type:'dialogue', kind:'clue',
           content:{ title:'Claude Fauchet',
             desc:"Claude Fauchet, the Revolution's bishop of Calvados, the department around Caen. Four years ago he was the most famous preacher in Paris, and blessed the flags of the people who took the Bastille. Now he is grey and frightened.",
             lines:[
@@ -1799,7 +1799,7 @@ const GAME_DATA = {
               "I voted with the Girondins. I don't deny it. Perhaps that is my real crime."
             ] } },
 
-        { id:'chauveau', label:'Chauveau-Lagarde', x:0.79, y:0.24, type:'dialogue', kind:'clue',
+        { id:'chauveau', label:'Chauveau-Lagarde', x:0.935, y:0.350, type:'dialogue', kind:'clue',
           content:{ title:'Chauveau-Lagarde',
             desc:"Claude-François Chauveau-Lagarde, a fellow man of law, thirty-seven, slim, in sober black. He watches the floor of the Convention the way a doctor watches a fever.",
             lines:[
@@ -1817,11 +1817,11 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'constitution', label:'The Constitution of 1793', x:0.87, y:0.36, type:'object', kind:'trivial',
+        { id:'constitution', label:'The Constitution of 1793', x:0.860, y:0.220, type:'object', kind:'trivial',
           content:{ title:'The Constitution of 1793',
             text:"Two stone tablets on the wall carry the Declaration of the Rights of Man, carved like the Ten Commandments.\n\nBeneath them, freshly printed, hangs the new Constitution, voted by the Convention three weeks ago. It gives the vote to every adult man, promises work or relief to the poor and schooling to every child, and even declares a right to rise up against a government that breaks the people's rights. This month the whole country is voting on it, and almost everyone who votes says yes.\n\nIn October the Convention will declare the government 'revolutionary until the peace.' The Constitution will be put away in a cedar box in this hall, and it will never be used." } },
 
-        { id:'robespierre', label:'Robespierre', x:0.935, y:0.58, type:'object', kind:'trivial',
+        { id:'robespierre', label:'Robespierre', x:0.930, y:0.760, type:'object', kind:'trivial',
           content:{ title:'Robespierre',
             text:"On a lower bench, writing steadily, sits a small, neat man in a striped coat: Maximilien Robespierre, deputy for Paris. He is the only member of the Mountain who still powders his hair and wears the knee breeches of the old days. His admirers call him the Incorruptible, because nobody has ever been able to bribe him.\n\nIn twelve days he will join the Committee of Public Safety, which runs the war and the government. A little over a year from now he will be guillotined himself." } }
       ]
@@ -1832,16 +1832,16 @@ const GAME_DATA = {
       name:     'The Road to Normandy',
       subtitle: 'The army lines near Vernon',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/vernon.svg',
+      image:    'art/vernon.jpg',
 
       hotspots: [
-        { id:'back_from_vernon', label:'Ride Back to Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_vernon', label:'Ride Back to Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'post_house', label:'The Post House', x:0.075, y:0.38, type:'object', kind:'trivial',
+        { id:'post_house', label:'The Post House', x:0.110, y:0.240, type:'object', kind:'trivial',
           content:{ title:'The Post House',
             text:"You rode all night on the Committee's order, changing horses at a post house every few leagues: Saint-Germain, Mantes, Bonnières. The roads of France are lined with post houses like this one, each with fresh horses ready for anyone carrying the right paper.\n\nTwo summers ago, a postmaster named Drouet looked at a traveller in a coach, compared his face with the King's portrait on a banknote, and galloped ahead to have the royal family stopped at Varennes. Postmasters notice faces." } },
 
-        { id:'coachman', label:'The Caen Coachman', x:0.165, y:0.54, type:'dialogue', kind:'clue',
+        { id:'coachman', label:'The Caen Coachman', x:0.220, y:0.520, type:'dialogue', kind:'clue',
           content:{ title:'The Caen Coachman',
             desc:"The driver of the Caen coach, a big man in a many-caped coat. His coach has been stuck at the army's lines since the fighting, and he is in a very bad temper about it.",
             lines:[
@@ -1851,7 +1851,7 @@ const GAME_DATA = {
               "He's here now, if you want him. Stuck, same as me. Over there, chewing his hat."
             ] } },
 
-        { id:'hippolyte', label:'Hippolyte, the Passenger', x:0.24, y:0.55, type:'dialogue', kind:'clue', requires:['coachman'],
+        { id:'hippolyte', label:'Hippolyte, the Passenger', x:0.290, y:0.520, type:'dialogue', kind:'clue', requires:['coachman'],
           content:{ title:'Hippolyte, the Passenger',
             desc:"A young man from Caen in a good green coat, twenty-two, a doctor's son. He is turning his hat round and round in his hands.",
             lines:[
@@ -1861,11 +1861,11 @@ const GAME_DATA = {
               "Please, citizen. If they find my name on that passenger list, I'm finished. All I did was fall in love on a coach."
             ] } },
 
-        { id:'milestone', label:'The Milestone', x:0.305, y:0.80, type:'object', kind:'trivial',
+        { id:'milestone', label:'The Milestone', x:0.383, y:0.680, type:'object', kind:'trivial',
           content:{ title:'The Milestone',
             text:"A stone by the road: PARIS 19 L. Nineteen leagues to Paris, about seventy-five kilometres.\n\nNobody in France measures the same way. A league, a foot, a pound or a pint can mean one thing in Normandy and another in Provence. On 1 August the Convention will announce a new measure, the same for everyone, based on the size of the Earth itself: the metre." } },
 
-        { id:'gunner', label:'The Vernon Gunner', x:0.375, y:0.56, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'gunner', label:'The Vernon Gunner', x:0.445, y:0.450, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'The Vernon Gunner',
             desc:"A townsman from Vernon in a leather apron, a locksmith by trade, leaning proudly on a little bronze cannon that looks older than he is.",
             lines:[
@@ -1875,7 +1875,7 @@ const GAME_DATA = {
               "Was it all planned together? Ask them. They couldn't plan a picnic."
             ] } },
 
-        { id:'jb_hue', label:'Jean-Baptiste Hue', x:0.465, y:0.66, type:'dialogue', kind:'clue',
+        { id:'jb_hue', label:'Jean-Baptiste Hue', x:0.595, y:0.550, type:'dialogue', kind:'clue',
           content:{ title:'Jean-Baptiste Hue',
             desc:"A prisoner of nineteen in the rumpled coat of the National Guard of Caen, sitting in the grass with four others. He looks more embarrassed than afraid.",
             lines:[
@@ -1885,19 +1885,19 @@ const GAME_DATA = {
               "Sent her? Citizen, the deputies in Caen can't send a letter without arguing about the spelling. They're broke. They quarrel all day. Half the town thinks they're heroes and the other half wants them gone."
             ] } },
 
-        { id:'proclamation', label:'The Proclamation', x:0.525, y:0.73, type:'document', kind:'clue',
+        { id:'proclamation', label:'The Proclamation', x:0.657, y:0.800, type:'document', kind:'clue',
           content:{ title:'The Federalist Proclamation',
             text:"A printed poster from Caen, torn off a wall somewhere on the road: TO ARMS! The departments of Normandy and Brittany will march on Paris to free the National Convention from the tyranny of the anarchists...\n\nThis was real. The Girondins in Caen really did raise an armed force to march on the capital, and Lyon, Marseille and Bordeaux rose against Paris too. Their commander in Normandy, General Wimpffen, had served the King, and he even talked of asking the British for help.\n\nThe Republic was at war with half of Europe, and now Frenchmen were marching against Paris as well. The people who feared a plot against the Republic were not imagining things." } },
 
-        { id:'caen_letters', label:'Captured Letters', x:0.565, y:0.70, type:'document', kind:'clue',
+        { id:'caen_letters', label:'Captured Letters', x:0.720, y:0.690, type:'document', kind:'clue',
           content:{ title:'Captured Letters',
             text:"A satchel taken from a Norman officer, full of letters from Caen, written in the days before the march. One, dated 10 July, is from one of the escaped deputies to a friend in Évreux:\n\n'We have no money and fewer volunteers than you would believe. Wimpffen asks for everything and we can give him nothing. Barbaroux, meanwhile, writes letters. He has given one to a serious young lady of the town who has gone to Paris about her friend's pension, so that Duperret can take her to the ministry. If we could raise men as easily as Barbaroux raises letters, we would be in Paris by now.'" } },
 
-        { id:'muster_roll', label:'The Muster Roll', x:0.605, y:0.74, type:'document', kind:'clue',
+        { id:'muster_roll', label:'The Muster Roll', x:0.725, y:0.860, type:'document', kind:'clue',
           content:{ title:'The Muster Roll',
             text:"A long sheet from the captured baggage: the roll of the volunteers of Calvados, with their names, ages, trades and home villages. About a hundred and forty names. Clerks, bakers' boys, students, two schoolmasters, a wigmaker. The youngest is sixteen.\n\nYou copy it into your dossier. You are not sure why." } },
 
-        { id:'officer', label:'The Officer', x:0.645, y:0.50, type:'dialogue', kind:'herring', noPoi:true,
+        { id:'officer', label:'The Officer', x:0.700, y:0.400, type:'dialogue', kind:'herring', noPoi:true,
           debunk:"The Normans' march had been planned for weeks, and Corday left Caen on the 9th without telling anyone where she was going. The two things happened on the same day by chance. The army ran within minutes, and the murder ruined the Girondins' cause. A plot that destroys its own side is not much of a plot.",
           content:{ title:'The Officer',
             desc:"A Republican officer in a blue coat with gold epaulettes, arms folded, who would like you to leave his prisoners alone.",
@@ -1906,7 +1906,7 @@ const GAME_DATA = {
               "Paris wants heads, not prisoners. Take your notes and go, citizen."
             ] } },
 
-        { id:'bellegarde', label:'Corporal Bellegarde', x:0.72, y:0.52, type:'dialogue', kind:'ambiance',
+        { id:'bellegarde', label:'Corporal Bellegarde', x:0.795, y:0.450, type:'dialogue', kind:'ambiance',
           content:{ title:'Corporal Bellegarde',
             desc:"A corporal of the Republic's volunteers, twenty-five, musket on his shoulder, born in Saint-Domingue, the French colony in the Caribbean.",
             lines:[
@@ -1916,7 +1916,7 @@ const GAME_DATA = {
               "They'll get to it. They'll have to. You can't shout 'liberty' this loud and expect nobody to hear."
             ] } },
 
-        { id:'harvest', label:'The Reaper', x:0.80, y:0.56, type:'dialogue', kind:'ambiance', noPoi:true,
+        { id:'harvest', label:'The Reaper', x:0.890, y:0.500, type:'dialogue', kind:'ambiance', noPoi:true,
           content:{ title:'The Reaper',
             desc:"A peasant woman with a sickle, binding wheat in the field beside the camp. She has not stopped working for any of this.",
             lines:[
@@ -1925,11 +1925,11 @@ const GAME_DATA = {
               "So you can tell them in Paris: whatever else they're doing, they're doing that right."
             ] } },
 
-        { id:'seine', label:'The Seine', x:0.88, y:0.72, type:'object', kind:'trivial',
+        { id:'seine', label:'The Seine', x:0.940, y:0.480, type:'object', kind:'trivial',
           content:{ title:'The Seine',
             text:"The river that feeds Paris. Barges come upstream from Rouen and the sea loaded with grain, wine, salt, firewood and coal, hauled by horses walking along the bank. When the barges stop coming, Paris goes hungry within the week, and when Paris is hungry, Paris riots." } },
 
-        { id:'brecourt', label:'The Château of Brécourt', x:0.95, y:0.30, type:'object', kind:'trivial',
+        { id:'brecourt', label:'The Château of Brécourt', x:0.565, y:0.220, type:'object', kind:'trivial',
           content:{ title:'The Château of Brécourt',
             text:"On the hill, a grey château among the trees. The Normans' little army got as far as Brécourt before the Vernon guns fired and they ran. Some of their muskets are still lying in the ditches.\n\nWithin a few weeks the revolt in Normandy will be over, and the deputies in Caen will scatter, some to Brittany, some to Bordeaux, hiding in attics and caves." } }
       ]
@@ -1940,12 +1940,12 @@ const GAME_DATA = {
       name:     'The Abbaye Prison',
       subtitle: 'Saint-Germain-des-Prés',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/abbaye.svg',
+      image:    'art/abbaye.jpg',
 
       hotspots: [
-        { id:'back_from_abbaye', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_abbaye', label:'Back into Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'abbaye_jailer', label:'The Jailer', x:0.08, y:0.54, type:'dialogue', kind:'ambiance', noPoi:true,
+        { id:'abbaye_jailer', label:'The Jailer', x:0.120, y:0.480, type:'dialogue', kind:'ambiance', noPoi:true,
           content:{ title:'The Jailer',
             desc:"The jailer of the Abbaye, a heavy man with a ring of iron keys and a register as thick as a Bible.",
             lines:[
@@ -1962,11 +1962,11 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'register', label:'The Prison Register', x:0.135, y:0.71, type:'document', kind:'clue',
+        { id:'register', label:'The Prison Register', x:0.137, y:0.680, type:'document', kind:'clue',
           content:{ title:'The Prison Register',
             text:"The register lies open on the jailer's table. Names, dates, reasons. 'Former noble.' 'Wife of an émigré.' 'Unpatriotic remarks.' 'Suspected of being a suspect.'\n\nThis summer the prisons of Paris hold something like fifteen hundred people. A year from now they will hold more than seven thousand.\n\nNear the bottom, in fresh ink: 'Corday, Marie-Anne-Charlotte. Assassination of the representative of the people Marat. Brought in after midnight on the 13th.'" } },
 
-        { id:'mouton', label:'The Prison Spy', x:0.22, y:0.51, type:'dialogue', kind:'herring',
+        { id:'mouton', label:'The Prison Spy', x:0.285, y:0.480, type:'dialogue', kind:'herring',
           debunk:"Prisons during the Terror really were full of informers, called moutons, 'sheep,' who sold stories about their fellow prisoners. This one is invented, and so is his story. Corday had no cellmate, a gendarme sat inside her room day and night, and the letters she wrote there say the opposite.",
           content:{ title:'The Prison Spy',
             desc:"A thin, smiling prisoner leaning against the corridor wall, who seems to be allowed to wander wherever he likes.",
@@ -1976,7 +1976,7 @@ const GAME_DATA = {
               "Through the wall, yes. Or the door. One of the two. Shall we say ten livres?"
             ] } },
 
-        { id:'gendarme_cell', label:'The Gendarme in Her Room', x:0.335, y:0.55, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
+        { id:'gendarme_cell', label:'The Gendarme in Her Room', x:0.450, y:0.620, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
           content:{ title:'The Gendarme in Her Room',
             desc:"A young gendarme on a stool just inside her door, his hat on his knee. His orders are never to leave her alone, day or night.",
             lines:[
@@ -1985,7 +1985,7 @@ const GAME_DATA = {
               "Talking through the wall? To who? There's nobody on either side of her. And I'd have heard. I don't sleep much in here, citizen."
             ] } },
 
-        { id:'corday', label:'Charlotte Corday', x:0.465, y:0.49, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
+        { id:'corday', label:'Charlotte Corday', x:0.575, y:0.520, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
           content:{ title:'Charlotte Corday',
             desc:"Marie-Anne-Charlotte Corday d'Armont, twenty-four, from Caen. Tall, with chestnut hair under a white linen cap, in a plain striped dress. She stands when you come in, as a well-brought-up young woman should, and sits again to finish the sentence she was writing before she gives you her attention.",
             lines:[
@@ -2059,27 +2059,27 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'ink_paper', label:'Ink and Paper', x:0.505, y:0.63, type:'object', kind:'trivial', requires:['abbaye_pass'],
+        { id:'ink_paper', label:'Ink and Paper', x:0.530, y:0.640, type:'object', kind:'trivial', requires:['abbaye_pass'],
           content:{ title:'Ink and Paper',
             text:"The Committee lets her have as much paper and ink as she likes. They read everything she writes. She writes beautifully, in a clear, upright hand.\n\nShe was educated by the nuns of the Abbaye-aux-Dames in Caen, one of the best convent schools in Normandy. When the Revolution closed the convents she went home, and read everything she could find: Plutarch, Rousseau, the newspapers. She is a descendant of Pierre Corneille, the great playwright, whose heroes always choose duty over their own lives." } },
 
-        { id:'letter_barbaroux', label:'Her Letter to Barbaroux', x:0.545, y:0.67, type:'document', kind:'clue', requires:['abbaye_pass'],
+        { id:'letter_barbaroux', label:'Her Letter to Barbaroux', x:0.565, y:0.665, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Letter to Barbaroux',
             text:"Several close-written pages on the little table. She knows the Committee will read every word, and she writes as if she doesn't care.\n\nAt the top: 'In the prison of the Abbaye, in the former room of Brissot, the second day of the preparation for peace.'\n\nShe tells Barbaroux the whole story. The coach, and the passengers who were 'good Montagnards,' and the young man who wanted to marry her. Her visits to Lauze de Perret. The knife. Marat in his bath. She admits she used a trick to get in. The plan was hers alone, she says, and she told nobody.\n\n'The second day of the preparation for peace.' She is counting the days since Marat died." } },
 
-        { id:'letter_father', label:'Her Letter to Her Father', x:0.58, y:0.71, type:'document', kind:'clue', requires:['abbaye_pass'],
+        { id:'letter_father', label:'Her Letter to Her Father', x:0.592, y:0.645, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Letter to Her Father',
             text:"A short letter, already folded and addressed to her father, Monsieur de Corday d'Armont, at Argentan in Normandy.\n\n'Forgive me, my dear papa, for having disposed of my existence without your permission. I have avenged many innocent victims, and I have prevented many other disasters.'\n\nShe asks him to remember a line by Corneille: 'The crime is the shame, and not the scaffold.'" } },
 
-        { id:'portrait_request', label:'Her Request', x:0.615, y:0.66, type:'document', kind:'clue', requires:['abbaye_pass'],
+        { id:'portrait_request', label:'Her Request', x:0.612, y:0.670, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Request',
             text:"A copy of a note she has sent to the Committee: 'Since I still have a few moments to live, may I hope, citizens, that you will allow me to have my portrait painted? I should like to leave this token of my memory to my friends.'\n\nThe Committee will say yes. On the 17th, in the Conciergerie, a painter named Jean-Jacques Hauer, who is also an officer of the National Guard, will paint her portrait. She will give him a lock of her hair." } },
 
-        { id:'window_abbaye', label:"Brissot's Room", x:0.70, y:0.20, type:'object', kind:'trivial', requires:['abbaye_pass'],
+        { id:'window_abbaye', label:"Brissot's Room", x:0.700, y:0.120, type:'object', kind:'trivial', requires:['abbaye_pass'],
           content:{ title:"Brissot's Room",
             text:"She dates her letters from 'the former room of Brissot.' Jacques-Pierre Brissot, one of the Girondin leaders, was caught on the road in June trying to escape, and was held in this very room. He has been moved on. She has his bed.\n\nIn October he will go to the guillotine with the others." } },
 
-        { id:'courtyard', label:'The Courtyard', x:0.89, y:0.50, type:'object', kind:'trivial',
+        { id:'courtyard', label:'The Courtyard', x:0.940, y:0.550, type:'object', kind:'trivial',
           content:{ title:'The Courtyard',
             text:"Through an arch, the empty yard of the old monastery, with weeds between the stones.\n\nTen months ago, on 2 September 1792, a crowd broke into this prison and killed the prisoners here, after 'trials' that lasted a minute each. The killing spread to the other prisons of Paris and went on for four days.\n\nPrisoners in the Abbaye still don't like to look out at that yard." } }
       ]
@@ -2090,10 +2090,10 @@ const GAME_DATA = {
       name:     'The Cordeliers',
       subtitle: 'Marat lies in state, 16 July',
       actLabel: 'Act III · The Martyr',
-      image:    'art/cordeliers_night.svg',
+      image:    'art/cordeliers_night.jpg',
 
       hotspots: [
-        { id:'hawker', label:'The Hawker', x:0.06, y:0.55, type:'dialogue', kind:'herring', noPoi:true,
+        { id:'hawker', label:'The Hawker', x:0.090, y:0.550, type:'dialogue', kind:'herring', noPoi:true,
           debunk:"Within days of Marat's death, rival journalists were printing newspapers in his name, each claiming to say what Marat would have said. One, by the former priest Jacques Roux, called itself 'The Publicist of the French Republic, by the Ghost of Marat.' Simonne Évrard publicly denounced them for stealing his name. When a man becomes a martyr, everyone wants to speak for him.",
           content:{ title:'The Hawker',
             desc:"A street hawker at the church door with a tray of tin medallions and a bundle of new newspapers.",
@@ -2103,7 +2103,7 @@ const GAME_DATA = {
               "Who writes it? His spirit, citizen. Through a very reliable former priest."
             ] } },
 
-        { id:'speaker', label:'The Speaker', x:0.135, y:0.38, type:'dialogue', kind:'herring', noPoi:true,
+        { id:'speaker', label:'The Speaker', x:0.225, y:0.450, type:'dialogue', kind:'herring', noPoi:true,
           debunk:"Corday paid for her own coach, her own hotel and her own knife. But the speaker got what he wanted. When the Girondins were tried in October, the case against them blamed them for Marat's murder, and twenty-one of them were guillotined.",
           content:{ title:'The Speaker',
             desc:"A sans-culotte in a red cap, up on a chair, his voice cracked from shouting since dusk.",
@@ -2113,7 +2113,7 @@ const GAME_DATA = {
               { who:'The Speaker', text:"Then let the Tribunal do its work, and quickly, or we will do it ourselves!" }
             ] } },
 
-        { id:'lacombe', label:'Claire Lacombe', x:0.22, y:0.50, type:'dialogue', kind:'ambiance',
+        { id:'lacombe', label:'Claire Lacombe', x:0.300, y:0.520, type:'dialogue', kind:'ambiance',
           content:{ title:'Claire Lacombe',
             desc:"Claire Lacombe, an actress, twenty-eight, a leader of the Society of Revolutionary Republican Women. Tricolour sash, red cap, and a voice trained to fill a theatre.",
             lines:[
@@ -2122,7 +2122,7 @@ const GAME_DATA = {
               "They will let us weep for him, citizen. They will not let us vote. Mark my words: the men in that Convention are more frightened of us than of the Austrians."
             ] } },
 
-        { id:'margot', label:'Margot', x:0.295, y:0.56, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'margot', label:'Margot', x:0.355, y:0.620, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Margot',
             desc:"Your sister, seventeen, a seamstress. Red cap, tricolour sash, tears on her face. She grabs both your hands.",
             lines:[
@@ -2132,7 +2132,7 @@ const GAME_DATA = {
               { narr:"She doesn't wait for an answer. She is already throwing flowers." }
             ] } },
 
-        { id:'simonne_night', label:'Simonne Évrard', x:0.375, y:0.62, type:'dialogue', kind:'ambiance',
+        { id:'simonne_night', label:'Simonne Évrard', x:0.420, y:0.620, type:'dialogue', kind:'ambiance',
           content:{ title:'Simonne Évrard, at the Bier',
             desc:"Simonne Évrard stands at the foot of the bier in black, receiving no one.",
             lines:[
@@ -2140,19 +2140,19 @@ const GAME_DATA = {
               "Did you find your army of plotters, citizen?"
             ] } },
 
-        { id:'banner', label:'The Banner', x:0.44, y:0.13, type:'object', kind:'trivial',
+        { id:'banner', label:'The Banner', x:0.475, y:0.130, type:'object', kind:'trivial',
           content:{ title:'The Banner',
             text:"MARAT, L'AMI DU PEUPLE. Marat, the Friend of the People.\n\nBy the autumn there will be busts of Marat in every section, streets and towns named after him, and babies baptised Marat. His heart will hang in an urn in the Cordeliers Club, where people will speak to it like a saint's relic." } },
 
-        { id:'bier', label:'The Bier', x:0.45, y:0.45, type:'object', kind:'clue',
+        { id:'bier', label:'The Bier', x:0.480, y:0.470, type:'object', kind:'clue',
           content:{ title:'The Bier',
             text:"Marat lies high on a platform in the middle of the old church, under a tricolour flag drawn up to his chest, with a white cloth round his head the way he wore it in his bath. Candles burn all round him. Bowls of perfume smoke at the corners, because it is July and very hot, and the painter has had some difficult arrangements to make.\n\nOne arm lies outside the flag, holding a pen.\n\nIt looks less like a dead man than like a picture of one. That is the idea." } },
 
-        { id:'bath_display', label:'The Bath on Display', x:0.535, y:0.72, type:'object', kind:'clue',
+        { id:'bath_display', label:'The Bath on Display', x:0.585, y:0.750, type:'object', kind:'clue',
           content:{ title:'The Bath on Display',
             text:"Beside the platform, on a low stand, his copper bath, the one you saw in the rue des Cordeliers. The wooden crate he used for a table stands beside it.\n\nPeople file past slowly, the way pilgrims file past a saint's relics. Many of them touch the bath. Some kiss it." } },
 
-        { id:'david', label:'Jacques-Louis David', x:0.615, y:0.50, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'david', label:'Jacques-Louis David', x:0.760, y:0.520, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Jacques-Louis David',
             desc:"The greatest painter in France, deputy for Paris, and designer of the Revolution's festivals. A swelling on one cheek thickens his speech. He is sketching the bier with total concentration.",
             lines:[
@@ -2162,11 +2162,11 @@ const GAME_DATA = {
               "Did he write such a note? Citizen. I am not painting what happened. I am painting what it meant."
             ] } },
 
-        { id:'heart_urn', label:'The Urn', x:0.69, y:0.64, type:'object', kind:'trivial',
+        { id:'heart_urn', label:'The Urn', x:0.715, y:0.650, type:'object', kind:'trivial',
           content:{ title:'The Urn',
             text:"An empty urn on a little table, tied with black ribbon. Marat's heart is to be kept in it and hung from the ceiling of the Cordeliers Club. At the ceremony a speaker will cry out, 'O heart of Jesus! O heart of Marat!'\n\nThe Revolution has closed the churches. It has not stopped people from needing saints." } },
 
-        { id:'maubert_funeral', label:'Citizen Maubert', x:0.77, y:0.48, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'maubert_funeral', label:'Citizen Maubert', x:0.855, y:0.550, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Maubert, Behind a Pillar',
             desc:"Maubert finds you in the crowd and steers you behind a pillar, one heavy arm round your shoulders, as if you were old friends.",
             lines:[
@@ -2176,7 +2176,7 @@ const GAME_DATA = {
               { narr:"He pats your cheek, twice, and is gone." }
             ] } },
 
-        { id:'gaspard_funeral', label:'Gaspard the Clerk', x:0.85, y:0.53, type:'dialogue', kind:'clue',
+        { id:'gaspard_funeral', label:'Gaspard the Clerk', x:0.965, y:0.550, type:'dialogue', kind:'clue',
           content:{ title:'Gaspard, in the Crowd',
             desc:"Gaspard, in a dark coat, without his wig. You almost didn't recognise him. He brushes past you in the crush.",
             lines:[
@@ -2185,7 +2185,7 @@ const GAME_DATA = {
               "There is something you need to read before you sign anything, citizen. I wrote it. I have been ashamed of it for three days."
             ] } },
 
-        { id:'funeral', label:'The Funeral', x:0.94, y:0.30, type:'object', kind:'trivial',
+        { id:'funeral', label:'The Funeral', x:0.955, y:0.240, type:'object', kind:'trivial',
           content:{ title:'The Funeral',
             text:"Late tonight the funeral procession will wind through the streets by torchlight, with music and drums and thousands walking behind, and Marat will be buried under the trees in the Cordeliers garden.\n\nIn September 1794 he will be dug up and carried into the Panthéon with great ceremony. In February 1795, after the Terror, he will be carried out again, quietly." } }
       ],
@@ -2202,22 +2202,22 @@ const GAME_DATA = {
       name:     'The Committee by Night',
       subtitle: 'After midnight, 17 July',
       actLabel: 'Act III · The Martyr',
-      image:    'art/committee_night.svg',
+      image:    'art/committee_night.jpg',
 
       hotspots: [
-        { id:'sleeping_gendarme', label:'The Sleeping Gendarme', x:0.075, y:0.64, type:'object', kind:'ambiance',
+        { id:'sleeping_gendarme', label:'The Sleeping Gendarme', x:0.080, y:0.620, type:'object', kind:'ambiance',
           content:{ title:'The Sleeping Gendarme',
-            text:"The gendarme on the bench by the door is fast asleep, his hat over his face, snoring gently. Gaspard was right about him. Walk softly." } },
+            text:"The gendarme on the bench by the door is asleep sitting up, chin on his chest, snoring gently. Gaspard was right about him. Walk softly." } },
 
-        { id:'the_list', label:'The List', x:0.215, y:0.36, type:'document', kind:'clue',
+        { id:'the_list', label:'The List', x:0.155, y:0.370, type:'document', kind:'clue',
           content:{ title:'The List',
             text:"The poster of the decree of 2 June, the same one you read on your first morning. But this is the Committee's own copy, and it has been worked on.\n\nThree names near the bottom are struck through in heavy ink, with a note: 'Struck out by Marat, 2 June.' On the day of the arrests, Marat himself edited the list in the Convention, crossing off men he thought too old or too foolish to matter.\n\nBelow the printed names, two new ones have been added in fresh ink: LAUZE DE PERRET. FAUCHET.\n\nIn the margin, in the same ink: 'The rest at the trial.'" } },
 
-        { id:'stove', label:'The Stove', x:0.29, y:0.72, type:'object', kind:'clue',
-          content:{ title:'The Stove',
-            text:"An iron stove in the corner, cold now, full of ash. Not everything in it burned. You fish out the corner of a page in Gaspard's hand:\n\n'...that the woman Corday was paid by the agents of Pitt, and that English gold...'\n\nA first draft. Someone has crossed it out and written in the margin: 'No. Caen.'" } },
+        { id:'stove', label:'The Fireplace', x:0.560, y:0.560, type:'object', kind:'clue',
+          content:{ title:'The Fireplace',
+            text:"The marble fireplace behind the table is cold now, and full of ash. Not everything in it burned. You fish out the corner of a page in Gaspard's hand:\n\n'...that the woman Corday was paid by the agents of Pitt, and that English gold...'\n\nA first draft. Someone has crossed it out and written in the margin: 'No. Caen.'" } },
 
-        { id:'gaspard_night', label:'Gaspard the Clerk', x:0.37, y:0.50, type:'dialogue', kind:'clue',
+        { id:'gaspard_night', label:'Gaspard the Clerk', x:0.375, y:0.450, type:'dialogue', kind:'clue',
           content:{ title:'Gaspard, by Lantern Light',
             desc:"Gaspard is waiting with a shaded lantern, in his wig again, as if this were any other night's work.",
             lines:[
@@ -2228,35 +2228,35 @@ const GAME_DATA = {
               "I can make you copies, if you want them. It's what I do. But think before you ask. Paper like that is dangerous to carry."
             ] } },
 
-        { id:'copies', label:"Gaspard's Copies", x:0.41, y:0.74, type:'document', kind:'choice', requires:['prewritten_report', 'gaspard_night'],
+        { id:'copies', label:"Gaspard's Copies", x:0.470, y:0.650, type:'document', kind:'choice', requires:['prewritten_report', 'gaspard_night'],
           content:{ title:"Gaspard's Copies", tag:'Your Choice',
             text:"You ask him. Gaspard sits down at his old desk without a word and copies, fast and small: the report already written, the altered list, Fouquier's note, the laundress's statement. Four pages. He sands them, folds them twice, and hands them over.\n\n'If anyone finds these on you, citizen, I wrote them for you on the Committee's orders, and I have never seen you before in my life.'\n\nYou put them inside your coat. They weigh almost nothing." } },
 
-        { id:'prewritten_report', label:'The Report Already Written', x:0.48, y:0.70, type:'document', kind:'clue',
+        { id:'prewritten_report', label:'The Report Already Written', x:0.390, y:0.625, type:'document', kind:'clue',
           content:{ title:'The Report Already Written',
             text:"A fair copy in Gaspard's beautiful hand, four pages long, under the lamp.\n\nREPORT OF CITIZEN MOREL, MAN OF LAW, COMMISSIONER OF INQUIRY, TO THE COMMITTEE OF GENERAL SECURITY.\n\n'Having examined the witnesses and the evidence, the commissioner has established that the woman Corday was sent to Paris by the traitor deputies gathered at Caen, who armed her hand, paid her journey, and gave her accomplices in the capital: namely the deputy Lauze de Perret, who received and guided her, and the deputy Fauchet, who was seen in her company...'\n\nIt is dated 14 July 1793: the morning you were hired.\n\nAt the bottom, above the words 'Commissioner of Inquiry,' there is a blank space, waiting for your signature." } },
 
-        { id:'warrants', label:'Blank Warrants', x:0.565, y:0.66, type:'document', kind:'clue',
+        { id:'warrants', label:'Blank Warrants', x:0.860, y:0.700, type:'document', kind:'clue',
           content:{ title:'Blank Warrants',
             text:"In Maubert's desk drawer, a thick stack of printed arrest warrants, already signed by members of the Committee and stamped with its seal. The space for the name is empty on every one.\n\nAnyone could be written into them. Anyone at all.\n\nIn September the Convention will pass the Law of Suspects, which allows the arrest of anyone who, by their conduct, their friends, their words or their writings, has shown themselves an enemy of liberty. Within a year these drawers will need to be much bigger." } },
 
-        { id:'fouquier_note', label:"Fouquier's Note", x:0.65, y:0.64, type:'document', kind:'clue',
+        { id:'fouquier_note', label:"Fouquier's Note", x:0.720, y:0.560, type:'document', kind:'clue',
           content:{ title:"Fouquier's Note",
-            text:"In the black portfolio under the plumed hat, a note in a narrow, careful hand, addressed to Maubert and dated the 14th, before dawn:\n\n'For the trial of the 17th, and those to follow: the report must be signed by a commissioner the departments trust. I propose the man of law Morel. In February he had the printer Ribault acquitted, and the Girondin papers praised him for it. If Morel says it, Caen will believe it. He is said to be honest. That is exactly what we need. F.-T.'" } },
+            text:"In a black portfolio left on the side table, a note in a narrow, careful hand, addressed to Maubert and dated the 14th, before dawn:\n\n'For the trial of the 17th, and those to follow: the report must be signed by a commissioner the departments trust. I propose the man of law Morel. In February he had the printer Ribault acquitted, and the Girondin papers praised him for it. If Morel says it, Caen will believe it. He is said to be honest. That is exactly what we need. F.-T.'" } },
 
-        { id:'witness_statement', label:'The Witness Statement', x:0.695, y:0.71, type:'document', kind:'clue',
+        { id:'witness_statement', label:'The Witness Statement', x:0.785, y:0.600, type:'document', kind:'clue',
           content:{ title:'The Witness Statement',
             text:"Also in the portfolio: the sworn statement of Marie Moulin, laundress, written out by a clerk and signed at the bottom with a cross, because she cannot write her name.\n\n'...that she saw the deputy Fauchet in the gallery of the Convention on the 12th, in close conversation with the woman Corday, who armed her hand...'\n\nYou have read those words before: 'who armed her hand.' They are in the report already written, and in your commission." } },
 
-        { id:'clock', label:'The Clock', x:0.785, y:0.30, type:'object', kind:'trivial',
+        { id:'clock', label:'The Clock', x:0.470, y:0.440, type:'object', kind:'trivial',
           content:{ title:'The Clock',
-            text:"A gilt clock ticks on the wall: a quarter to two.\n\nThis autumn the Republic will try to change time itself. A new calendar will start the years again from the founding of the Republic, with months named after the weather and the harvest. And for a while, clocks will be made with ten hours in a day and a hundred minutes in an hour. Nobody will like them." } },
+            text:"A gilt clock ticks on the mantelpiece: a quarter to two.\n\nThis autumn the Republic will try to change time itself. A new calendar will start the years again from the founding of the Republic, with months named after the weather and the harvest. And for a while, clocks will be made with ten hours in a day and a hundred minutes in an hour. Nobody will like them." } },
 
-        { id:'brutus_night', label:'Brutus, by Moonlight', x:0.835, y:0.42, type:'object', kind:'trivial',
+        { id:'brutus_night', label:'Brutus, by Moonlight', x:0.605, y:0.430, type:'object', kind:'trivial',
           content:{ title:'Brutus, by Moonlight',
             text:"The marble Brutus, white in the moonlight. He drove out a king. His namesake, Marcus Brutus, killed one man to save a republic. So did she.\n\nRome got an emperor anyway." } },
 
-        { id:'garden_night', label:'The Tuileries Garden', x:0.92, y:0.36, type:'object', kind:'trivial',
+        { id:'garden_night', label:'The Tuileries Garden', x:0.900, y:0.300, type:'object', kind:'trivial',
           content:{ title:'The Tuileries Garden',
             text:"Outside, the royal garden lies silver under the moon. Before long, parts of it will be dug up and planted with potatoes, to feed Paris.\n\nA year from now, in this garden, Robespierre will lead a great festival to a new god he calls the Supreme Being. Seven weeks after that, he will be dead." } }
       ]
