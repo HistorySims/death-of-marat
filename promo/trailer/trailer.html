@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Friend of the People Trailer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  .layer { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
+  .pano { position: absolute; top: 0; height: 1080px; will-change: transform; }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.38) 30%, rgba(0,0,0,0) 52%),
+                radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%); }
+  .cap { position: absolute; left: 110px; bottom: 96px; right: 110px; opacity: 0; }
+  .cap .k, .side .k { font-family: 'Cinzel', serif; font-weight: 600; font-size: 27px; letter-spacing: 7px; color: #e2be62; text-transform: uppercase; margin-bottom: 14px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.95), 0 0 24px rgba(0,0,0,0.8); }
+  .cap .t, .side .t { font-family: 'Cinzel', serif; font-weight: 700; font-size: 64px; line-height: 1.12; color: #f4ead2; text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+  .cap .q { font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 36px; line-height: 1.45; color: #efe3c4;
+    text-shadow: 0 2px 14px rgba(0,0,0,0.95); max-width: 1560px; margin-top: 8px; }
+  /* Card layers: the scene blurred behind, the card itself large on the right, the caption on the left */
+  .bg { position: absolute; inset: -30px; background-size: cover; background-position: 50% 50%; filter: blur(9px) brightness(0.3); }
+  .cardwin { position: absolute; top: 80px; border-radius: 4px; box-shadow: 0 24px 70px rgba(0,0,0,0.85); background-repeat: no-repeat; }
+  .side { position: absolute; left: 140px; width: 600px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; opacity: 0; }
+  .side .t { font-size: 58px; }
+  /* Full-screen gameplay shot */
+  .shot { position: absolute; left: 210px; top: 40px; width: 1500px; height: 844px; transform-origin: 30% 45%;
+    border: 2px solid #6b5326; border-radius: 6px; box-shadow: 0 20px 60px rgba(0,0,0,0.8); }
+  .parch { background: radial-gradient(ellipse at center, #2a1f14 0%, #120d08 70%, #050403 100%); }
+  .parch .cap { left: 210px; right: 210px; bottom: 50px; }
+  .parch .cap .t { font-size: 52px; }
+  .parch .cap .k { margin-bottom: 8px; }
+  .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .big { font-family: 'Cinzel', serif; font-weight: 700; color: #f4ead2; letter-spacing: 14px; line-height: 1.05; }
+  .small { font-family: 'Cinzel', serif; color: #d9b45a; letter-spacing: 10px; text-transform: uppercase; }
+  .serif { font-family: 'Libre Baskerville', serif; color: #e8dcc0; }
+  .tri { height: 4px; width: 0; margin: 34px auto; display: flex; overflow: hidden; }
+  .tri i { flex: 1; } .tri i:nth-child(1) { background: #2f4f9a; } .tri i:nth-child(2) { background: #efe9dc; } .tri i:nth-child(3) { background: #b5302a; }
+  .feat { font-family: 'Libre Baskerville', serif; font-size: 36px; color: #efe3c4; line-height: 1.3; margin: 13px 0; opacity: 0; }
+  .feat b { font-family: 'Cinzel', serif; color: #d9b45a; font-weight: 700; }
+  .dim { position: absolute; inset: 0; background-size: cover; background-position: 48% 30%; filter: brightness(0.22) blur(1px); }
+</style>
+</head>
+<body>
+
+<!-- 0: opening, over Marat lying in state -->
+<div class="layer" id="L0"><div class="dim" style="background-image:url(../../art/cordeliers_night.jpg)"></div><div class="center">
+  <div class="small" id="o1" style="font-size:30px;opacity:0">Paris &middot; 13 July 1793</div>
+  <div class="serif" id="o2" style="font-size:42px;font-style:italic;margin-top:42px;opacity:0;max-width:1400px;line-height:1.5">Jean-Paul Marat, the Friend of the People,<br>is murdered in his bath.</div>
+  <div class="serif" id="o3" style="font-size:42px;font-style:italic;margin-top:26px;opacity:0;max-width:1400px;line-height:1.5">By morning, all Paris wants to know who sent the killer.</div>
+</div></div>
+
+<div class="layer" id="L1"><img class="pano" id="P1" src="../../art/committee_day.jpg"><div class="shade"></div>
+  <div class="cap" id="C1"><div class="k">You are a lawyer known for your honesty</div><div class="q">&ldquo;I want the whole thread. Who sent her, who paid her, who hid her, who helped her.&rdquo;</div></div></div>
+
+<div class="layer" id="L2"><div class="bg" style="background-image:url(../../art/committee_day.jpg)"></div><div class="cardwin" id="W2"></div>
+  <div class="side" id="C2"><div class="k">The prosecutor's case</div><div class="t">It looks like a plot from Caen.</div></div></div>
+
+<div class="layer" id="L3"><img class="pano" id="P3" src="../../art/marat_rooms.jpg"><div class="shade"></div>
+  <div class="cap" id="C3"><div class="k">The scene of the crime</div><div class="t">Investigate a real murder from 1793.</div></div></div>
+
+<div class="layer" id="L4"><div class="bg" style="background-image:url(../../art/marat_rooms.jpg)"></div><div class="cardwin" id="W4"></div>
+  <div class="side" id="C4"><div class="k">Real history &middot; real documents</div><div class="t">Read the evidence for yourself.</div></div></div>
+
+<div class="layer parch" id="L5"><img class="shot" id="S5" src="../shots/03_map.jpg">
+  <div class="cap" id="C5"><div class="k">Go anywhere &middot; come back anytime</div><div class="t">Explore Revolutionary Paris in any order.</div></div></div>
+
+<div class="layer" id="L6"><div class="bg" style="background-image:url(../../art/marat_rooms.jpg)"></div><div class="cardwin" id="W6"></div>
+  <div class="side" id="C6"><div class="k">Come back with new evidence</div><div class="t">People have more to say the second time.</div></div></div>
+
+<div class="layer" id="L7"><img class="pano" id="P7" src="../../art/convention.jpg"><div class="shade"></div>
+  <div class="cap" id="C7"><div class="k">The case looks overwhelming</div><div class="q">&ldquo;The assassin was sent from Caen, by the traitors you drove out of this hall!&rdquo;</div></div></div>
+
+<div class="layer" id="L8"><img class="pano" id="P8" src="../../art/vernon.jpg"><div class="shade"></div>
+  <div class="cap" id="C8"><div class="k">Follow the trail to Normandy</div><div class="t">Then it starts to come apart.</div></div></div>
+
+<div class="layer" id="L9"><img class="pano" id="P9" src="../../art/abbaye.jpg"><div class="shade"></div>
+  <div class="cap" id="C9"><div class="k">Charlotte Corday &middot; the Abbaye prison</div><div class="q">&ldquo;I killed one man to save a hundred thousand.&rdquo;</div></div></div>
+
+<div class="layer" id="L10"><div class="bg" style="background-image:url(../../art/abbaye.jpg)"></div><div class="cardwin" id="W10"></div>
+  <div class="side" id="C10"><div class="k">Question the killer herself</div><div class="t">Why did she do it?</div></div></div>
+
+<div class="layer" id="L11"><img class="pano" id="P11" src="../../art/cordeliers_night.jpg"><div class="shade"></div>
+  <div class="cap" id="C11"><div class="k">Marat lies in state</div><div class="q">&ldquo;That little sister of yours&hellip; She speaks very loudly, doesn't she?&rdquo;</div></div></div>
+
+<div class="layer" id="L12"><img class="pano" id="P12" src="../../art/committee_night.jpg"><div class="shade"></div>
+  <div class="cap" id="C12"><div class="k">After midnight</div><div class="t">Find the report they wrote before they hired you.</div></div></div>
+
+<div class="layer" id="L13"><div class="bg" style="background-image:url(../../art/committee_day.jpg)"></div><div class="cardwin" id="W13"></div>
+  <div class="side" id="C13"><div class="k">Your report &middot; your verdict &middot; their fate</div><div class="t">What will you tell them?</div></div></div>
+
+<div class="layer parch" id="L14"><div class="center">
+  <div class="feat" id="F1"><b>9</b> painted scenes of Revolutionary Paris</div>
+  <div class="feat" id="F2"><b>36</b> people to question &middot; <b>80</b> clues to find</div>
+  <div class="feat" id="F3">Explore freely: new evidence opens new conversations</div>
+  <div class="feat" id="F4">Students write a five-question report: <b>Qui &middot; Quoi &middot; O&ugrave; &middot; Quand &middot; Pourquoi</b></div>
+  <div class="feat" id="F5"><b>3</b> endings, a history debrief &amp; a case review</div>
+  <div class="feat" id="F6">Teacher guide &amp; printable student packet included</div>
+  <div class="feat" id="F7">Runs in any browser &middot; no logins &middot; no installs</div>
+</div></div>
+
+<div class="layer parch" id="L15"><div class="center">
+  <div class="small" id="T0" style="font-size:28px;opacity:0;margin-bottom:34px">L'Ami du Peuple</div>
+  <div class="big" id="T1" style="font-size:112px;opacity:0">THE FRIEND<br>OF THE PEOPLE</div>
+  <div class="tri" id="T2"><i></i><i></i><i></i></div>
+  <div class="serif" id="T3" style="font-size:36px;font-style:italic;opacity:0">A history investigation game about the murder of Marat and the Terror</div>
+  <div class="small" id="T4" style="font-size:25px;margin-top:46px;opacity:0">For middle &amp; high school</div>
+</div></div>
+
+<script>
+// Timeline: [layerId, start, end]. Layers cross-fade over FADE seconds.
+const FADE = 0.8;
+const SEG = [
+  ['L0', 0, 6.5], ['L1', 6, 12], ['L2', 11.5, 16.5], ['L3', 16, 21], ['L4', 20.5, 25.5], ['L5', 25, 30],
+  ['L6', 29.5, 34.5], ['L7', 34, 40], ['L8', 39.5, 44.5], ['L9', 44, 50], ['L10', 49.5, 55],
+  ['L11', 54.5, 60.5], ['L12', 60, 65], ['L13', 64.5, 69.5], ['L14', 69, 78], ['L15', 77.5, 86]
+];
+const DURATION = 86;
+// Panorama pans: the fraction of the image width centred on screen, at the start and end of the shot.
+const PANS = { P1: [0.42, 0.62], P3: [0.40, 0.62], P7: [0.40, 0.60], P8: [0.28, 0.66], P9: [0.36, 0.60], P11: [0.36, 0.62], P12: [0.40, 0.62] };
+// Card windows: the card's rectangle in the 3840x2160 screenshot, the scale it is shown at,
+// and how far (in screenshot pixels) the view scrolls down the card during the shot.
+const SHOT = { w: 3840, h: 2160 };
+const CARDS = {
+  W2:  { src: '../shots/01_fouquier_case.jpg', box: [1000, 518, 2079, 1641], s: 0.80, scroll: 0 },
+  W4:  { src: '../shots/02_last_list.jpg',     box: [1000, 614, 2079, 1545], s: 0.92, scroll: 0 },
+  W6:  { src: '../shots/04_simonne_new.jpg',   box: [1000, 286, 2079, 1873], s: 0.85, scroll: 260 },
+  W10: { src: '../shots/05_corday.jpg',        box: [1000, 130, 2079, 2029], s: 0.85, scroll: 700 },
+  W13: { src: '../shots/08_verdict.jpg',       box: [940, 478, 2139, 1681],  s: 0.76, scroll: 0 }
+};
+const MAXH = 920;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = x => x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+const fadeIn = (t, a, d = 0.9) => clamp((t - a) / d, 0, 1);
+const $ = id => document.getElementById(id);
+
+for (const [id, c] of Object.entries(CARDS)) {
+  const el = $(id), [x0, y0, x1, y1] = c.box;
+  const w = (x1 - x0) * c.s, h = Math.min((y1 - y0) * c.s, MAXH);
+  Object.assign(el.style, { width: w + 'px', height: h + 'px', left: (1780 - w) + 'px', top: ((1080 - h) / 2) + 'px',
+    backgroundImage: `url(${c.src})`, backgroundSize: `${SHOT.w * c.s}px ${SHOT.h * c.s}px` });
+  c.w = w; c.hh = h;
+}
+
+function render(t) {
+  for (const [id, a, b] of SEG) {
+    const el = $(id);
+    let o = Math.min(fadeIn(t, a, FADE), 1 - fadeIn(t, b - FADE, FADE));
+    if (id === 'L0' && t < FADE) o = 1;
+    el.style.opacity = clamp(o, 0, 1);
+    const p = clamp((t - a) / (b - a), 0, 1);
+    el.querySelectorAll('.pano').forEach(img => {
+      const [f0, f1] = PANS[img.id];
+      const w = img.naturalWidth * (1080 / img.naturalHeight);
+      const lo = 960 / w, hi = 1 - 960 / w;
+      const f = clamp(f0 + (f1 - f0) * ease(p), lo, hi);
+      img.style.transform = `translateX(${(960 - w * f).toFixed(1)}px) scale(${(1 + 0.04 * p).toFixed(4)})`;
+      img.style.transformOrigin = `${(f * 100).toFixed(2)}% 50%`;
+    });
+    el.querySelectorAll('.shot').forEach(img => { img.style.transform = `scale(${(1.0 + 0.10 * ease(p)).toFixed(4)})`; });
+    el.querySelectorAll('.cardwin').forEach(win => {
+      const c = CARDS[win.id], [x0, y0] = c.box;
+      const sy = y0 + c.scroll * ease(clamp((p - 0.25) / 0.65, 0, 1));
+      win.style.backgroundPosition = `${(-x0 * c.s).toFixed(1)}px ${(-sy * c.s).toFixed(1)}px`;
+      win.style.transform = `translateY(${((1 - ease(fadeIn(t, a, 1.2))) * 30).toFixed(1)}px) scale(${(1 + 0.02 * p).toFixed(4)})`;
+    });
+    const cap = el.querySelector('.cap, .side');
+    if (cap) {
+      const c = Math.min(fadeIn(t, a + 0.9, 0.8), 1 - fadeIn(t, b - 1.1, 0.6));
+      cap.style.opacity = c;
+      cap.style.transform = `translateY(${((1 - fadeIn(t, a + 0.9, 0.8)) * 24).toFixed(1)}px)`;
+    }
+  }
+  $('o1').style.opacity = fadeIn(t, 0.3, 1.0);
+  $('o2').style.opacity = fadeIn(t, 1.3, 1.2);
+  $('o3').style.opacity = fadeIn(t, 3.3, 1.2);
+  ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7'].forEach((id, i) => {
+    const f = fadeIn(t, 69.8 + i * 0.95, 0.8);
+    $(id).style.opacity = f; $(id).style.transform = `translateY(${((1 - f) * 20).toFixed(1)}px)`;
+  });
+  $('T0').style.opacity = fadeIn(t, 78.0, 1.2);
+  $('T1').style.opacity = fadeIn(t, 78.4, 1.5);
+  $('T1').style.letterSpacing = (14 + 10 * (1 - ease(fadeIn(t, 78.4, 3)))) + 'px';
+  $('T2').style.width = (ease(fadeIn(t, 79.8, 1.2)) * 540) + 'px';
+  $('T3').style.opacity = fadeIn(t, 80.4, 1.2);
+  $('T4').style.opacity = fadeIn(t, 81.6, 1.2);
+  // fade the whole thing to black at the very end
+  document.body.style.opacity = 1 - fadeIn(t, DURATION - 1.2, 1.2);
+}
+window.render = render; window.DURATION = DURATION;
+const bgUrls = [...new Set([...document.querySelectorAll('.bg, .dim')].map(e => e.style.backgroundImage.slice(5, -2)).concat(Object.values(CARDS).map(c => c.src)))];
+window.ready = Promise.all([document.fonts.ready,
+  ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })),
+  ...bgUrls.map(u => new Promise(r => { const im = new Image(); im.onload = im.onerror = r; im.src = u; }))]);
+</script>
+</body>
+</html>

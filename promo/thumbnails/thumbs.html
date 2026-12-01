@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Friend of the People Thumbnails</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 2000px; height: 2000px; overflow: hidden; background: #0d0906; }
+  .thumb { position: absolute; inset: 0; display: none; overflow: hidden; font-family: 'Libre Baskerville', serif; }
+  .thumb.on { display: block; }
+  .parch { background: radial-gradient(ellipse at 50% 45%, #2e2216 0%, #150f09 62%, #070504 100%); }
+  .kick { font-family: 'Cinzel', serif; font-weight: 600; color: #e2be62; letter-spacing: 12px; text-transform: uppercase; text-align: center; }
+  .head { font-family: 'Cinzel', serif; font-weight: 700; color: #f4ead2; text-align: center; line-height: 1.04; text-shadow: 0 6px 30px #000; }
+  .tri { display: flex; height: 7px; margin: 0 auto; }
+  .tri i { flex: 1; } .tri i:nth-child(1) { background: #2f4f9a; } .tri i:nth-child(2) { background: #efe9dc; } .tri i:nth-child(3) { background: #b5302a; }
+  .line { font-size: 54px; color: #efe3c4; text-align: center; line-height: 1.4; }
+  .line b { font-family: 'Cinzel', serif; color: #e2be62; }
+  .frame { position: absolute; border: 3px solid #8a6a32; border-radius: 10px; box-shadow: 0 30px 80px rgba(0,0,0,0.85); overflow: hidden; background-repeat: no-repeat; }
+  .card { position: absolute; border-radius: 6px; box-shadow: 0 30px 80px rgba(0,0,0,0.85); background-repeat: no-repeat; }
+  .card.fadeb::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 190px; border-radius: 0 0 6px 6px;
+    background: linear-gradient(to bottom, rgba(242,231,201,0), rgba(242,231,201,1) 78%); }
+
+  /* 1: cover */
+  #t1 .art { position: absolute; left: 0; top: 0; width: 2000px; height: 1320px; background: url(../../art/cordeliers_night.jpg) no-repeat; }
+  #t1 .fade { position: absolute; left: 0; right: 0; top: 760px; height: 580px; background: linear-gradient(to bottom, rgba(13,9,6,0), #0d0906 92%); }
+  #t1 .box { position: absolute; left: 0; right: 0; top: 1120px; text-align: center; }
+
+  /* 2: the map */
+  .pin { position: absolute; transform: translate(-50%, -50%); }
+  .pin .dot { width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle, #ffe08a 0%, #f0a830 55%, rgba(240,168,48,0) 100%); box-shadow: 0 0 26px #ffb020; margin: 0 auto; }
+  .pin .lab { margin-top: 8px; white-space: nowrap; font-family: 'Cinzel', serif; font-weight: 700; font-size: 40px; color: #fff7e6; background: rgba(15,10,6,0.78);
+    border: 2px solid rgba(226,190,98,0.7); border-radius: 10px; padding: 6px 18px; text-align: center; }
+  .pin .lab.locked { color: #d8d8d8; border-color: rgba(200,200,200,0.6); }
+
+  /* 4: what's included */
+  .page { position: absolute; width: 520px; height: 673px; background-size: cover; border-radius: 4px; box-shadow: 0 24px 60px rgba(0,0,0,0.8); border: 1px solid #c9bda4; }
+  .checks { position: absolute; left: 230px; right: 150px; top: 1330px; }
+  .check { display: flex; align-items: flex-start; margin-bottom: 34px; font-size: 52px; color: #efe3c4; line-height: 1.3; }
+  .check .tick { flex: none; width: 64px; height: 64px; border-radius: 50%; background: #c99a3c; margin-right: 34px; margin-top: 2px; position: relative; }
+  .check .tick::after { content: ''; position: absolute; left: 22px; top: 11px; width: 16px; height: 32px; border: solid #160f08; border-width: 0 8px 8px 0; transform: rotate(45deg); }
+  .check b { font-family: 'Cinzel', serif; color: #e2be62; }
+</style>
+</head>
+<body>
+
+<!-- 1: COVER -->
+<div class="thumb" id="t1">
+  <div class="art" id="art1"></div><div class="fade"></div>
+  <div class="box">
+    <div class="kick" style="font-size:52px">Paris &middot; July 1793</div>
+    <div class="head" style="font-size:176px;letter-spacing:12px;margin-top:34px">THE FRIEND<br>OF THE PEOPLE</div>
+    <div class="tri" style="width:680px;margin-top:44px"><i></i><i></i><i></i></div>
+    <div class="line" style="font-style:italic;font-size:62px;margin-top:40px">Who sent the woman who killed Marat?<br>Investigate. Then decide.</div>
+    <div class="kick" style="font-size:44px;letter-spacing:7px;margin-top:44px">History Investigation Game &middot; Grades 7&ndash;10</div>
+  </div>
+</div>
+
+<!-- 2: EXPLORE PARIS -->
+<div class="thumb parch" id="t2">
+  <div class="kick" style="position:absolute;left:0;right:0;top:120px;font-size:48px">Investigate in any order</div>
+  <div class="head" style="position:absolute;left:0;right:0;top:200px;font-size:132px">Explore<br>Revolutionary Paris</div>
+  <div class="frame" id="map2" style="left:80px;top:560px;width:1840px;height:780px;background-image:url(../../art/paris_map.jpg);background-size:1840px 780px"></div>
+  <div class="line" style="position:absolute;left:100px;right:100px;top:1440px"><b>6</b> places to investigate &middot; come back anytime</div>
+  <div class="line" style="position:absolute;left:100px;right:100px;top:1560px">New evidence opens new conversations.</div>
+  <div class="line" style="position:absolute;left:100px;right:100px;top:1680px;font-style:italic;color:#d9cba8;font-size:48px">Locked doors, prison passes, a night ride to Normandy:<br>students follow the trail wherever it leads.</div>
+</div>
+
+<!-- 3: INVESTIGATE -->
+<div class="thumb parch" id="t3">
+  <div class="head" style="position:absolute;left:0;right:0;top:110px;font-size:122px">Question witnesses.<br>Weigh the evidence.</div>
+  <div class="card fadeb" id="c3a" style="left:120px;top:470px;transform:rotate(-2.5deg)"></div>
+  <div class="card" id="c3b" style="left:1060px;top:560px;transform:rotate(2.5deg)"></div>
+  <div class="line" style="position:absolute;left:100px;right:100px;top:1590px">Real people &middot; real documents &middot; red herrings</div>
+  <div class="line" style="position:absolute;left:100px;right:100px;top:1710px;font-style:italic;color:#d9cba8;font-size:50px">Then uncover the report that was written<br>before the investigation began.</div>
+</div>
+
+<!-- 4: WHAT'S INCLUDED -->
+<div class="thumb parch" id="t4">
+  <div class="head" style="position:absolute;left:0;right:0;top:110px;font-size:126px">What&rsquo;s Included</div>
+  <div class="frame" style="left:90px;top:360px;width:1180px;height:664px;background-image:url(../shots/03_map.jpg);background-size:1180px 664px"></div>
+  <div class="kick" style="position:absolute;left:90px;width:1180px;top:1052px;font-size:38px;letter-spacing:6px">The game &middot; runs in any browser</div>
+  <div class="page" style="left:1190px;top:330px;background-image:url(../assets/guide_p1.jpg);transform:rotate(-7deg)"></div>
+  <div class="page" style="left:1330px;top:390px;background-image:url(../assets/guide_answer_key.jpg);transform:rotate(-1deg)"></div>
+  <div class="page" style="left:1450px;top:470px;background-image:url(../assets/packet_p1.jpg);transform:rotate(6deg)"></div>
+  <div class="checks">
+    <div class="check"><div class="tick"></div><div>The game: <b>9</b> painted scenes, <b>36</b> people, <b>80</b> clues</div></div>
+    <div class="check"><div class="tick"></div><div>Teacher guide with answer key, rubric &amp; discussion questions</div></div>
+    <div class="check"><div class="tick"></div><div>Printable student packet</div></div>
+    <div class="check"><div class="tick"></div><div>A five-question report, <b>3</b> endings &amp; a history debrief</div></div>
+  </div>
+</div>
+
+<script>
+// Cover: centre the bier and banner of the Cordeliers painting in the top of the square.
+(function () {
+  const H = 1320, imgW = 4096, imgH = 1016, centre = 0.48;
+  const w = imgW * H / imgH;
+  const el = document.getElementById('art1');
+  el.style.backgroundSize = `${w}px ${H}px`;
+  el.style.backgroundPosition = `${-(centre * w - 1000)}px 0px`;
+})();
+
+// Map pins, at each place's hotspot position in the game.
+const PINS = [
+  [0.24, 0.50, "Marat's Funeral"], [0.24, 0.74, "Marat's Rooms"], [0.275, 0.25, 'The Abbaye Prison'],
+  [0.52, 0.18, 'Road to Normandy', true], [0.665, 0.27, 'The Convention'], [0.83, 0.42, 'The Committee'], [0.875, 0.64, 'The Palais-Royal']
+];
+const map = document.getElementById('map2');
+for (const [x, y, label, locked] of PINS) {
+  const pin = document.createElement('div');
+  pin.className = 'pin';
+  pin.style.left = (x * 1840) + 'px'; pin.style.top = (y * 780 + 20) + 'px';
+  pin.innerHTML = `<div class="dot"></div><div class="lab${locked ? ' locked' : ''}">${label}</div>`;
+  map.appendChild(pin);
+}
+
+// Card close-ups from the 3840x2160 gameplay screenshots: [file, x0, y0, x1, y1, scale]
+function card(id, file, x0, y0, x1, y1, s) {
+  const el = document.getElementById(id);
+  Object.assign(el.style, { width: ((x1 - x0) * s) + 'px', height: ((y1 - y0) * s) + 'px',
+    backgroundImage: `url(../shots/${file})`, backgroundSize: `${3840 * s}px ${2160 * s}px`,
+    backgroundPosition: `${-x0 * s}px ${-y0 * s}px` });
+}
+card('c3a', '05_corday.jpg', 1000, 130, 2079, 1560, 0.76);
+card('c3b', '06_report_written.jpg', 1000, 516, 2079, 1643, 0.76);
+
+const n = new URLSearchParams(location.search).get('n') || '1';
+document.getElementById('t' + n).classList.add('on');
+window.ready = Promise.all([document.fonts.ready, ...[...document.querySelectorAll('[style*="url("], #art1, .card')].map(el => {
+  const m = getComputedStyle(el).backgroundImage.match(/url\("?(.*?)"?\)/);
+  return m ? new Promise(r => { const im = new Image(); im.onload = im.onerror = r; im.src = m[1]; }) : 1;
+})]);
+</script>
+</body>
+</html>
