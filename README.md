@@ -4,7 +4,7 @@ A point-and-click investigation game set in Paris in July 1793, built on the sam
 
 On the evening of 13 July 1793, Charlotte Corday talks her way into the rooms of Jean-Paul Marat, deputy and journalist, the "Friend of the People," and stabs him in his bath. Before dawn the Committee of General Security sends for you, Citizen Morel, a lawyer known for your honesty. They want an inquiry into the conspiracy that armed her, and the names of her accomplices. They want your report before her trial on the morning of the 17th.
 
-Everything you find says she acted alone. Slowly you work out what you are for. The Committee had its list long before Marat died, and the report with your name on it was written before they sent for you. They don't need an investigator. They need an honest man's signature.
+At first the case looks overwhelming. She visited the Girondins' headquarters in Caen. She carried a letter from their leader to a Girondin deputy in Paris. She struck on the very day their army marched. Then, piece by piece, the case comes apart, and slowly you work out what you are for. The Committee had its list long before Marat died, and the report with your name on it was written before they sent for you. They don't need an investigator. They need an honest man's signature.
 
 Open `index.html` in a browser to play. Everything runs locally, with no server needed. Progress saves automatically in the browser, the same as *Regnum*.
 
@@ -15,12 +15,12 @@ Open `index.html` in a browser to play. Everything runs locally, with no server 
 - **Act II is open.** A map of Paris, seen from the towers of Notre-Dame, lets you go anywhere in any order and come back as often as you like: Marat's rooms, the Palais-Royal and Corday's hotel, the Convention, the Abbaye prison, the Committee, and the road to Normandy.
   - **People have more to say when you come back.** Once you learn something elsewhere, the person who can answer it **glows brighter**, and the map puts a **gold dot** on their location. Going back opens a new exchange, marked *New*, at the top of their card.
   - **Some doors need something from somewhere else.** The jailer won't let you see Corday without a pass from the Committee. The road to Normandy needs an order for post horses, which you can only ask for once you know about the Caen coach. Locked places on the map are greyed out and say what you need.
-  - **New things turn up while you're away.** Corday's trunk and a seized letter appear on the Committee's table once you've found the people who lead to them.
-- **Act III is set again.** When you have seen enough, the bells of the Cordeliers call you to Marat's funeral at nightfall. The church's card on the map lists anything you still need to do first. Then you go to the Committee after midnight.
+  - **New things turn up while you're away.** Corday's trunk and a seized letter appear on the Committee's table once you've found the people who lead to them and asked Gaspard.
+- **Act III is set again.** *Marat's Funeral* is labelled on the map from the start. Its card lists anything you still need to do, and its label lights up when you're ready. Then you go to the Committee after midnight.
 - **Act IV is the report.** Five questions (*Qui? Quoi? Où? Quand? Pourquoi?*), then one question from the Committee, *Did the traitors of Caen send her?*, with three answers:
   - **Yes.** Sign the report they wrote.
   - **No.** Tell them she acted alone.
-  - **The conspiracy is in this room.** Accuse them, and risk your head.
+  - **The conspiracy is in this room.** Accuse them, and risk your head. This answer only appears if you read Fouquier's note, the altered list, or the witness statement in the Committee by night.
 
   Unless you accuse them, they then ask for **names**.
 
@@ -43,10 +43,17 @@ Open `index.html` in a browser to play. Everything runs locally, with no server 
 
 - **Abbaye pass:** talk to the jailer at the Abbaye, then go back to Gaspard at the Committee.
 - **Road to Normandy:** talk to the hostess at the Palais-Royal (she mentions the Caen coach), then go back to Gaspard.
-- **Barbaroux's letter:** talk to Lauze de Perret at the Convention. The letter then appears on the Committee's table.
+- **Barbaroux's letter:** talk to Lauze de Perret at the Convention, then go back to Gaspard. He puts the letter on the Committee's table.
 - **Corday's trunk:** talk to the hostess. The trunk then appears at the Committee.
 - **Nightfall needs:** Simonne (Marat's rooms), the cutler (Palais-Royal), Maubert's speech (Convention), Jean-Baptiste Hue (Vernon), and Corday (Abbaye).
 - **Filing the report needs:** Corday, and the report already written (the Committee by night).
+
+## How the mystery unfolds
+
+- **The case starts strong.** In Act I, Maubert and Fouquier lay out the real circumstantial case, the one the Committee actually made in July 1793. Corday visited Barbaroux at the Girondins' headquarters in Caen. She carried his letter and a parcel of Girondin pamphlets to the Girondin deputy Lauze de Perret. She struck on the day the Norman army marched. Her own *Address to the French* reads like a Girondin call to arms.
+- **Cracks appear in the city.** She paid for the knife herself. She didn't know Marat's address. Barbaroux's letter turns out to be about a nun's pension.
+- **The case collapses** at Vernon (the army ran, and the deputies in Caen thought she'd gone to Paris on an errand) and at the Abbaye (Corday herself).
+- **The cards report evidence. They don't draw conclusions.** People in the story argue their own case, and a few cards end with a question to point younger players in the right direction. What each clue *proves* is saved for the review screen, where every clue the student found is listed with a one-line explanation. A student who worked it out sees it confirmed. A student who missed something sees what it meant.
 
 ## Corday's motives are a clue
 
