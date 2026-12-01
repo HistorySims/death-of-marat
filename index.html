@@ -1940,12 +1940,12 @@ const GAME_DATA = {
       name:     'The Abbaye Prison',
       subtitle: 'Saint-Germain-des-Prés',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/abbaye.svg',
+      image:    'art/abbaye.jpg',
 
       hotspots: [
-        { id:'back_from_abbaye', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_abbaye', label:'Back into Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'abbaye_jailer', label:'The Jailer', x:0.08, y:0.54, type:'dialogue', kind:'ambiance', noPoi:true,
+        { id:'abbaye_jailer', label:'The Jailer', x:0.120, y:0.480, type:'dialogue', kind:'ambiance', noPoi:true,
           content:{ title:'The Jailer',
             desc:"The jailer of the Abbaye, a heavy man with a ring of iron keys and a register as thick as a Bible.",
             lines:[
@@ -1962,11 +1962,11 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'register', label:'The Prison Register', x:0.135, y:0.71, type:'document', kind:'clue',
+        { id:'register', label:'The Prison Register', x:0.137, y:0.680, type:'document', kind:'clue',
           content:{ title:'The Prison Register',
             text:"The register lies open on the jailer's table. Names, dates, reasons. 'Former noble.' 'Wife of an émigré.' 'Unpatriotic remarks.' 'Suspected of being a suspect.'\n\nThis summer the prisons of Paris hold something like fifteen hundred people. A year from now they will hold more than seven thousand.\n\nNear the bottom, in fresh ink: 'Corday, Marie-Anne-Charlotte. Assassination of the representative of the people Marat. Brought in after midnight on the 13th.'" } },
 
-        { id:'mouton', label:'The Prison Spy', x:0.22, y:0.51, type:'dialogue', kind:'herring',
+        { id:'mouton', label:'The Prison Spy', x:0.285, y:0.480, type:'dialogue', kind:'herring',
           debunk:"Prisons during the Terror really were full of informers, called moutons, 'sheep,' who sold stories about their fellow prisoners. This one is invented, and so is his story. Corday had no cellmate, a gendarme sat inside her room day and night, and the letters she wrote there say the opposite.",
           content:{ title:'The Prison Spy',
             desc:"A thin, smiling prisoner leaning against the corridor wall, who seems to be allowed to wander wherever he likes.",
@@ -1976,7 +1976,7 @@ const GAME_DATA = {
               "Through the wall, yes. Or the door. One of the two. Shall we say ten livres?"
             ] } },
 
-        { id:'gendarme_cell', label:'The Gendarme in Her Room', x:0.335, y:0.55, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
+        { id:'gendarme_cell', label:'The Gendarme in Her Room', x:0.450, y:0.620, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
           content:{ title:'The Gendarme in Her Room',
             desc:"A young gendarme on a stool just inside her door, his hat on his knee. His orders are never to leave her alone, day or night.",
             lines:[
@@ -1985,7 +1985,7 @@ const GAME_DATA = {
               "Talking through the wall? To who? There's nobody on either side of her. And I'd have heard. I don't sleep much in here, citizen."
             ] } },
 
-        { id:'corday', label:'Charlotte Corday', x:0.465, y:0.49, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
+        { id:'corday', label:'Charlotte Corday', x:0.575, y:0.520, type:'dialogue', kind:'clue', noPoi:true, requires:['abbaye_pass'],
           content:{ title:'Charlotte Corday',
             desc:"Marie-Anne-Charlotte Corday d'Armont, twenty-four, from Caen. Tall, with chestnut hair under a white linen cap, in a plain striped dress. She stands when you come in, as a well-brought-up young woman should, and sits again to finish the sentence she was writing before she gives you her attention.",
             lines:[
@@ -2059,27 +2059,27 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'ink_paper', label:'Ink and Paper', x:0.505, y:0.63, type:'object', kind:'trivial', requires:['abbaye_pass'],
+        { id:'ink_paper', label:'Ink and Paper', x:0.530, y:0.640, type:'object', kind:'trivial', requires:['abbaye_pass'],
           content:{ title:'Ink and Paper',
             text:"The Committee lets her have as much paper and ink as she likes. They read everything she writes. She writes beautifully, in a clear, upright hand.\n\nShe was educated by the nuns of the Abbaye-aux-Dames in Caen, one of the best convent schools in Normandy. When the Revolution closed the convents she went home, and read everything she could find: Plutarch, Rousseau, the newspapers. She is a descendant of Pierre Corneille, the great playwright, whose heroes always choose duty over their own lives." } },
 
-        { id:'letter_barbaroux', label:'Her Letter to Barbaroux', x:0.545, y:0.67, type:'document', kind:'clue', requires:['abbaye_pass'],
+        { id:'letter_barbaroux', label:'Her Letter to Barbaroux', x:0.565, y:0.665, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Letter to Barbaroux',
             text:"Several close-written pages on the little table. She knows the Committee will read every word, and she writes as if she doesn't care.\n\nAt the top: 'In the prison of the Abbaye, in the former room of Brissot, the second day of the preparation for peace.'\n\nShe tells Barbaroux the whole story. The coach, and the passengers who were 'good Montagnards,' and the young man who wanted to marry her. Her visits to Lauze de Perret. The knife. Marat in his bath. She admits she used a trick to get in. The plan was hers alone, she says, and she told nobody.\n\n'The second day of the preparation for peace.' She is counting the days since Marat died." } },
 
-        { id:'letter_father', label:'Her Letter to Her Father', x:0.58, y:0.71, type:'document', kind:'clue', requires:['abbaye_pass'],
+        { id:'letter_father', label:'Her Letter to Her Father', x:0.592, y:0.645, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Letter to Her Father',
             text:"A short letter, already folded and addressed to her father, Monsieur de Corday d'Armont, at Argentan in Normandy.\n\n'Forgive me, my dear papa, for having disposed of my existence without your permission. I have avenged many innocent victims, and I have prevented many other disasters.'\n\nShe asks him to remember a line by Corneille: 'The crime is the shame, and not the scaffold.'" } },
 
-        { id:'portrait_request', label:'Her Request', x:0.615, y:0.66, type:'document', kind:'clue', requires:['abbaye_pass'],
+        { id:'portrait_request', label:'Her Request', x:0.612, y:0.670, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Request',
             text:"A copy of a note she has sent to the Committee: 'Since I still have a few moments to live, may I hope, citizens, that you will allow me to have my portrait painted? I should like to leave this token of my memory to my friends.'\n\nThe Committee will say yes. On the 17th, in the Conciergerie, a painter named Jean-Jacques Hauer, who is also an officer of the National Guard, will paint her portrait. She will give him a lock of her hair." } },
 
-        { id:'window_abbaye', label:"Brissot's Room", x:0.70, y:0.20, type:'object', kind:'trivial', requires:['abbaye_pass'],
+        { id:'window_abbaye', label:"Brissot's Room", x:0.700, y:0.120, type:'object', kind:'trivial', requires:['abbaye_pass'],
           content:{ title:"Brissot's Room",
             text:"She dates her letters from 'the former room of Brissot.' Jacques-Pierre Brissot, one of the Girondin leaders, was caught on the road in June trying to escape, and was held in this very room. He has been moved on. She has his bed.\n\nIn October he will go to the guillotine with the others." } },
 
-        { id:'courtyard', label:'The Courtyard', x:0.89, y:0.50, type:'object', kind:'trivial',
+        { id:'courtyard', label:'The Courtyard', x:0.940, y:0.550, type:'object', kind:'trivial',
           content:{ title:'The Courtyard',
             text:"Through an arch, the empty yard of the old monastery, with weeds between the stones.\n\nTen months ago, on 2 September 1792, a crowd broke into this prison and killed the prisoners here, after 'trials' that lasted a minute each. The killing spread to the other prisons of Paris and went on for four days.\n\nPrisoners in the Abbaye still don't like to look out at that yard." } }
       ]
