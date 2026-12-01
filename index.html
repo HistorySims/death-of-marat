@@ -2090,10 +2090,10 @@ const GAME_DATA = {
       name:     'The Cordeliers',
       subtitle: 'Marat lies in state, 16 July',
       actLabel: 'Act III · The Martyr',
-      image:    'art/cordeliers_night.svg',
+      image:    'art/cordeliers_night.jpg',
 
       hotspots: [
-        { id:'hawker', label:'The Hawker', x:0.06, y:0.55, type:'dialogue', kind:'herring', noPoi:true,
+        { id:'hawker', label:'The Hawker', x:0.090, y:0.550, type:'dialogue', kind:'herring', noPoi:true,
           debunk:"Within days of Marat's death, rival journalists were printing newspapers in his name, each claiming to say what Marat would have said. One, by the former priest Jacques Roux, called itself 'The Publicist of the French Republic, by the Ghost of Marat.' Simonne Évrard publicly denounced them for stealing his name. When a man becomes a martyr, everyone wants to speak for him.",
           content:{ title:'The Hawker',
             desc:"A street hawker at the church door with a tray of tin medallions and a bundle of new newspapers.",
@@ -2103,7 +2103,7 @@ const GAME_DATA = {
               "Who writes it? His spirit, citizen. Through a very reliable former priest."
             ] } },
 
-        { id:'speaker', label:'The Speaker', x:0.135, y:0.38, type:'dialogue', kind:'herring', noPoi:true,
+        { id:'speaker', label:'The Speaker', x:0.225, y:0.450, type:'dialogue', kind:'herring', noPoi:true,
           debunk:"Corday paid for her own coach, her own hotel and her own knife. But the speaker got what he wanted. When the Girondins were tried in October, the case against them blamed them for Marat's murder, and twenty-one of them were guillotined.",
           content:{ title:'The Speaker',
             desc:"A sans-culotte in a red cap, up on a chair, his voice cracked from shouting since dusk.",
@@ -2113,7 +2113,7 @@ const GAME_DATA = {
               { who:'The Speaker', text:"Then let the Tribunal do its work, and quickly, or we will do it ourselves!" }
             ] } },
 
-        { id:'lacombe', label:'Claire Lacombe', x:0.22, y:0.50, type:'dialogue', kind:'ambiance',
+        { id:'lacombe', label:'Claire Lacombe', x:0.300, y:0.520, type:'dialogue', kind:'ambiance',
           content:{ title:'Claire Lacombe',
             desc:"Claire Lacombe, an actress, twenty-eight, a leader of the Society of Revolutionary Republican Women. Tricolour sash, red cap, and a voice trained to fill a theatre.",
             lines:[
@@ -2122,7 +2122,7 @@ const GAME_DATA = {
               "They will let us weep for him, citizen. They will not let us vote. Mark my words: the men in that Convention are more frightened of us than of the Austrians."
             ] } },
 
-        { id:'margot', label:'Margot', x:0.295, y:0.56, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'margot', label:'Margot', x:0.355, y:0.620, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Margot',
             desc:"Your sister, seventeen, a seamstress. Red cap, tricolour sash, tears on her face. She grabs both your hands.",
             lines:[
@@ -2132,7 +2132,7 @@ const GAME_DATA = {
               { narr:"She doesn't wait for an answer. She is already throwing flowers." }
             ] } },
 
-        { id:'simonne_night', label:'Simonne Évrard', x:0.375, y:0.62, type:'dialogue', kind:'ambiance',
+        { id:'simonne_night', label:'Simonne Évrard', x:0.420, y:0.620, type:'dialogue', kind:'ambiance',
           content:{ title:'Simonne Évrard, at the Bier',
             desc:"Simonne Évrard stands at the foot of the bier in black, receiving no one.",
             lines:[
@@ -2140,19 +2140,19 @@ const GAME_DATA = {
               "Did you find your army of plotters, citizen?"
             ] } },
 
-        { id:'banner', label:'The Banner', x:0.44, y:0.13, type:'object', kind:'trivial',
+        { id:'banner', label:'The Banner', x:0.475, y:0.130, type:'object', kind:'trivial',
           content:{ title:'The Banner',
             text:"MARAT, L'AMI DU PEUPLE. Marat, the Friend of the People.\n\nBy the autumn there will be busts of Marat in every section, streets and towns named after him, and babies baptised Marat. His heart will hang in an urn in the Cordeliers Club, where people will speak to it like a saint's relic." } },
 
-        { id:'bier', label:'The Bier', x:0.45, y:0.45, type:'object', kind:'clue',
+        { id:'bier', label:'The Bier', x:0.480, y:0.470, type:'object', kind:'clue',
           content:{ title:'The Bier',
             text:"Marat lies high on a platform in the middle of the old church, under a tricolour flag drawn up to his chest, with a white cloth round his head the way he wore it in his bath. Candles burn all round him. Bowls of perfume smoke at the corners, because it is July and very hot, and the painter has had some difficult arrangements to make.\n\nOne arm lies outside the flag, holding a pen.\n\nIt looks less like a dead man than like a picture of one. That is the idea." } },
 
-        { id:'bath_display', label:'The Bath on Display', x:0.535, y:0.72, type:'object', kind:'clue',
+        { id:'bath_display', label:'The Bath on Display', x:0.585, y:0.750, type:'object', kind:'clue',
           content:{ title:'The Bath on Display',
             text:"Beside the platform, on a low stand, his copper bath, the one you saw in the rue des Cordeliers. The wooden crate he used for a table stands beside it.\n\nPeople file past slowly, the way pilgrims file past a saint's relics. Many of them touch the bath. Some kiss it." } },
 
-        { id:'david', label:'Jacques-Louis David', x:0.615, y:0.50, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'david', label:'Jacques-Louis David', x:0.760, y:0.520, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Jacques-Louis David',
             desc:"The greatest painter in France, deputy for Paris, and designer of the Revolution's festivals. A swelling on one cheek thickens his speech. He is sketching the bier with total concentration.",
             lines:[
@@ -2162,11 +2162,11 @@ const GAME_DATA = {
               "Did he write such a note? Citizen. I am not painting what happened. I am painting what it meant."
             ] } },
 
-        { id:'heart_urn', label:'The Urn', x:0.69, y:0.64, type:'object', kind:'trivial',
+        { id:'heart_urn', label:'The Urn', x:0.715, y:0.650, type:'object', kind:'trivial',
           content:{ title:'The Urn',
             text:"An empty urn on a little table, tied with black ribbon. Marat's heart is to be kept in it and hung from the ceiling of the Cordeliers Club. At the ceremony a speaker will cry out, 'O heart of Jesus! O heart of Marat!'\n\nThe Revolution has closed the churches. It has not stopped people from needing saints." } },
 
-        { id:'maubert_funeral', label:'Citizen Maubert', x:0.77, y:0.48, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'maubert_funeral', label:'Citizen Maubert', x:0.855, y:0.550, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Maubert, Behind a Pillar',
             desc:"Maubert finds you in the crowd and steers you behind a pillar, one heavy arm round your shoulders, as if you were old friends.",
             lines:[
@@ -2176,7 +2176,7 @@ const GAME_DATA = {
               { narr:"He pats your cheek, twice, and is gone." }
             ] } },
 
-        { id:'gaspard_funeral', label:'Gaspard the Clerk', x:0.85, y:0.53, type:'dialogue', kind:'clue',
+        { id:'gaspard_funeral', label:'Gaspard the Clerk', x:0.965, y:0.550, type:'dialogue', kind:'clue',
           content:{ title:'Gaspard, in the Crowd',
             desc:"Gaspard, in a dark coat, without his wig. You almost didn't recognise him. He brushes past you in the crush.",
             lines:[
@@ -2185,7 +2185,7 @@ const GAME_DATA = {
               "There is something you need to read before you sign anything, citizen. I wrote it. I have been ashamed of it for three days."
             ] } },
 
-        { id:'funeral', label:'The Funeral', x:0.94, y:0.30, type:'object', kind:'trivial',
+        { id:'funeral', label:'The Funeral', x:0.955, y:0.240, type:'object', kind:'trivial',
           content:{ title:'The Funeral',
             text:"Late tonight the funeral procession will wind through the streets by torchlight, with music and drums and thousands walking behind, and Marat will be buried under the trees in the Cordeliers garden.\n\nIn September 1794 he will be dug up and carried into the Panthéon with great ceremony. In February 1795, after the Terror, he will be carried out again, quietly." } }
       ],
