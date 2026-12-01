@@ -1400,14 +1400,14 @@ const GAME_DATA = {
       name:     'Paris',
       subtitle: 'From the towers of Notre-Dame',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/paris_map.svg',
+      image:    'art/paris_map.jpg',
 
       hotspots: [
-        { id:'pantheon', label:'The Panthéon', x:0.04, y:0.36, type:'object', kind:'trivial',
+        { id:'pantheon', label:'The Panthéon', x:0.080, y:0.170, type:'object', kind:'trivial',
           content:{ title:'The Panthéon',
             text:"Far off to the left, on its hill, the new dome of Sainte-Geneviève, which the Revolution has turned into the Panthéon: a tomb for the great men of France. Mirabeau, the great speaker of 1789, was buried there in 1791.\n\nIn 1794 Mirabeau will be thrown out, because letters turned up showing he had secretly taken money from the King, and Marat will be carried in to take his place. A few months after that, Marat will be carried out again. Glory moves fast this year." } },
 
-        { id:'cordeliers_church', label:"Marat's Funeral", x:0.105, y:0.56, type:'object', kind:'ambiance', showLabel:true,
+        { id:'cordeliers_church', label:"Marat's Funeral", x:0.240, y:0.500, type:'object', kind:'ambiance', showLabel:true,
           goto:'cordeliers_night', gotoText:'Go to the Funeral at Nightfall',
           gotoNote:"Once night falls, the inquiry in the city is over. Make sure you have seen everything you need first.",
           gotoRequires:['simonne', 'cutler', 'maubert_rostrum', 'jb_hue', 'corday'],
@@ -1421,43 +1421,43 @@ const GAME_DATA = {
           content:{ title:'The Church of the Cordeliers',
             text:"Down in the Left Bank, the old church of the Cordeliers convent, where the Cordeliers Club meets. All day, workmen have been carrying in black cloth and tricolour bunting.\n\nMarat's body will lie in state here on the evening of the 16th, before his funeral. The painter David is arranging everything. All Paris will be there when the bells ring." } },
 
-        { id:'go_marat', label:"Marat's Rooms", x:0.19, y:0.64, type:'navigation', goto:'marat_rooms' },
+        { id:'go_marat', label:"Marat's Rooms", x:0.240, y:0.740, type:'navigation', goto:'marat_rooms' },
 
-        { id:'sections', label:'The Forty-Eight Sections', x:0.265, y:0.74, type:'object', kind:'trivial',
+        { id:'sections', label:'The Forty-Eight Sections', x:0.120, y:0.420, type:'object', kind:'trivial',
           content:{ title:'The Forty-Eight Sections',
             text:"Paris is divided into forty-eight neighbourhoods called sections, each with its own assembly, its own revolutionary committee, and its own battalion of the National Guard. The sections meet in the evenings, in old churches with the saints taken down. Anyone may speak.\n\nWhen the sections march together, as they did on the 2nd of June, the Convention does what they say. Marat lived in the section of the Théâtre-Français. Within weeks it will be renamed the section of Marat." } },
 
-        { id:'go_abbaye', label:'The Abbaye Prison', x:0.33, y:0.50, type:'navigation', goto:'abbaye' },
+        { id:'go_abbaye', label:'The Abbaye Prison', x:0.275, y:0.250, type:'navigation', goto:'abbaye' },
 
-        { id:'bells', label:'The Bells', x:0.36, y:0.90, type:'object', kind:'trivial',
+        { id:'bells', label:'The Bells', x:0.040, y:0.450, type:'object', kind:'trivial',
           content:{ title:'The Bells',
-            text:"Beside you in the tower hangs one of the bells of Notre-Dame. Across Paris, church bells are being taken down and melted into cannon for the armies. Notre-Dame will keep only its great bell, Emmanuel.\n\nWhen the bells of Paris ring all together now, it is not for Mass. It is the tocsin: the alarm that calls the sections into the streets." } },
+            text:"Somewhere above you in this tower hang the bells of Notre-Dame. Across Paris, church bells are being taken down and melted into cannon for the armies. Notre-Dame will keep only its great bell, Emmanuel.\n\nWhen the bells of Paris ring all together now, it is not for Mass. It is the tocsin: the alarm that calls the sections into the streets." } },
 
-        { id:'kings_judah', label:'The Stone Kings', x:0.45, y:0.92, type:'object', kind:'trivial',
+        { id:'kings_judah', label:'The Stone Kings', x:0.200, y:0.920, type:'object', kind:'trivial',
           content:{ title:'The Stone Kings',
             text:"Lean over the parapet and you can see them, below you on the front of the cathedral: a long row of twenty-eight stone kings. They are the kings of Judah from the Bible, but most Parisians think they are kings of France.\n\nIn October a crowd will pull them down and knock off their heads. In 1977, workmen digging under a Paris courtyard will find twenty-one of those heads, buried carefully side by side by someone who could not bear to see them thrown away." } },
 
-        { id:'conciergerie', label:'The Conciergerie', x:0.48, y:0.66, type:'object', kind:'trivial',
+        { id:'conciergerie', label:'The Conciergerie', x:0.450, y:0.350, type:'object', kind:'trivial',
           content:{ title:'The Conciergerie',
             text:"Right below you on the island stand the pointed towers of the old royal palace, now the Palais de Justice. The Revolutionary Tribunal sits there. Underneath it is the Conciergerie, its prison.\n\nOn the 16th Charlotte Corday will be moved there. On the morning of the 17th she will be tried upstairs. Most people who go into the Conciergerie this year will not come out again." } },
 
-        { id:'pont_neuf', label:'The Pont-Neuf', x:0.52, y:0.52, type:'object', kind:'trivial',
+        { id:'pont_neuf', label:'The Pont-Neuf', x:0.600, y:0.480, type:'object', kind:'trivial',
           content:{ title:'The Pont-Neuf',
             text:"Where the river meets the tip of the island, the Pont-Neuf: the 'New Bridge,' which is in fact the oldest bridge in Paris. It is always crowded with hawkers, tooth-pullers, singers and pickpockets.\n\nIn the middle of it stood a bronze statue of King Henri IV on horseback. Last August a crowd pulled it down, and it was melted for cannon. The empty pedestal is still there." } },
 
-        { id:'go_vernon', label:'The Road to Normandy', x:0.56, y:0.27, type:'navigation', goto:'vernon', requires:['post_order'],
+        { id:'go_vernon', label:'The Road to Normandy', x:0.520, y:0.180, type:'navigation', goto:'vernon', requires:['post_order'],
           lockedTitle:'The Road to Normandy',
           lockedText:"Far to the west, beyond the hills, the road runs to Normandy and Caen. It is a hard night's ride to the army's lines near Vernon.\n\nYou would need an order for fresh post horses from the Committee, and a reason to go." },
 
-        { id:'laundry_boats', label:'The Washing Boats', x:0.60, y:0.72, type:'object', kind:'trivial',
+        { id:'laundry_boats', label:'The Washing Boats', x:0.560, y:0.680, type:'object', kind:'trivial',
           content:{ title:'The Washing Boats',
             text:"Long, flat washing boats moored along the Seine, roofed with canvas. Hundreds of laundresses earn their living on them, beating other people's linen clean in the river.\n\nParis drinks this water too. Water carriers fill their buckets a little upstream and sell it door to door." } },
 
-        { id:'go_convention', label:'The Convention', x:0.65, y:0.46, type:'navigation', goto:'convention' },
-        { id:'go_committee', label:'The Committee', x:0.725, y:0.52, type:'navigation', goto:'committee_day' },
-        { id:'go_palais', label:'The Palais-Royal', x:0.83, y:0.48, type:'navigation', goto:'palais_royal' },
+        { id:'go_convention', label:'The Convention', x:0.665, y:0.270, type:'navigation', goto:'convention' },
+        { id:'go_committee', label:'The Committee', x:0.830, y:0.420, type:'navigation', goto:'committee_day' },
+        { id:'go_palais', label:'The Palais-Royal', x:0.955, y:0.470, type:'navigation', goto:'palais_royal' },
 
-        { id:'montmartre', label:'Montmartre', x:0.94, y:0.25, type:'object', kind:'trivial',
+        { id:'montmartre', label:'Montmartre', x:0.860, y:0.150, type:'object', kind:'trivial',
           content:{ title:'Montmartre',
             text:"Away to the north, on its green hill, the windmills of the village of Montmartre turn slowly in the hot wind. They grind flour for the bakers of Paris, when there is wheat to grind.\n\nBefore the year is out the village will be renamed Mont-Marat." } }
       ]
