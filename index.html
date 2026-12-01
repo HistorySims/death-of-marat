@@ -1029,6 +1029,10 @@ body.ending-mode #card-overlay { z-index: 160; }
 .end-verdict small { display: block; font-size: 11px; font-style: italic; color: #8a6a48; margin-top: 3px; }
 
 /* EXPLORE MODE: news, locked doors, follow-up conversations */
+.hotspot-gold-label { color: rgba(255,214,140,0.95); font-style: normal; font-size: 11px; letter-spacing: 0.6px; }
+.end-cat-items { margin-top: 8px; }
+.end-cat-item { font-size: 12px; line-height: 1.55; color: #3a2a1a; margin-top: 5px; font-family: 'Libre Baskerville', serif; }
+.end-cat-item b { font-weight: 700; color: #5a3a1a; }
 .hotspot.news .hotspot-glow {
   background: radial-gradient(circle, rgba(255,222,110,1) 0%, rgba(255,165,30,0.6) 55%, transparent 100%);
   animation: news-pulse 1.3s ease-in-out infinite;
@@ -1243,7 +1247,7 @@ const GAME_DATA = {
 
         { id:'decree_june', label:'The Decree of 2 June', x:0.215, y:0.36, type:'document', kind:'clue',
           content:{ title:'The Decree of 2 June',
-            text:"A printed poster pasted on the panelling, curling at the corners.\n\nDECREE OF THE NATIONAL CONVENTION, 2 JUNE 1793. The following deputies are placed under arrest in their homes... Then twenty-nine names in two columns: Gensonné, Guadet, Brissot, Vergniaud, Pétion, Barbaroux, Buzot, Louvet, and the rest. Two ministers besides.\n\nThat day, armed men from the Paris sections surrounded the Convention with cannon and would not let the deputies leave until they voted the arrests. Marat was there, demanding them. These are the Girondins, the deputies who tried to have him put on trial in April.\n\nSome of them are still under guard in Paris. Others slipped away to Caen, in Normandy, and are calling on France to rise against Paris.\n\nThe date at the top is six weeks before Marat died." } },
+            text:"A printed poster pasted on the panelling, curling at the corners.\n\nDECREE OF THE NATIONAL CONVENTION, 2 JUNE 1793. The following deputies are placed under arrest in their homes... Then twenty-nine names in two columns: Gensonné, Guadet, Brissot, Vergniaud, Pétion, Barbaroux, Buzot, Louvet, and the rest. Two ministers besides.\n\nThat day, armed men from the Paris sections surrounded the Convention with cannon and would not let the deputies leave until they voted the arrests. Marat was there, demanding them. These are the Girondins, the deputies who tried to have him put on trial in April.\n\nSome of them are still under guard in Paris. Others slipped away to Caen, in Normandy, and are calling on France to rise against Paris." } },
 
         { id:'map_france', label:'The Map of France', x:0.305, y:0.34, type:'object', kind:'clue',
           content:{ title:'The Map of France',
@@ -1290,25 +1294,25 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'barbaroux_letter', label:"Barbaroux's Letter", x:0.435, y:0.70, type:'document', kind:'clue', requires:['duperret'],
+        { id:'barbaroux_letter', label:"Barbaroux's Letter", x:0.435, y:0.70, type:'document', kind:'clue', requires:['gaspard_seized'],
           content:{ title:"Barbaroux's Letter",
-            text:"Seized among Lauze de Perret's papers and laid on the table for you by Gaspard.\n\nA short letter from Charles Barbaroux, one of the deputies who escaped to Caen in June, to his friend Lauze de Perret. The bearer, Citizen Corday, is trying to recover some papers for a friend from her convent school, a former nun who needs her pension. Would Lauze de Perret please take her to the Ministry of the Interior and help her? There is also a packet of printed pamphlets for him.\n\nThat is all. Not one word about Marat, or Paris, or any plan.\n\nIf the Girondins had sent her to kill Marat, they gave her a very strange letter to carry: one that led straight back to their own friend." } },
+            text:"Seized among Lauze de Perret's papers and laid on the table for you by Gaspard.\n\nA short letter from Charles Barbaroux, one of the deputies who escaped to Caen in June, to his friend Lauze de Perret. The bearer, Citizen Corday, is trying to recover some papers for a friend from her convent school, a former nun who needs her pension. Would Lauze de Perret please take her to the Ministry of the Interior and help her? There is also a packet of printed pamphlets for him.\n\nThat is the whole letter." } },
 
         { id:'knife', label:'The Knife', x:0.475, y:0.72, type:'object', kind:'clue',
           content:{ title:'The Knife',
-            text:"In a small wooden box on the green cloth: an ordinary kitchen knife with a black wooden handle, the kind every household in France uses to cut bread and meat. It has been cleaned. Its cheap sheath lies beside it.\n\nThe blade is about as long as your hand, and new. Stamped near the handle is a cutler's mark and the words PALAIS-ROYAL.\n\nShe didn't bring it from Caen. She bought it here, in Paris, that morning." } },
+            text:"In a small wooden box on the green cloth: an ordinary kitchen knife with a black wooden handle, the kind every household in France uses to cut bread and meat. It has been cleaned. Its cheap sheath lies beside it.\n\nThe blade is about as long as your hand, and new. Stamped near the handle is a cutler's mark and the words PALAIS-ROYAL." } },
 
         { id:'corday_papers', label:'What She Carried', x:0.525, y:0.73, type:'document', kind:'clue',
           content:{ title:'What She Carried',
-            text:"Everything found on the prisoner, listed by the police and laid out in a row:\n\nA passport issued in Caen to Marie-Anne-Charlotte Corday, aged twenty-four.\nSome banknotes and a few coins.\nA thimble and a spool of thread. A little gold watch. A fan.\nHer baptismal certificate.\n\nWhy carry your baptismal certificate to Paris? It is the paper that proves who you are. She brought it so that, when it was over, nobody could say that the woman who did this had no name.\n\nShe did not expect to go home." } },
+            text:"Everything found on the prisoner, listed by the police and laid out in a row:\n\nA passport issued in Caen to Marie-Anne-Charlotte Corday, aged twenty-four.\nSome banknotes and a few coins.\nA thimble and a spool of thread. A little gold watch. A fan.\nHer baptismal certificate.\n\nWhy would anyone carry a baptismal certificate on a trip to Paris? It is the paper that proves who you are." } },
 
         { id:'address_french', label:'Address to the French', x:0.57, y:0.71, type:'document', kind:'clue',
           content:{ title:'Address to the French',
-            text:"Several pages, folded small, found pinned inside her dress. At the top: ADDRESS TO THE FRENCH, FRIENDS OF THE LAWS AND OF PEACE.\n\n'How long, O unhappy French, will you take pleasure in trouble and division?'\n\nShe writes that France is sliding into civil war, that a handful of men rule Paris by fear, and that Marat is the one who keeps stirring the fire. She has decided to kill him, she says, so that France can have peace. 'O France! Your rest depends on the laws being obeyed. I do not break them by killing Marat.'\n\nIt names no friends, no helpers, and no party. It is signed with one name: hers.\n\nA hired killer does not usually write an essay explaining why." } },
+            text:"Several pages, folded small, found pinned inside her dress. At the top: ADDRESS TO THE FRENCH, FRIENDS OF THE LAWS AND OF PEACE.\n\n'How long, O unhappy French, will you take pleasure in trouble and division?'\n\nIt reads like a Girondin pamphlet. The Mountain are 'anarchists' who rule Paris by fear. The deputies arrested in June were the true representatives of the people. The departments are rising, and Paris must be stopped. 'Frenchmen, you know your enemies. Rise up! March!'\n\nThen Marat: she has killed him, she writes, so that France can have peace. 'O France! Your rest depends on the laws being obeyed. I do not break them by killing Marat.'\n\nAt the bottom, one signature." } },
 
         { id:'commission', label:'Your Commission', x:0.615, y:0.73, type:'document', kind:'clue',
           content:{ title:'Your Commission',
-            text:"A sheet of good paper with the Committee's seal: a woman holding a pike with a red cap on top.\n\nCOMMITTEE OF GENERAL SECURITY OF THE NATIONAL CONVENTION. Paris, 14 July 1793, Year II of the French Republic, One and Indivisible.\n\nCitizen Morel, man of law, is appointed commissioner of inquiry, to discover the conspiracy that armed the hand of the assassin of Marat, and to name her accomplices. All authorities will give him every assistance. He will report to the Committee in writing before the woman Corday goes before the Revolutionary Tribunal, on the morning of the 17th.\n\nRead it again. It does not ask whether there was a conspiracy. It asks you to discover it." } },
+            text:"A sheet of good paper with the Committee's seal: a woman holding a pike with a red cap on top.\n\nCOMMITTEE OF GENERAL SECURITY OF THE NATIONAL CONVENTION. Paris, 14 July 1793, Year II of the French Republic, One and Indivisible.\n\nCitizen Morel, man of law, is appointed commissioner of inquiry, to discover the conspiracy that armed the hand of the assassin of Marat, and to name her accomplices. All authorities will give him every assistance. He will report to the Committee in writing before the woman Corday goes before the Revolutionary Tribunal, on the morning of the 17th." } },
 
         { id:'seal', label:'The Seal of the Republic', x:0.53, y:0.20, type:'object', kind:'trivial',
           content:{ title:'The Seal of the Republic',
@@ -1320,9 +1324,9 @@ const GAME_DATA = {
             lines:[
               "Morel. Good. Sit. No, stand, there isn't time. You've heard?",
               "Last night at seven o'clock a woman got into Marat's rooms with a story about traitors in Caen, and put a kitchen knife into him in his bath. Marat. The Friend of the People. The one deputy in the Convention the poor of Paris trusted completely.",
-              "Her name is Corday. She comes from Caen, where the traitor deputies ran in June, and where they are raising an army to march on Paris. Do you think that is a coincidence? I do not.",
+              "Her name is Corday. She comes straight from Caen, where the traitor deputies ran in June, and where they are raising an army against Paris. She went to their headquarters there. On Friday a Girondin deputy called on her at her hotel. On Saturday she killed Marat, on the very day their army marched. Do you think that is a coincidence? I do not.",
               "I want the whole thread. Who sent her, who paid her, who hid her, who helped her. The Tribunal tries her on the morning of the 17th. Give me your report before then.",
-              "Why you? Because everybody knows you're honest. You got that Girondin printer off last winter, and the Girondin papers praised you for it. With your name on this report, nobody in Caen or Bordeaux will be able to say that Paris made it up.",
+              "Why you? Because you're honest, and everybody knows it. Even the Girondin papers praised you last winter, when you got that printer off. When you find the truth, nobody in Caen or Bordeaux will be able to call it Jacobin lies.",
               { narr:"He grips your shoulder." },
               "Find them, citizen. For him."
             ],
@@ -1360,10 +1364,9 @@ const GAME_DATA = {
             desc:"The Public Accuser of the Revolutionary Tribunal: a thin, dark, careful man in black, with the Tribunal's black-plumed hat under his arm.",
             lines:[
               "Citizen Morel. I have read about you. The printer Ribault, last February. You won on the evidence, they say.",
-              "Have you ever lost a case on the evidence? No? Good.",
-              "I will be plain, one lawyer to another. On the 17th I put this woman in front of a jury. If she stands there alone and says she did it all herself for the good of France, half of Paris will think her a heroine by nightfall.",
-              "A woman alone is a story. A woman sent is a conspiracy, and conspiracies can be punished.",
-              "Bring me accomplices, citizen. The jury are not children."
+              "Then look at the evidence. She comes from Caen, where Barbaroux, Pétion and Buzot have set up their little government in the old Intendance. She went there to see Barbaroux, more than once. She says so herself.",
+              "She came to Paris with a letter from Barbaroux in her pocket and a parcel of Girondin pamphlets, and called at once on a Girondin deputy, Lauze de Perret. And she struck on the very day the Norman army marched on Paris.",
+              "I have been a prosecutor for a long time, citizen. I know a conspiracy when I see one. Find me the threads, and on the 17th I will tie them together in front of a jury."
             ],
             topics:[
               { id:'fouquier_witness', requires:['marie_moulin'], kind:'clue', title:'Fouquier on the Laundress',
@@ -1376,7 +1379,7 @@ const GAME_DATA = {
 
         { id:'brutus', label:'Bust of Brutus', x:0.835, y:0.40, type:'object', kind:'trivial',
           content:{ title:'Bust of Brutus',
-            text:"A white marble bust of Brutus, the Roman who drove out the last king of Rome. The Revolution adores him. His bust stands in the Convention, his name is in every speech, and parents are naming their babies Brutus.\n\nAnother Brutus, centuries later, stabbed Julius Caesar to save the Roman Republic from a man he thought would make himself king. Charlotte Corday grew up reading about him. She thought she was doing the same thing." } },
+            text:"A white marble bust of Brutus, the Roman who drove out the last king of Rome. The Revolution adores him. His bust stands in the Convention, his name is in every speech, and parents are naming their babies Brutus.\n\nCenturies later, another Brutus stabbed Julius Caesar to save the Roman Republic from a man he thought would make himself king. Every schoolchild in France knows both stories." } },
 
         { id:'window_tuileries', label:'The Fourteenth of July', x:0.92, y:0.36, type:'object', kind:'trivial',
           content:{ title:'The Fourteenth of July',
@@ -1404,7 +1407,7 @@ const GAME_DATA = {
           content:{ title:'The Panthéon',
             text:"Far off to the left, on its hill, the new dome of Sainte-Geneviève, which the Revolution has turned into the Panthéon: a tomb for the great men of France. Mirabeau, the great speaker of 1789, was buried there in 1791.\n\nIn 1794 Mirabeau will be thrown out, because letters turned up showing he had secretly taken money from the King, and Marat will be carried in to take his place. A few months after that, Marat will be carried out again. Glory moves fast this year." } },
 
-        { id:'cordeliers_church', label:"Marat's Funeral", x:0.105, y:0.56, type:'object', kind:'ambiance',
+        { id:'cordeliers_church', label:"Marat's Funeral", x:0.105, y:0.56, type:'object', kind:'ambiance', showLabel:true,
           goto:'cordeliers_night', gotoText:'Go to the Funeral at Nightfall',
           gotoNote:"Once night falls, the inquiry in the city is over. Make sure you have seen everything you need first.",
           gotoRequires:['simonne', 'cutler', 'maubert_rostrum', 'jb_hue', 'corday'],
@@ -1499,8 +1502,7 @@ const GAME_DATA = {
             lines:[
               "I was folding papers in here when I heard him shout. 'Help me, my dear!' To Simonne. I ran in.",
               "She was standing by the window. Just standing there. I picked up a chair and knocked her down with it, and held her till the others came.",
-              "Here's what I keep thinking about. She didn't run. The door was open, the stairs were right there, and she didn't even try. She stood by the window like a person who's finished a job of work.",
-              "Somebody who's been sent has somewhere to run to, citizen. She didn't."
+              "Here's what I keep thinking about. She didn't run. The door was open, the stairs were right there, and she didn't even try. She stood by the window like a person who's finished a job of work."
             ] } },
 
         { id:'chair', label:'The Broken Chair', x:0.30, y:0.84, type:'object', kind:'ambiance',
@@ -1535,7 +1537,7 @@ const GAME_DATA = {
 
         { id:'last_list', label:"Marat's Last List", x:0.47, y:0.60, type:'document', kind:'clue',
           content:{ title:"Marat's Last List",
-            text:"A sheet of paper on the plank across the bath, in Marat's hurried hand, a little stained by water. A list of names:\n\nBarbaroux. Pétion. Buzot. Louvet. Guadet. Gorsas...\n\nThe deputies in Caen. She sat beside the bath and told them to him one by one, and he wrote them down. By her own account, when he had finished he said: 'Good. In a few days I will have them all guillotined in Paris.'\n\nThat was when she took out the knife.\n\nTwo things to notice. Every one of these names has been printed in the newspapers for six weeks. She told him nothing he could not have read in his own paper.\n\nAnd the last thing Marat ever did was write down a list of names." } },
+            text:"A sheet of paper on the plank across the bath, in Marat's hurried hand, a little stained by water. A list of names:\n\nBarbaroux. Pétion. Buzot. Louvet. Guadet. Gorsas...\n\nThe deputies in Caen. She sat beside the bath and told them to him one by one, and he wrote them down. By her own account, when he had finished he said: 'Good. In a few days I will have them all guillotined in Paris.'\n\nThat was when she took out the knife.\n\nThe last thing Marat ever did was write down a list of names." } },
 
         { id:'bath', label:'The Bath', x:0.50, y:0.72, type:'object', kind:'clue',
           content:{ title:'The Bath',
@@ -1543,7 +1545,7 @@ const GAME_DATA = {
 
         { id:'corday_note', label:'Her Note', x:0.565, y:0.70, type:'document', kind:'clue',
           content:{ title:'Her Note',
-            text:"On the wooden crate beside the bath, the note she sent up that morning to get in:\n\n'Citizen, I have arrived from Caen. Your love for your country makes me think you will want to know about the unhappy events in that part of the Republic. I will put you in a position to do France a great service.'\n\nShe carried a second note too, found on her later, saying that being so unhappy gave her the right to his kindness.\n\nMarat spent his life listening to informers. She knew exactly which door to knock on, and what to say when it opened. Nobody had to tell her. It was in his newspaper every day." } },
+            text:"On the wooden crate beside the bath, the note she sent up that morning to get in:\n\n'Citizen, I have arrived from Caen. Your love for your country makes me think you will want to know about the unhappy events in that part of the Republic. I will put you in a position to do France a great service.'\n\nShe carried a second note too, found on her later, saying that being so unhappy gave her the right to his kindness.\n\nMarat spent his life listening to informers. His newspaper begged readers every day to bring him the names of traitors." } },
 
         { id:'heads_issue', label:'An Old Issue', x:0.635, y:0.36, type:'document', kind:'clue',
           content:{ title:'An Old Issue of His Paper',
@@ -1676,7 +1678,6 @@ const GAME_DATA = {
             lines:[
               "Twice I drove her. Once on Saturday late in the morning, over to the rue des Cordeliers, and once again in the evening.",
               "Here's a funny thing. The first time, she didn't know where he lived. She just said, 'To Marat's.' I had to stop and ask a newsboy which number.",
-              "If somebody had sent her, citizen, wouldn't they have given her the address?",
               "She paid. Tipped, even. Then the police came for me at midnight because of my number. That's what you get for an honest living."
             ] } },
 
@@ -1694,7 +1695,7 @@ const GAME_DATA = {
                 q:"You ask her more about the deputy's visit.",
                 lines:[
                   "In the downstairs parlour, with the door open. I could hear every word, if I'd wanted to, which I didn't.",
-                  "Papers, the ministry, a friend's pension. Then she told him he ought to leave Paris, and he laughed. That's all. Hardly a conspiracy, citizen. I've heard worse plotting over the price of candles."
+                  "Papers, the ministry, a friend's pension. Then she told him he ought to leave Paris, and he laughed. Then he went."
                 ] }
             ] } },
 
@@ -1802,7 +1803,7 @@ const GAME_DATA = {
           content:{ title:'Chauveau-Lagarde',
             desc:"Claude-François Chauveau-Lagarde, a fellow man of law, thirty-seven, slim, in sober black. He watches the floor of the Convention the way a doctor watches a fever.",
             lines:[
-              "Morel. So it's you. I heard them say your name. I hope you know what they're using it for.",
+              "Morel. So it's you. I heard them say your name up there.",
               "Since 1790 there are no advocates in France any more, only 'men of law.' Anyone may defend anyone. A fine idea. In practice it means they want lawyers in the room the way a church wants candles: for the look of the thing.",
               "A trial needs a defender, just as a play needs a villain. Otherwise the audience might notice it isn't really a trial.",
               "Be careful, my friend. A good name is the most useful thing a man can lend. Make sure you know who's borrowing yours."
@@ -1886,11 +1887,11 @@ const GAME_DATA = {
 
         { id:'proclamation', label:'The Proclamation', x:0.525, y:0.73, type:'document', kind:'clue',
           content:{ title:'The Federalist Proclamation',
-            text:"A printed poster from Caen, torn off a wall somewhere on the road: TO ARMS! The departments of Normandy and Brittany will march on Paris to free the National Convention from the tyranny of the anarchists...\n\nThis was real. The Girondins in Caen really did raise an armed force to march on the capital, and Lyon, Marseille and Bordeaux rose against Paris too. Their commander in Normandy, General Wimpffen, had served the King, and he even talked of asking the British for help.\n\nThe Republic was at war with half of Europe, and now Frenchmen were marching against Paris as well. The people who feared a plot against the Republic were not imagining things. They were wrong about this one." } },
+            text:"A printed poster from Caen, torn off a wall somewhere on the road: TO ARMS! The departments of Normandy and Brittany will march on Paris to free the National Convention from the tyranny of the anarchists...\n\nThis was real. The Girondins in Caen really did raise an armed force to march on the capital, and Lyon, Marseille and Bordeaux rose against Paris too. Their commander in Normandy, General Wimpffen, had served the King, and he even talked of asking the British for help.\n\nThe Republic was at war with half of Europe, and now Frenchmen were marching against Paris as well. The people who feared a plot against the Republic were not imagining things." } },
 
         { id:'caen_letters', label:'Captured Letters', x:0.565, y:0.70, type:'document', kind:'clue',
           content:{ title:'Captured Letters',
-            text:"A satchel taken from a Norman officer, full of letters from Caen. One, dated the 15th, came through the lines this morning with a captured messenger. It is from one of the escaped deputies to a friend:\n\n'We learned of Marat's death from the Paris papers, like everyone else. My God, the young woman who came to us about her friend's pension! None of us had the least idea. She has made him a martyr and made us murderers. Paris will say we sent her, and now they will kill us all for it.'\n\nWhatever else the writer got wrong, he was right about that. Her act was the worst thing that could have happened to the Girondins." } },
+            text:"A satchel taken from a Norman officer, full of letters from Caen, written in the days before the march. One, dated 10 July, is from one of the escaped deputies to a friend in Évreux:\n\n'We have no money and fewer volunteers than you would believe. Wimpffen asks for everything and we can give him nothing. Barbaroux, meanwhile, writes letters. He has given one to a serious young lady of the town who has gone to Paris about her friend's pension, so that Duperret can take her to the ministry. If we could raise men as easily as Barbaroux raises letters, we would be in Paris by now.'" } },
 
         { id:'muster_roll', label:'The Muster Roll', x:0.605, y:0.74, type:'document', kind:'clue',
           content:{ title:'The Muster Roll',
@@ -1920,7 +1921,7 @@ const GAME_DATA = {
             desc:"A peasant woman with a sickle, binding wheat in the field beside the camp. She has not stopped working for any of this.",
             lines:[
               "Armies. Battles. They trampled my brother's oats, both sides, and nobody's paying him for that.",
-              "But I'll tell you what. The schoolmaster read us the paper. Tomorrow the Convention is going to do away with the lords' dues for good. All of them, forever, and the lords won't get a sou back. My grandmother paid them, and her grandmother before her.",
+              "But I'll tell you what. The schoolmaster read us the paper. Any day now the Convention is going to do away with the lords' dues for good. All of them, forever, and the lords won't get a sou back. My grandmother paid them, and her grandmother before her.",
               "So you can tell them in Paris: whatever else they're doing, they're doing that right."
             ] } },
 
@@ -2033,8 +2034,8 @@ const GAME_DATA = {
               { id:'corday_fauchet', requires:['fauchet'], kind:'clue', title:'Corday on Fauchet',
                 q:"You ask her whether she knows Bishop Fauchet, and whether she sat with him in the Convention's gallery.",
                 lines:[
-                  "Fauchet? I know him by reputation, and I have no very high opinion of it. I have never spoken to him in my life.",
-                  "And I have never set foot in the Convention. I didn't have time. I was rather busy."
+                  "Fauchet? I know him by sight. I regard him as a man without morals or principles, and I despise him. I have never spoken to him in my life.",
+                  "And I was never in the Convention's gallery, with him or with anyone. I had other things to do in Paris."
                 ] },
               { id:'corday_coach', requires:['coachman'], kind:'clue', title:'Corday on the Coach',
                 q:"You tell her you have spoken to the Caen coachman, and to the young man who proposed.",
@@ -2064,7 +2065,7 @@ const GAME_DATA = {
 
         { id:'letter_barbaroux', label:'Her Letter to Barbaroux', x:0.545, y:0.67, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Letter to Barbaroux',
-            text:"Several close-written pages on the little table. She knows the Committee will read every word, and she writes as if she doesn't care.\n\nAt the top: 'In the prison of the Abbaye, in the former room of Brissot, the second day of the preparation for peace.'\n\nShe tells Barbaroux the whole story. The coach, and the passengers who were 'good Montagnards,' and the young man who wanted to marry her. Her visits to Lauze de Perret. The knife. Marat in his bath. She admits she used a trick to get in. The plan was hers alone, she says, and she told nobody.\n\n'The second day of the preparation for peace.' She means two days since Marat died. She really believes that his death will bring France peace." } },
+            text:"Several close-written pages on the little table. She knows the Committee will read every word, and she writes as if she doesn't care.\n\nAt the top: 'In the prison of the Abbaye, in the former room of Brissot, the second day of the preparation for peace.'\n\nShe tells Barbaroux the whole story. The coach, and the passengers who were 'good Montagnards,' and the young man who wanted to marry her. Her visits to Lauze de Perret. The knife. Marat in his bath. She admits she used a trick to get in. The plan was hers alone, she says, and she told nobody.\n\n'The second day of the preparation for peace.' She is counting the days since Marat died." } },
 
         { id:'letter_father', label:'Her Letter to Her Father', x:0.58, y:0.71, type:'document', kind:'clue', requires:['abbaye_pass'],
           content:{ title:'Her Letter to Her Father',
@@ -2210,11 +2211,11 @@ const GAME_DATA = {
 
         { id:'the_list', label:'The List', x:0.215, y:0.36, type:'document', kind:'clue',
           content:{ title:'The List',
-            text:"The poster of the decree of 2 June, the same one you read on your first morning. But this is the Committee's own copy, and it has been worked on.\n\nThree names near the bottom are struck through in heavy ink, with a note: 'Struck out by Marat, 2 June.' On the day of the arrests, Marat himself edited the list in the Convention, crossing off men he thought too old or too foolish to matter.\n\nBelow the printed names, two new ones have been added in fresh ink: LAUZE DE PERRET. FAUCHET.\n\nIn the margin, in the same ink: 'The rest at the trial.'\n\nThe list was there long before Marat died. His murder only gave them a reason to finish it." } },
+            text:"The poster of the decree of 2 June, the same one you read on your first morning. But this is the Committee's own copy, and it has been worked on.\n\nThree names near the bottom are struck through in heavy ink, with a note: 'Struck out by Marat, 2 June.' On the day of the arrests, Marat himself edited the list in the Convention, crossing off men he thought too old or too foolish to matter.\n\nBelow the printed names, two new ones have been added in fresh ink: LAUZE DE PERRET. FAUCHET.\n\nIn the margin, in the same ink: 'The rest at the trial.'" } },
 
         { id:'stove', label:'The Stove', x:0.29, y:0.72, type:'object', kind:'clue',
           content:{ title:'The Stove',
-            text:"An iron stove in the corner, cold now, full of ash. Not everything in it burned. You fish out the corner of a page in Gaspard's hand:\n\n'...that the woman Corday was paid by the agents of Pitt, and that English gold...'\n\nA first draft. Someone has crossed it out and written in the margin: 'No. Caen.'\n\nThey changed the villain. The English were no use to them, because the English cannot be put on trial in Paris. The Girondins can." } },
+            text:"An iron stove in the corner, cold now, full of ash. Not everything in it burned. You fish out the corner of a page in Gaspard's hand:\n\n'...that the woman Corday was paid by the agents of Pitt, and that English gold...'\n\nA first draft. Someone has crossed it out and written in the margin: 'No. Caen.'" } },
 
         { id:'gaspard_night', label:'Gaspard the Clerk', x:0.37, y:0.50, type:'dialogue', kind:'clue',
           content:{ title:'Gaspard, by Lantern Light',
@@ -2223,11 +2224,11 @@ const GAME_DATA = {
               "You came. Good. Quietly, now. On the table, under the lamp. Read it.",
               "I wrote that report at five o'clock in the morning on the fourteenth, from notes Citizen Maubert gave me. They sent for you at seven.",
               "They never needed an investigator, citizen. They had the answer already. They needed a name the provinces would believe, to sign it. Fouquier picked you himself. It's all in his note, in the portfolio.",
-              "Why am I showing you? Thirty years I have copied other men's lies, for the King and now for the Republic. I am sixty-one. I would like to copy one true thing before I die.",
+              "Why am I showing you? For twenty years I copied the King's lies, and for four years now I have copied the Republic's. I am sixty-one. I would like to copy one true thing before I die.",
               "I can make you copies, if you want them. It's what I do. But think before you ask. Paper like that is dangerous to carry."
             ] } },
 
-        { id:'copies', label:"Gaspard's Copies", x:0.41, y:0.74, type:'document', kind:'ambiance', requires:['prewritten_report', 'gaspard_night'],
+        { id:'copies', label:"Gaspard's Copies", x:0.41, y:0.74, type:'document', kind:'choice', requires:['prewritten_report', 'gaspard_night'],
           content:{ title:"Gaspard's Copies", tag:'Your Choice',
             text:"You ask him. Gaspard sits down at his old desk without a word and copies, fast and small: the report already written, the altered list, Fouquier's note, the laundress's statement. Four pages. He sands them, folds them twice, and hands them over.\n\n'If anyone finds these on you, citizen, I wrote them for you on the Committee's orders, and I have never seen you before in my life.'\n\nYou put them inside your coat. They weigh almost nothing." } },
 
@@ -2245,7 +2246,7 @@ const GAME_DATA = {
 
         { id:'witness_statement', label:'The Witness Statement', x:0.695, y:0.71, type:'document', kind:'clue',
           content:{ title:'The Witness Statement',
-            text:"Also in the portfolio: the sworn statement of Marie Moulin, laundress, written out by a clerk and signed at the bottom with a cross, because she cannot write her name.\n\n'...that she saw the deputy Fauchet in the gallery of the Convention on the 12th, in close conversation with the woman Corday, who armed her hand...'\n\nYou have read those words before: 'who armed her hand.' They are in the report already written, and in your commission. The laundress who couldn't remember what the woman looked like has learned to talk exactly like the Committee." } },
+            text:"Also in the portfolio: the sworn statement of Marie Moulin, laundress, written out by a clerk and signed at the bottom with a cross, because she cannot write her name.\n\n'...that she saw the deputy Fauchet in the gallery of the Convention on the 12th, in close conversation with the woman Corday, who armed her hand...'\n\nYou have read those words before: 'who armed her hand.' They are in the report already written, and in your commission." } },
 
         { id:'clock', label:'The Clock', x:0.785, y:0.30, type:'object', kind:'trivial',
           content:{ title:'The Clock',
@@ -2253,7 +2254,7 @@ const GAME_DATA = {
 
         { id:'brutus_night', label:'Brutus, by Moonlight', x:0.835, y:0.42, type:'object', kind:'trivial',
           content:{ title:'Brutus, by Moonlight',
-            text:"The marble Brutus, white in the moonlight. Brutus killed one man to save a republic. So did she.\n\nRome got an emperor anyway." } },
+            text:"The marble Brutus, white in the moonlight. He drove out a king. His namesake, Marcus Brutus, killed one man to save a republic. So did she.\n\nRome got an emperor anyway." } },
 
         { id:'garden_night', label:'The Tuileries Garden', x:0.92, y:0.36, type:'object', kind:'trivial',
           content:{ title:'The Tuileries Garden',
@@ -2301,7 +2302,7 @@ const GAME_DATA = {
       options: [
         { id:'yes',    label:'"Yes. She was sent from Caen."', note:'Sign the report they wrote.' },
         { id:'no',     label:'"No. She acted alone."', note:'Tell them what you found.' },
-        { id:'accuse', label:'"The conspiracy is in this room."', note:'Tell them what you read here last night.', requiresAny:['prewritten_report', 'fouquier_note', 'the_list', 'witness_statement'] }
+        { id:'accuse', label:'"The conspiracy is in this room."', note:'Tell them what you read here last night.', requiresAny:['fouquier_note', 'the_list', 'witness_statement'] }
       ]
     },
 
@@ -2320,7 +2321,7 @@ const GAME_DATA = {
     },
 
     reaction: {
-      accuse: "You tell them what you read in this room last night: the report written before you were hired, the list with its new names, the laundress who learned to talk like a decree, and Fouquier's note explaining why they needed you.\n\nFor a long moment nobody says anything. Then Maubert laughs, a real laugh, and wipes his eyes.\n\n'Honest,' he says. 'Fouquier, you told me he was honest. You never said he was a fool.'\n\nFouquier picks up his plumed hat. 'Go home, citizen. We have a trial to run. We'll know where to find you.'",
+      accuse: "You tell them what you read in this room last night: the report written before you were hired, the list with its new names, the laundress who learned to talk like a decree, and Fouquier's note about why they chose you.\n\nFor a long moment nobody says anything. Then Maubert laughs, a real laugh, and wipes his eyes.\n\n'Honest,' he says. 'Fouquier, you told me he was honest. You never said he was a fool.'\n\nFouquier picks up his plumed hat. 'Go home, citizen. We have a trial to run. We'll know where to find you.'",
       names:   "Fouquier reads down your names, nods, and passes the list to Gaspard to copy. Maubert claps you on the back. 'You've done the Republic a service, Morel. Marat would have been proud of you.' Gaspard does not look up from his copying.",
       namesNo: "Fouquier takes your names without a word and hands them to Gaspard. Maubert is already putting on his coat. The report already written goes back into the black portfolio, its blank space still blank.",
       none:    "You give them no names. Maubert looks at you for a long time. 'I see,' he says. 'I'll remember this.' Fouquier writes something small in his notebook. You would rather not know what it is."
@@ -2431,17 +2432,98 @@ const GAME_DATA = {
       ]
     },
 
+    // What each clue showed, revealed on the review screen to the student who found it.
+    insights: {
+      knife:"Bought new in Paris, in the Palais-Royal, on the morning of the murder.",
+      corday_papers:"She carried proof of her own name because she expected to die.",
+      cutler:"She chose the knife and paid for it alone, with her own money.",
+      cab_driver:"She didn't even know Marat's address. Nobody had told her the way.",
+      hostess:"She came and went alone. Her one visitor was there about a friend's papers.",
+      louise:"She read Marat's paper closely and wondered why the poor loved him: doubts of her own, not orders.",
+      simonne:"The woman who guarded Marat's door saw her come alone and go in alone.",
+      laurent_bas:"She made no attempt to escape. Nobody was waiting for her.",
+      police_report:"From her first hour under arrest she said she acted alone, and that she decided on 31 May.",
+      commissioner:"She gave the same answer three times on the night of the murder: nobody sent her.",
+      corday_note:"She invented her own way in, using what anyone could read in Marat's paper.",
+      water_carrier:"The mysterious 'man in grey' was the water carrier.",
+      corday_trunk:"Her luggage held no letters, no addresses and no money but her own.",
+      coachman:"She paid her own fare and travelled alone.",
+      hippolyte:"Nobody met her coach or helped her in Paris.",
+      gendarme_cell:"She had no cellmate, so the prison spy's 'confession' was impossible.",
+      corday:"She says she planned and acted alone, for reasons of her own.",
+      letter_barbaroux:"Even writing to Barbaroux himself, she says the plan was hers alone.",
+      corday_coach:"She paid for everything herself: the coach, the hotel and the knife.",
+      corday_list:"She gave Marat names he already knew, and struck when he promised to guillotine them.",
+      address_french:"She wrote down her own reason: to stop a civil war and bring peace.",
+      heads_issue:"Marat had called for more and more heads for years, and she read every word.",
+      september_circular:"Marat defended the September massacres, which horrified her and much of France.",
+      decree_june:"The arrests of 2 June were the moment she decided to act. The same list was later used against the Girondins.",
+      last_list:"Marat's last act was writing down names for the guillotine: exactly what she feared from him.",
+      letter_father:"She believed she was avenging innocent victims and preventing worse.",
+      portrait_request:"She wanted to be remembered as herself, not as anyone's agent.",
+      corday_why_september:"The killings in the prisons convinced her that Marat was dangerous.",
+      corday_why_heads:"His ever-growing calls for heads frightened her.",
+      corday_why_june:"She decided when the deputies she admired were arrested at gunpoint.",
+      corday_why_caen:"When Caen's army failed to form, she decided one person would have to act.",
+      duperret:"He helped her with a pension, openly, in front of a ministry full of clerks.",
+      barbaroux_letter:"The Girondins' letter was about a nun's pension, not Marat.",
+      fauchet:"He had never met her.",
+      agathe:"Girondin families in Paris had never heard of her.",
+      jb_hue:"The Girondins in Caen could barely raise volunteers, let alone plan a murder.",
+      caen_letters:"The deputies in Caen thought she had gone to Paris on her friend's business.",
+      gunner:"The army that marched on the same day ran at the first shot.",
+      corday_perret:"She begged you to write that Lauze de Perret knew nothing.",
+      corday_fauchet:"She despised Fauchet and had never spoken to him.",
+      duperret_corday:"Lauze de Perret knew his name was wanted before Corday ever appeared.",
+      commissioner_fauchet:"Fauchet's name came from the Committee, not from the evidence.",
+      simonne_fan:"Simonne saw one young woman, alone.",
+      map_france:"France was at war abroad and in revolt at home.",
+      lepeletier:"A deputy had already been murdered for his vote.",
+      proclamation:"The Girondins in Caen really did call for a march on Paris.",
+      register:"The prisons were filling fast.",
+      muster_roll:"Real men had marched against Paris, and their names could be handed over.",
+      commission:"Your commission assumed a conspiracy before you found anything.",
+      maubert:"The Committee chose you for your honest name.",
+      fouquier:"The prosecutor had his answer before the inquiry began.",
+      gaspard:"The clerk who copies everything knew what had already been written.",
+      chauveau:"A fellow lawyer warned you that your good name was being borrowed.",
+      maubert_rostrum:"Maubert announced your 'findings' before you had any.",
+      decree_perret:"Your name was printed on a decree you never saw.",
+      maubert_after_speech:"'I only said what you are going to find.'",
+      maubert_after_vernon:"When the evidence changed, the story changed to fit it.",
+      maubert_after_corday:"Her denial was treated as more proof of the plot.",
+      fouquier_witness:"A weak witness was good enough for the jury.",
+      moulin_doubt:"The witness admitted she might have seen any tall woman in a hat.",
+      agathe_name:"Your name was being used to convince the people who trusted you.",
+      gaspard_rostrum:"Gaspard knew more than he would say.",
+      corday_others:"Corday feared her act would be used to kill others. It was.",
+      gaspard_night:"The report was written before you were hired.",
+      prewritten_report:"Dated the morning you were hired, and waiting for your signature.",
+      the_list:"The arrest list existed long before the murder. The murder was only a reason to finish it.",
+      fouquier_note:"You were chosen because the provinces would believe you.",
+      witness_statement:"The witness's words were written for her, in the Committee's own phrases.",
+      warrants:"Arrests were signed before anyone knew whom they were for.",
+      stove:"The villain was chosen to fit whoever they wanted to put on trial.",
+      maubert_funeral:"When persuasion ran out, they threatened your family.",
+      gaspard_funeral:"Gaspard was ashamed of something he had written.",
+      bath:"Marat worked from his bath because of his illness.",
+      bier:"His body was arranged like a painting.",
+      bath_display:"His bath became a relic, like a saint's.",
+      david:"David painted what Marat's death meant, not what happened.",
+      margot:"Marat's followers wanted vengeance, and believed in the plot.",
+      simonne_list:"Even Simonne admitted Marat's lists cost innocent lives."
+    },
     review: [
       { title:'She Acted Alone', text:"She bought the knife, paid for the coach, asked the way to his door, and planned it all herself. Everyone who saw her says the same.",
-        ids:['knife','corday_papers','cutler','cab_driver','hostess','louise','simonne','laurent_bas','police_report','corday_note','water_carrier','corday_trunk','coachman','hippolyte','gendarme_cell','corday','letter_barbaroux','corday_coach','corday_list'] },
+        ids:['knife','corday_papers','cutler','cab_driver','hostess','louise','simonne','laurent_bas','police_report','commissioner','corday_note','water_carrier','corday_trunk','coachman','hippolyte','gendarme_cell','corday','letter_barbaroux','corday_coach','corday_list'] },
       { title:'Why She Did It', text:"Not money and not orders. A young woman who believed Marat was leading France into civil war, and that one death could stop it.",
         ids:['address_french','heads_issue','september_circular','decree_june','last_list','letter_father','portrait_request','corday_why_september','corday_why_heads','corday_why_june','corday_why_caen'] },
       { title:'The Girondins Knew Nothing', text:"The deputies in Caen and their friends in Paris had no idea what she meant to do, and her act ruined them.",
         ids:['duperret','barbaroux_letter','fauchet','agathe','jb_hue','caen_letters','gunner','corday_perret','corday_fauchet','duperret_corday','commissioner_fauchet','simonne_fan'] },
       { title:'Real Reasons to Worry', text:"A Republic at war on every frontier and in revolt at home, where deputies really had been murdered for their votes.",
         ids:['map_france','lepeletier','proclamation','register','muster_roll'] },
-      { title:'How a Plot Is Made', text:"A commission with the answer already in it, a speech before the evidence, a coached witness, and a report written before you were hired.",
-        ids:['commission','maubert','fouquier','maubert_rostrum','decree_perret','maubert_after_speech','maubert_after_vernon','maubert_after_corday','fouquier_witness','moulin_doubt','agathe_name','gaspard_rostrum','corday_others','gaspard_night','prewritten_report','the_list','fouquier_note','witness_statement','warrants','stove','maubert_funeral'] },
+      { title:'How a Plot Is Made', text:"A commission that assumed the answer, a speech before the evidence, a coached witness, and a report written before you were hired.",
+        ids:['commission','maubert','fouquier','gaspard','chauveau','maubert_rostrum','decree_perret','maubert_after_speech','maubert_after_vernon','maubert_after_corday','fouquier_witness','moulin_doubt','agathe_name','gaspard_rostrum','corday_others','gaspard_night','prewritten_report','the_list','fouquier_note','witness_statement','warrants','stove','maubert_funeral','gaspard_funeral'] },
       { title:'How a Martyr Is Made', text:"A bath, a bier, a painting, and a note that Marat never wrote.",
         ids:['bath','bier','bath_display','david','margot','simonne_list'] }
     ]
@@ -2650,6 +2732,8 @@ function styleHotspot(el, h) {
   } else {
     el.classList.toggle('found', gameState.discovered.has(h.id));
     el.classList.toggle('news', hotspotHasNews(h));
+    const lbl = el.querySelector('.hotspot-gold-label');
+    if (lbl) lbl.classList.toggle('has-news', (h.gotoRequires || []).every(r => gameState.discovered.has(r)));
   }
 }
 
@@ -2696,6 +2780,12 @@ function buildHotspots(scene) {
       el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); navClick(h); } });
     } else {
       el.title = h.label;
+      if (h.showLabel) {
+        const lbl = document.createElement('div');
+        lbl.className = 'hotspot-nav-label hotspot-gold-label';
+        lbl.textContent = h.label;
+        el.appendChild(lbl);
+      }
       el.addEventListener('click',   e => { e.stopPropagation(); if (!pan.moved) openCard(h.id); });
       el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCard(h.id); } });
     }
@@ -3074,7 +3164,7 @@ function checkProgression() {
     document.getElementById('progress-btn').classList.remove('show');
     return;
   }
-  const met = prog.required.every(id => gameState.discovered.has(id));
+  const met = prog.required.every(id => gameState.discovered.has(id)) && !gameState.visited.has(prog.nextScene);
   document.getElementById('progress-btn').classList.toggle('show', met);
 }
 
@@ -3386,7 +3476,7 @@ function showReviewPage() {
     html += `<div class="end-cat">
       <div class="end-cat-top"><span class="end-cat-title">${esc(cat.title)}</span><span class="end-cat-count">${got.length} of ${cat.ids.length}</span></div>
       <div class="end-cat-desc">${esc(cat.text)}</div>
-      ${got.length ? `<div class="end-cat-found">${esc(got.map(clueTitle).join(' · '))}</div>` : '<div class="end-cat-none">Nothing found here.</div>'}
+      ${got.length ? `<div class="end-cat-items">${got.map(id => `<div class="end-cat-item"><b>${esc(clueTitle(id))}.</b> ${esc((E.insights || {})[id] || '')}</div>`).join('')}</div>` : '<div class="end-cat-none">Nothing found here.</div>'}
     </div>`;
   });
   const herrings = discoveredHerrings();
