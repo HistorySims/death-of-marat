@@ -1595,16 +1595,16 @@ const GAME_DATA = {
       name:     'The Palais-Royal',
       subtitle: 'Now the Palais-Égalité',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/palais_royal.svg',
+      image:    'art/palais_royal.jpg',
 
       hotspots: [
-        { id:'back_from_palais', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_palais', label:'Back into Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'cafe_foy', label:'The Café de Foy', x:0.075, y:0.38, type:'object', kind:'trivial',
+        { id:'cafe_foy', label:'The Café de Foy', x:0.068, y:0.330, type:'object', kind:'trivial',
           content:{ title:'The Café de Foy',
             text:"On 12 July 1789, two days before the Bastille fell, a young journalist named Camille Desmoulins jumped up on a table outside this café and called Paris to arms. The crowd pulled leaves off the chestnut trees and wore them as badges.\n\nGreen was soon dropped, because it turned out to be the colour of the King's brother. Paris chose red and blue, the colours of the city, with the white of the King between them. That is the tricolour." } },
 
-        { id:'pamphleteer', label:'The Pamphlet Seller', x:0.15, y:0.54, type:'dialogue', kind:'herring',
+        { id:'pamphleteer', label:'The Pamphlet Seller', x:0.235, y:0.600, type:'dialogue', kind:'herring',
           debunk:"William Pitt, the British prime minister, and the Austrian general Coburg were blamed for almost everything that went wrong in Paris in 1793. No evidence ever connected Corday to British money. Her own words, pinned inside her dress, said the opposite. Pamphlets like this one were written overnight by people who had never met her.",
           content:{ title:'The Pamphlet Seller',
             desc:"A shabby young man with an armful of fresh pamphlets, the ink still smudging his fingers.",
@@ -1614,7 +1614,7 @@ const GAME_DATA = {
               "Everyone knows the English are behind everything. The English and the Austrians. Pitt and Coburg! It stands to reason."
             ] } },
 
-        { id:'nanette', label:'Nanette', x:0.215, y:0.62, type:'dialogue', kind:'ambiance',
+        { id:'nanette', label:'Nanette', x:0.275, y:0.690, type:'dialogue', kind:'ambiance',
           content:{ title:'Nanette',
             desc:"A barefoot girl of twelve with a bag of newspapers, who shouts the headlines louder than any of the grown men.",
             lines:[
@@ -1624,11 +1624,11 @@ const GAME_DATA = {
               "Are they going to kill her? Everybody says they are."
             ] } },
 
-        { id:'prints', label:'Portraits of Marat', x:0.29, y:0.42, type:'object', kind:'trivial',
+        { id:'prints', label:'Portraits of Marat', x:0.300, y:0.570, type:'object', kind:'trivial',
           content:{ title:'Portraits of Marat',
             text:"The printsellers already have Marat's portrait in their windows, the ink still damp: Marat in his headscarf, Marat with his pen, Marat with a halo of light round his head. Underneath, in big letters: THE FRIEND OF THE PEOPLE.\n\nHe has been dead less than a day. The cult has already begun." } },
 
-        { id:'cutler', label:'Citizen Pujol, Cutler', x:0.375, y:0.52, type:'dialogue', kind:'clue',
+        { id:'cutler', label:'Citizen Pujol, Cutler', x:0.385, y:0.640, type:'dialogue', kind:'clue',
           content:{ title:'Citizen Pujol, Cutler',
             desc:"A nervous cutler in a leather apron, in the doorway of his little shop under the arcade. He has been questioned twice already.",
             lines:[
@@ -1638,17 +1638,17 @@ const GAME_DATA = {
               "I sell a dozen of those a week, citizen. How was I to know? Am I to ask every customer who they're planning to stab?"
             ] } },
 
-        { id:'cannon', label:'The Noon Cannon', x:0.465, y:0.66, type:'object', kind:'trivial',
+        { id:'cannon', label:'The Noon Cannon', x:0.515, y:0.700, type:'object', kind:'trivial',
           content:{ title:'The Noon Cannon',
             text:"In the middle of the garden, on a stone pedestal, sits a tiny bronze cannon with a magnifying glass on a bracket above it. At noon on a sunny day the sun shines through the glass onto the fuse, and the cannon fires itself. Parisians set their watches by it." } },
 
-        { id:'egalite', label:'Philippe Égalité', x:0.50, y:0.15, type:'object', kind:'trivial',
+        { id:'egalite', label:'Philippe Égalité', x:0.545, y:0.320, type:'object', kind:'trivial',
           content:{ title:'Philippe Égalité',
             text:"The palace above the arcades belongs to the Duke of Orléans, the King's own cousin. In 1792 he gave up his title, called himself Philippe Égalité, 'Equality,' and was elected to the Convention. In January he voted for his cousin's death.\n\nIt did not save him. Since April he has been in prison in Marseille, because his son went over to the enemy. In November he will be guillotined." } },
 
-        { id:'agathe', label:'Agathe Ribault', x:0.555, y:0.52, type:'dialogue', kind:'clue',
+        { id:'agathe', label:'Agathe Ribault', x:0.635, y:0.700, type:'dialogue', kind:'clue',
           content:{ title:'Agathe Ribault',
-            desc:"The wife of Ribault the printer, whom you defended last winter. She is at the jeweller's window with a bundle of silver spoons, and she looks as if she has not slept.",
+            desc:"The wife of Ribault the printer, whom you defended last winter. She is at the money-changer's window with a bundle of silver spoons, and she looks as if she has not slept.",
             lines:[
               "Citizen Morel. I'm selling the spoons. Don't look like that. They were my mother's, and she'd understand.",
               "Since the spring nobody will give my husband work. In March a crowd came and broke his presses with hammers. They do that now, to anyone who printed for the Girondins.",
@@ -1664,15 +1664,15 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'slogan', label:'Writing on the Wall', x:0.625, y:0.26, type:'object', kind:'trivial',
+        { id:'slogan', label:'Writing on the Wall', x:0.725, y:0.180, type:'object', kind:'trivial',
           content:{ title:'Writing on the Wall',
             text:"Painted in big letters along the wall above the arcade:\n\nLIBERTÉ, ÉGALITÉ, FRATERNITÉ, OU LA MORT.\nLiberty, equality, brotherhood, or death.\n\nYou can see the same words on half the public buildings in Paris. Nobody has painted out the last two words yet." } },
 
-        { id:'assignats', label:'Paper Money', x:0.675, y:0.46, type:'object', kind:'trivial',
+        { id:'assignats', label:'Paper Money', x:0.720, y:0.540, type:'object', kind:'trivial',
           content:{ title:'Paper Money',
-            text:"A money-changer's board shows today's rates. The Republic pays its bills in assignats, paper money printed against the value of the Church lands it took over. It has printed so many that each one buys less every month.\n\nShopkeepers would rather be paid in coin. People who are caught refusing paper money can be arrested. In September the Convention will fix maximum prices for bread, meat, firewood and dozens of other goods, and shopkeepers who charge more will be treated as enemies of the Republic." } },
+            text:"A money-changer's window, papered with notes and today's rates. The Republic pays its bills in assignats, paper money printed against the value of the Church lands it took over. It has printed so many that each one buys less every month.\n\nShopkeepers would rather be paid in coin. People who are caught refusing paper money can be arrested. In September the Convention will fix maximum prices for bread, meat, firewood and dozens of other goods, and shopkeepers who charge more will be treated as enemies of the Republic." } },
 
-        { id:'cab_driver', label:'Cab Driver No. 147', x:0.745, y:0.56, type:'dialogue', kind:'clue',
+        { id:'cab_driver', label:'Cab Driver No. 147', x:0.805, y:0.630, type:'dialogue', kind:'clue',
           content:{ title:'Cab Driver No. 147',
             desc:"A hackney cab driver leaning on his tired horse. The number 147 is painted on the cab door. Every cab in Paris has a number, so the police can find its driver.",
             lines:[
@@ -1681,7 +1681,7 @@ const GAME_DATA = {
               "She paid. Tipped, even. Then the police came for me at midnight because of my number. That's what you get for an honest living."
             ] } },
 
-        { id:'hostess', label:'Widow Gautier, Hostess', x:0.855, y:0.52, type:'dialogue', kind:'clue',
+        { id:'hostess', label:'Widow Gautier, Hostess', x:0.900, y:0.550, type:'dialogue', kind:'clue',
           content:{ title:'Widow Gautier',
             desc:"The widow who keeps the Hôtel de la Providence, a respectable little hotel just round the corner in the rue des Vieux-Augustins. Keys at her belt, arms folded.",
             lines:[
@@ -1699,7 +1699,7 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'louise', label:'Louise the Chambermaid', x:0.92, y:0.55, type:'dialogue', kind:'clue',
+        { id:'louise', label:'Louise the Chambermaid', x:0.940, y:0.690, type:'dialogue', kind:'clue',
           content:{ title:'Louise the Chambermaid',
             desc:"The hotel's chambermaid, sixteen, in apron and cap. She is holding a pressed dress and doesn't know what to do with it.",
             lines:[
