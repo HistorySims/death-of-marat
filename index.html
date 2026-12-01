@@ -1225,14 +1225,14 @@ const GAME_DATA = {
       actLabel: 'Act I · The Commission',
       actLabelAfter: 'Act II · Three Days in Paris',
       actAfterFlag:  'commission',
-      image:    'art/committee_day.svg',
+      image:    'art/committee_day.jpg',
 
       hotspots: [
-        { id:'to_map_from_committee', label:'Out into Paris', x:0.035, y:0.86, type:'navigation', goto:'paris_map', requires:['commission'] },
+        { id:'to_map_from_committee', label:'Out into Paris', x:0.075, y:0.300, type:'navigation', goto:'paris_map', requires:['commission'] },
 
-        { id:'gendarme_door', label:'The Gendarme', x:0.065, y:0.55, type:'dialogue', kind:'ambiance', noPoi:true,
+        { id:'gendarme_door', label:'The Gendarme', x:0.050, y:0.620, type:'dialogue', kind:'ambiance', noPoi:true,
           content:{ title:'The Gendarme at the Door',
-            desc:"A gendarme of the Convention in a blue coat with red cuffs and a bicorne hat. He has been on his feet all night.",
+            desc:"A gendarme of the Convention in a blue coat with red cuffs and a bicorne hat. He has been at this door all night.",
             lines:[
               "You're the man of law? Go on in, citizen. They've been waiting for you since four.",
               "A word of advice, since you're new here. Drag left and right to look around the room. Anything that catches your eye, click it: people, papers, things on the table. Whatever you learn goes into your dossier.",
@@ -1241,19 +1241,19 @@ const GAME_DATA = {
               "And don't say 'Monsieur' in here. It's 'Citizen' for everyone now. A man who still says 'Monsieur' gets written down."
             ] } },
 
-        { id:'denouncers', label:'The Bench by the Door', x:0.135, y:0.66, type:'object', kind:'ambiance',
+        { id:'denouncers', label:'The Bench by the Door', x:0.180, y:0.620, type:'object', kind:'ambiance',
           content:{ title:'The Bench by the Door',
             text:"A long bench of citizens who have been waiting since before dawn, each with a folded letter in their hands. A baker in a floury apron has written against the baker across the street, who he says is hiding flour. A woman has written against her husband. An old man won't say who his letter is about.\n\nIn Paris this summer, reporting an enemy of the Republic is a citizen's duty. The Committee receives hundreds of letters like these every week, and somebody has to read them all." } },
 
-        { id:'decree_june', label:'The Decree of 2 June', x:0.215, y:0.36, type:'document', kind:'clue',
+        { id:'decree_june', label:'The Decree of 2 June', x:0.160, y:0.330, type:'document', kind:'clue',
           content:{ title:'The Decree of 2 June',
             text:"A printed poster pasted on the panelling, curling at the corners.\n\nDECREE OF THE NATIONAL CONVENTION, 2 JUNE 1793. The following deputies are placed under arrest in their homes... Then twenty-nine names in two columns: Gensonné, Guadet, Brissot, Vergniaud, Pétion, Barbaroux, Buzot, Louvet, and the rest. Two ministers besides.\n\nThat day, armed men from the Paris sections surrounded the Convention with cannon and would not let the deputies leave until they voted the arrests. Marat was there, demanding them. These are the Girondins, the deputies who tried to have him put on trial in April.\n\nSome of them are still under guard in Paris. Others slipped away to Caen, in Normandy, and are calling on France to rise against Paris." } },
 
-        { id:'map_france', label:'The Map of France', x:0.305, y:0.34, type:'object', kind:'clue',
+        { id:'map_france', label:'The Map of France', x:0.700, y:0.300, type:'object', kind:'clue',
           content:{ title:'The Map of France',
             text:"A big map of France's eighty-three departments, stuck with pins. Black pins all along the frontiers, where the armies of Austria, Prussia, Britain, Spain and their allies are pushing in. Red pins inside the country: the Vendée in the west, where peasants have risen for the King and the Church; Lyon, Marseille and Bordeaux, which have thrown out their Jacobins; and Caen, in Normandy, where the deputies who escaped from Paris are raising an army.\n\nSomeone has written in the margin: 'At war with half of Europe, and half of France.'\n\nIt is not an exaggeration. In July 1793 the Republic really might not survive the summer." } },
 
-        { id:'gaspard', label:'Gaspard the Clerk', x:0.385, y:0.50, type:'dialogue', kind:'clue',
+        { id:'gaspard', label:'Gaspard the Clerk', x:0.300, y:0.470, type:'dialogue', kind:'clue',
           content:{ title:'Gaspard the Clerk',
             desc:"An old copying clerk at a high desk, in a powdered wig that went out of fashion five years ago. His cuffs are black with ink.",
             lines:[
@@ -1294,31 +1294,31 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'barbaroux_letter', label:"Barbaroux's Letter", x:0.435, y:0.70, type:'document', kind:'clue', requires:['gaspard_seized'],
+        { id:'barbaroux_letter', label:"Barbaroux's Letter", x:0.400, y:0.720, type:'document', kind:'clue', requires:['gaspard_seized'],
           content:{ title:"Barbaroux's Letter",
             text:"Seized among Lauze de Perret's papers and laid on the table for you by Gaspard.\n\nA short letter from Charles Barbaroux, one of the deputies who escaped to Caen in June, to his friend Lauze de Perret. The bearer, Citizen Corday, is trying to recover some papers for a friend from her convent school, a former nun who needs her pension. Would Lauze de Perret please take her to the Ministry of the Interior and help her? There is also a packet of printed pamphlets for him.\n\nThat is the whole letter." } },
 
-        { id:'knife', label:'The Knife', x:0.475, y:0.72, type:'object', kind:'clue',
+        { id:'knife', label:'The Knife', x:0.470, y:0.735, type:'object', kind:'clue',
           content:{ title:'The Knife',
             text:"In a small wooden box on the green cloth: an ordinary kitchen knife with a black wooden handle, the kind every household in France uses to cut bread and meat. It has been cleaned. Its cheap sheath lies beside it.\n\nThe blade is about as long as your hand, and new. Stamped near the handle is a cutler's mark and the words PALAIS-ROYAL." } },
 
-        { id:'corday_papers', label:'What She Carried', x:0.525, y:0.73, type:'document', kind:'clue',
+        { id:'corday_papers', label:'What She Carried', x:0.530, y:0.710, type:'document', kind:'clue',
           content:{ title:'What She Carried',
             text:"Everything found on the prisoner, listed by the police and laid out in a row:\n\nA passport issued in Caen to Marie-Anne-Charlotte Corday, aged twenty-four.\nSome banknotes and a few coins.\nA thimble and a spool of thread. A little gold watch. A fan.\nHer baptismal certificate.\n\nWhy would anyone carry a baptismal certificate on a trip to Paris? It is the paper that proves who you are." } },
 
-        { id:'address_french', label:'Address to the French', x:0.57, y:0.71, type:'document', kind:'clue',
+        { id:'address_french', label:'Address to the French', x:0.585, y:0.725, type:'document', kind:'clue',
           content:{ title:'Address to the French',
             text:"Several pages, folded small, found pinned inside her dress. At the top: ADDRESS TO THE FRENCH, FRIENDS OF THE LAWS AND OF PEACE.\n\n'How long, O unhappy French, will you take pleasure in trouble and division?'\n\nIt reads like a Girondin pamphlet. The Mountain are 'anarchists' who rule Paris by fear. The deputies arrested in June were the true representatives of the people. The departments are rising, and Paris must be stopped. 'Frenchmen, you know your enemies. Rise up! March!'\n\nThen Marat: she has killed him, she writes, so that France can have peace. 'O France! Your rest depends on the laws being obeyed. I do not break them by killing Marat.'\n\nAt the bottom, one signature." } },
 
-        { id:'commission', label:'Your Commission', x:0.615, y:0.73, type:'document', kind:'clue',
+        { id:'commission', label:'Your Commission', x:0.660, y:0.720, type:'document', kind:'clue',
           content:{ title:'Your Commission',
             text:"A sheet of good paper with the Committee's seal: a woman holding a pike with a red cap on top.\n\nCOMMITTEE OF GENERAL SECURITY OF THE NATIONAL CONVENTION. Paris, 14 July 1793, Year II of the French Republic, One and Indivisible.\n\nCitizen Morel, man of law, is appointed commissioner of inquiry, to discover the conspiracy that armed the hand of the assassin of Marat, and to name her accomplices. All authorities will give him every assistance. He will report to the Committee in writing before the woman Corday goes before the Revolutionary Tribunal, on the morning of the 17th." } },
 
-        { id:'seal', label:'The Seal of the Republic', x:0.53, y:0.20, type:'object', kind:'trivial',
+        { id:'seal', label:'The Seal of the Republic', x:0.525, y:0.190, type:'object', kind:'trivial',
           content:{ title:'The Seal of the Republic',
             text:"Painted large on the wall above the table: the seal of the Republic. A woman stands holding a long pike, and on top of the pike sits a red cap, the cap that freed slaves wore in ancient Rome. She is Liberty.\n\nThe red cap is everywhere this summer: on statues, on letterheads, on the heads of the sans-culottes, the working men of Paris who wear long trousers instead of the knee breeches of the rich." } },
 
-        { id:'maubert', label:'Citizen Maubert', x:0.665, y:0.47, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'maubert', label:'Citizen Maubert', x:0.500, y:0.560, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Citizen Maubert',
             desc:"A deputy of the Convention and a member of the Committee: big, grey-haired, collar open in the heat, a tricolour sash round his middle. His eyes are red. He has not slept.",
             lines:[
@@ -1351,15 +1351,15 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'lilies', label:'The Chiselled Lilies', x:0.70, y:0.14, type:'object', kind:'trivial',
+        { id:'lilies', label:'The Chiselled Lilies', x:0.395, y:0.270, type:'object', kind:'trivial',
           content:{ title:'The Chiselled Lilies',
-            text:"High on the gilded panelling, rough pale scars where somebody has chiselled away the carved lilies, the badge of the kings of France.\n\nThis house belonged to a great noble family. They fled abroad when the Revolution turned dangerous, like thousands of other nobles. The Republic took their houses. The Committee of General Security, which acts as the Convention's police, moved in, and somebody fetched a chisel." } },
+            text:"High on the panelling, among the plaster ornaments, are rough pale patches where somebody has chiselled away the carved lilies, the badge of the kings of France.\n\nThis house belonged to a great noble family. They fled abroad when the Revolution turned dangerous, like thousands of other nobles. The Republic took their houses. The Committee of General Security, which acts as the Convention's police, moved in, and somebody fetched a chisel." } },
 
-        { id:'corday_trunk', label:'Her Trunk', x:0.715, y:0.84, type:'object', kind:'clue', requires:['hostess'],
+        { id:'corday_trunk', label:'Her Trunk', x:0.700, y:0.900, type:'object', kind:'clue', requires:['hostess'],
           content:{ title:'Her Trunk',
             text:"Brought over from the Hôtel de la Providence and searched by the Committee's agents. They have left it open on the floor.\n\nTwo plain dresses. Stockings, a nightcap, a comb. A volume of Plutarch's Lives of famous Greeks and Romans, worn soft from reading. A few coins.\n\nNo letters from anyone. No addresses in Paris. No names. No money beyond what a careful young woman would bring for a week away from home. The agents have written their verdict at the bottom of the inventory, in one word: Nothing." } },
 
-        { id:'fouquier', label:'Fouquier-Tinville', x:0.755, y:0.47, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'fouquier', label:'Fouquier-Tinville', x:0.870, y:0.450, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Antoine Fouquier-Tinville',
             desc:"The Public Accuser of the Revolutionary Tribunal: a thin, dark, careful man in black, with the Tribunal's black-plumed hat under his arm.",
             lines:[
@@ -1377,15 +1377,15 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'brutus', label:'Bust of Brutus', x:0.835, y:0.40, type:'object', kind:'trivial',
+        { id:'brutus', label:'Bust of Brutus', x:0.605, y:0.420, type:'object', kind:'trivial',
           content:{ title:'Bust of Brutus',
             text:"A white marble bust of Brutus, the Roman who drove out the last king of Rome. The Revolution adores him. His bust stands in the Convention, his name is in every speech, and parents are naming their babies Brutus.\n\nCenturies later, another Brutus stabbed Julius Caesar to save the Roman Republic from a man he thought would make himself king. Every schoolchild in France knows both stories." } },
 
-        { id:'window_tuileries', label:'The Fourteenth of July', x:0.92, y:0.36, type:'object', kind:'trivial',
+        { id:'window_tuileries', label:'The Fourteenth of July', x:0.890, y:0.250, type:'object', kind:'trivial',
           content:{ title:'The Fourteenth of July',
             text:"Through the tall window, dawn over the Tuileries garden and the long grey palace beyond it. Kings lived there until last August, when the people of Paris stormed it and the monarchy fell. The Convention put King Louis XVI on trial, and in January he was guillotined. Now the Convention meets in his palace.\n\nToday is the fourteenth of July. Four years ago today, Paris took the Bastille. Last year the whole city danced in the streets on this day. This morning nobody is dancing." } },
 
-        { id:'skip_to_map', label:'Skip to the Map', x:0.95, y:0.10, type:'navigation', goto:'paris_map', dev:true }
+        { id:'skip_to_map', label:'Skip to the Map', x:0.950, y:0.080, type:'navigation', goto:'paris_map', dev:true }
       ],
 
       progression: {
