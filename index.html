@@ -1832,16 +1832,16 @@ const GAME_DATA = {
       name:     'The Road to Normandy',
       subtitle: 'The army lines near Vernon',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/vernon.svg',
+      image:    'art/vernon.jpg',
 
       hotspots: [
-        { id:'back_from_vernon', label:'Ride Back to Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_vernon', label:'Ride Back to Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'post_house', label:'The Post House', x:0.075, y:0.38, type:'object', kind:'trivial',
+        { id:'post_house', label:'The Post House', x:0.110, y:0.240, type:'object', kind:'trivial',
           content:{ title:'The Post House',
             text:"You rode all night on the Committee's order, changing horses at a post house every few leagues: Saint-Germain, Mantes, Bonnières. The roads of France are lined with post houses like this one, each with fresh horses ready for anyone carrying the right paper.\n\nTwo summers ago, a postmaster named Drouet looked at a traveller in a coach, compared his face with the King's portrait on a banknote, and galloped ahead to have the royal family stopped at Varennes. Postmasters notice faces." } },
 
-        { id:'coachman', label:'The Caen Coachman', x:0.165, y:0.54, type:'dialogue', kind:'clue',
+        { id:'coachman', label:'The Caen Coachman', x:0.220, y:0.520, type:'dialogue', kind:'clue',
           content:{ title:'The Caen Coachman',
             desc:"The driver of the Caen coach, a big man in a many-caped coat. His coach has been stuck at the army's lines since the fighting, and he is in a very bad temper about it.",
             lines:[
@@ -1851,7 +1851,7 @@ const GAME_DATA = {
               "He's here now, if you want him. Stuck, same as me. Over there, chewing his hat."
             ] } },
 
-        { id:'hippolyte', label:'Hippolyte, the Passenger', x:0.24, y:0.55, type:'dialogue', kind:'clue', requires:['coachman'],
+        { id:'hippolyte', label:'Hippolyte, the Passenger', x:0.290, y:0.520, type:'dialogue', kind:'clue', requires:['coachman'],
           content:{ title:'Hippolyte, the Passenger',
             desc:"A young man from Caen in a good green coat, twenty-two, a doctor's son. He is turning his hat round and round in his hands.",
             lines:[
@@ -1861,11 +1861,11 @@ const GAME_DATA = {
               "Please, citizen. If they find my name on that passenger list, I'm finished. All I did was fall in love on a coach."
             ] } },
 
-        { id:'milestone', label:'The Milestone', x:0.305, y:0.80, type:'object', kind:'trivial',
+        { id:'milestone', label:'The Milestone', x:0.383, y:0.680, type:'object', kind:'trivial',
           content:{ title:'The Milestone',
             text:"A stone by the road: PARIS 19 L. Nineteen leagues to Paris, about seventy-five kilometres.\n\nNobody in France measures the same way. A league, a foot, a pound or a pint can mean one thing in Normandy and another in Provence. On 1 August the Convention will announce a new measure, the same for everyone, based on the size of the Earth itself: the metre." } },
 
-        { id:'gunner', label:'The Vernon Gunner', x:0.375, y:0.56, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'gunner', label:'The Vernon Gunner', x:0.445, y:0.450, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'The Vernon Gunner',
             desc:"A townsman from Vernon in a leather apron, a locksmith by trade, leaning proudly on a little bronze cannon that looks older than he is.",
             lines:[
@@ -1875,7 +1875,7 @@ const GAME_DATA = {
               "Was it all planned together? Ask them. They couldn't plan a picnic."
             ] } },
 
-        { id:'jb_hue', label:'Jean-Baptiste Hue', x:0.465, y:0.66, type:'dialogue', kind:'clue',
+        { id:'jb_hue', label:'Jean-Baptiste Hue', x:0.595, y:0.550, type:'dialogue', kind:'clue',
           content:{ title:'Jean-Baptiste Hue',
             desc:"A prisoner of nineteen in the rumpled coat of the National Guard of Caen, sitting in the grass with four others. He looks more embarrassed than afraid.",
             lines:[
@@ -1885,19 +1885,19 @@ const GAME_DATA = {
               "Sent her? Citizen, the deputies in Caen can't send a letter without arguing about the spelling. They're broke. They quarrel all day. Half the town thinks they're heroes and the other half wants them gone."
             ] } },
 
-        { id:'proclamation', label:'The Proclamation', x:0.525, y:0.73, type:'document', kind:'clue',
+        { id:'proclamation', label:'The Proclamation', x:0.657, y:0.800, type:'document', kind:'clue',
           content:{ title:'The Federalist Proclamation',
             text:"A printed poster from Caen, torn off a wall somewhere on the road: TO ARMS! The departments of Normandy and Brittany will march on Paris to free the National Convention from the tyranny of the anarchists...\n\nThis was real. The Girondins in Caen really did raise an armed force to march on the capital, and Lyon, Marseille and Bordeaux rose against Paris too. Their commander in Normandy, General Wimpffen, had served the King, and he even talked of asking the British for help.\n\nThe Republic was at war with half of Europe, and now Frenchmen were marching against Paris as well. The people who feared a plot against the Republic were not imagining things." } },
 
-        { id:'caen_letters', label:'Captured Letters', x:0.565, y:0.70, type:'document', kind:'clue',
+        { id:'caen_letters', label:'Captured Letters', x:0.720, y:0.690, type:'document', kind:'clue',
           content:{ title:'Captured Letters',
             text:"A satchel taken from a Norman officer, full of letters from Caen, written in the days before the march. One, dated 10 July, is from one of the escaped deputies to a friend in Évreux:\n\n'We have no money and fewer volunteers than you would believe. Wimpffen asks for everything and we can give him nothing. Barbaroux, meanwhile, writes letters. He has given one to a serious young lady of the town who has gone to Paris about her friend's pension, so that Duperret can take her to the ministry. If we could raise men as easily as Barbaroux raises letters, we would be in Paris by now.'" } },
 
-        { id:'muster_roll', label:'The Muster Roll', x:0.605, y:0.74, type:'document', kind:'clue',
+        { id:'muster_roll', label:'The Muster Roll', x:0.725, y:0.860, type:'document', kind:'clue',
           content:{ title:'The Muster Roll',
             text:"A long sheet from the captured baggage: the roll of the volunteers of Calvados, with their names, ages, trades and home villages. About a hundred and forty names. Clerks, bakers' boys, students, two schoolmasters, a wigmaker. The youngest is sixteen.\n\nYou copy it into your dossier. You are not sure why." } },
 
-        { id:'officer', label:'The Officer', x:0.645, y:0.50, type:'dialogue', kind:'herring', noPoi:true,
+        { id:'officer', label:'The Officer', x:0.700, y:0.400, type:'dialogue', kind:'herring', noPoi:true,
           debunk:"The Normans' march had been planned for weeks, and Corday left Caen on the 9th without telling anyone where she was going. The two things happened on the same day by chance. The army ran within minutes, and the murder ruined the Girondins' cause. A plot that destroys its own side is not much of a plot.",
           content:{ title:'The Officer',
             desc:"A Republican officer in a blue coat with gold epaulettes, arms folded, who would like you to leave his prisoners alone.",
@@ -1906,7 +1906,7 @@ const GAME_DATA = {
               "Paris wants heads, not prisoners. Take your notes and go, citizen."
             ] } },
 
-        { id:'bellegarde', label:'Corporal Bellegarde', x:0.72, y:0.52, type:'dialogue', kind:'ambiance',
+        { id:'bellegarde', label:'Corporal Bellegarde', x:0.795, y:0.450, type:'dialogue', kind:'ambiance',
           content:{ title:'Corporal Bellegarde',
             desc:"A corporal of the Republic's volunteers, twenty-five, musket on his shoulder, born in Saint-Domingue, the French colony in the Caribbean.",
             lines:[
@@ -1916,7 +1916,7 @@ const GAME_DATA = {
               "They'll get to it. They'll have to. You can't shout 'liberty' this loud and expect nobody to hear."
             ] } },
 
-        { id:'harvest', label:'The Reaper', x:0.80, y:0.56, type:'dialogue', kind:'ambiance', noPoi:true,
+        { id:'harvest', label:'The Reaper', x:0.890, y:0.500, type:'dialogue', kind:'ambiance', noPoi:true,
           content:{ title:'The Reaper',
             desc:"A peasant woman with a sickle, binding wheat in the field beside the camp. She has not stopped working for any of this.",
             lines:[
@@ -1925,11 +1925,11 @@ const GAME_DATA = {
               "So you can tell them in Paris: whatever else they're doing, they're doing that right."
             ] } },
 
-        { id:'seine', label:'The Seine', x:0.88, y:0.72, type:'object', kind:'trivial',
+        { id:'seine', label:'The Seine', x:0.940, y:0.480, type:'object', kind:'trivial',
           content:{ title:'The Seine',
             text:"The river that feeds Paris. Barges come upstream from Rouen and the sea loaded with grain, wine, salt, firewood and coal, hauled by horses walking along the bank. When the barges stop coming, Paris goes hungry within the week, and when Paris is hungry, Paris riots." } },
 
-        { id:'brecourt', label:'The Château of Brécourt', x:0.95, y:0.30, type:'object', kind:'trivial',
+        { id:'brecourt', label:'The Château of Brécourt', x:0.565, y:0.220, type:'object', kind:'trivial',
           content:{ title:'The Château of Brécourt',
             text:"On the hill, a grey château among the trees. The Normans' little army got as far as Brécourt before the Vernon guns fired and they ran. Some of their muskets are still lying in the ditches.\n\nWithin a few weeks the revolt in Normandy will be over, and the deputies in Caen will scatter, some to Brittany, some to Bordeaux, hiding in attics and caves." } }
       ]
