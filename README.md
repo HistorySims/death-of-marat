@@ -83,7 +83,7 @@ Whatever you choose, Lauze de Perret and Fauchet die on 31 October 1793, because
 The scenes currently use placeholder drawings in `art/*.svg`, drawn by `tools/make_art.py` with every person and object at its hotspot. To get paintings:
 
 1. Give Gemini a reference image from `gemini/` plus its prompt from `gemini/GEMINI_PROMPTS.md`.
-2. Save the result in `art/` (for example `art/committee_day.jpg`) and point that scene's `image:` at it in `index.html`.
+2. Upscale it to about 1,300 pixels tall with `tools/upscale.py` (Real-ESRGAN; setup steps are at the top of the script), save it in `art/` (for example `art/committee_day.jpg`), and point that scene's `image:` at it in `index.html`.
 3. Open `index.html?dev`, press the gear, pick the scene, and re-tap any hotspot that drifted. Use **Copy All** and paste the new `x`/`y` values into `index.html`.
 
 After moving hotspots by hand, run `python3 tools/make_art.py --refs` to redraw the placeholders and reference images to match. That needs Node, and Playwright for the reference images.
