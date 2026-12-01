@@ -2202,22 +2202,22 @@ const GAME_DATA = {
       name:     'The Committee by Night',
       subtitle: 'After midnight, 17 July',
       actLabel: 'Act III · The Martyr',
-      image:    'art/committee_night.svg',
+      image:    'art/committee_night.jpg',
 
       hotspots: [
-        { id:'sleeping_gendarme', label:'The Sleeping Gendarme', x:0.075, y:0.64, type:'object', kind:'ambiance',
+        { id:'sleeping_gendarme', label:'The Sleeping Gendarme', x:0.080, y:0.620, type:'object', kind:'ambiance',
           content:{ title:'The Sleeping Gendarme',
-            text:"The gendarme on the bench by the door is fast asleep, his hat over his face, snoring gently. Gaspard was right about him. Walk softly." } },
+            text:"The gendarme on the bench by the door is asleep sitting up, chin on his chest, snoring gently. Gaspard was right about him. Walk softly." } },
 
-        { id:'the_list', label:'The List', x:0.215, y:0.36, type:'document', kind:'clue',
+        { id:'the_list', label:'The List', x:0.155, y:0.370, type:'document', kind:'clue',
           content:{ title:'The List',
             text:"The poster of the decree of 2 June, the same one you read on your first morning. But this is the Committee's own copy, and it has been worked on.\n\nThree names near the bottom are struck through in heavy ink, with a note: 'Struck out by Marat, 2 June.' On the day of the arrests, Marat himself edited the list in the Convention, crossing off men he thought too old or too foolish to matter.\n\nBelow the printed names, two new ones have been added in fresh ink: LAUZE DE PERRET. FAUCHET.\n\nIn the margin, in the same ink: 'The rest at the trial.'" } },
 
-        { id:'stove', label:'The Stove', x:0.29, y:0.72, type:'object', kind:'clue',
-          content:{ title:'The Stove',
-            text:"An iron stove in the corner, cold now, full of ash. Not everything in it burned. You fish out the corner of a page in Gaspard's hand:\n\n'...that the woman Corday was paid by the agents of Pitt, and that English gold...'\n\nA first draft. Someone has crossed it out and written in the margin: 'No. Caen.'" } },
+        { id:'stove', label:'The Fireplace', x:0.560, y:0.560, type:'object', kind:'clue',
+          content:{ title:'The Fireplace',
+            text:"The marble fireplace behind the table is cold now, and full of ash. Not everything in it burned. You fish out the corner of a page in Gaspard's hand:\n\n'...that the woman Corday was paid by the agents of Pitt, and that English gold...'\n\nA first draft. Someone has crossed it out and written in the margin: 'No. Caen.'" } },
 
-        { id:'gaspard_night', label:'Gaspard the Clerk', x:0.37, y:0.50, type:'dialogue', kind:'clue',
+        { id:'gaspard_night', label:'Gaspard the Clerk', x:0.375, y:0.450, type:'dialogue', kind:'clue',
           content:{ title:'Gaspard, by Lantern Light',
             desc:"Gaspard is waiting with a shaded lantern, in his wig again, as if this were any other night's work.",
             lines:[
@@ -2228,35 +2228,35 @@ const GAME_DATA = {
               "I can make you copies, if you want them. It's what I do. But think before you ask. Paper like that is dangerous to carry."
             ] } },
 
-        { id:'copies', label:"Gaspard's Copies", x:0.41, y:0.74, type:'document', kind:'choice', requires:['prewritten_report', 'gaspard_night'],
+        { id:'copies', label:"Gaspard's Copies", x:0.470, y:0.650, type:'document', kind:'choice', requires:['prewritten_report', 'gaspard_night'],
           content:{ title:"Gaspard's Copies", tag:'Your Choice',
             text:"You ask him. Gaspard sits down at his old desk without a word and copies, fast and small: the report already written, the altered list, Fouquier's note, the laundress's statement. Four pages. He sands them, folds them twice, and hands them over.\n\n'If anyone finds these on you, citizen, I wrote them for you on the Committee's orders, and I have never seen you before in my life.'\n\nYou put them inside your coat. They weigh almost nothing." } },
 
-        { id:'prewritten_report', label:'The Report Already Written', x:0.48, y:0.70, type:'document', kind:'clue',
+        { id:'prewritten_report', label:'The Report Already Written', x:0.390, y:0.625, type:'document', kind:'clue',
           content:{ title:'The Report Already Written',
             text:"A fair copy in Gaspard's beautiful hand, four pages long, under the lamp.\n\nREPORT OF CITIZEN MOREL, MAN OF LAW, COMMISSIONER OF INQUIRY, TO THE COMMITTEE OF GENERAL SECURITY.\n\n'Having examined the witnesses and the evidence, the commissioner has established that the woman Corday was sent to Paris by the traitor deputies gathered at Caen, who armed her hand, paid her journey, and gave her accomplices in the capital: namely the deputy Lauze de Perret, who received and guided her, and the deputy Fauchet, who was seen in her company...'\n\nIt is dated 14 July 1793: the morning you were hired.\n\nAt the bottom, above the words 'Commissioner of Inquiry,' there is a blank space, waiting for your signature." } },
 
-        { id:'warrants', label:'Blank Warrants', x:0.565, y:0.66, type:'document', kind:'clue',
+        { id:'warrants', label:'Blank Warrants', x:0.860, y:0.700, type:'document', kind:'clue',
           content:{ title:'Blank Warrants',
             text:"In Maubert's desk drawer, a thick stack of printed arrest warrants, already signed by members of the Committee and stamped with its seal. The space for the name is empty on every one.\n\nAnyone could be written into them. Anyone at all.\n\nIn September the Convention will pass the Law of Suspects, which allows the arrest of anyone who, by their conduct, their friends, their words or their writings, has shown themselves an enemy of liberty. Within a year these drawers will need to be much bigger." } },
 
-        { id:'fouquier_note', label:"Fouquier's Note", x:0.65, y:0.64, type:'document', kind:'clue',
+        { id:'fouquier_note', label:"Fouquier's Note", x:0.720, y:0.560, type:'document', kind:'clue',
           content:{ title:"Fouquier's Note",
-            text:"In the black portfolio under the plumed hat, a note in a narrow, careful hand, addressed to Maubert and dated the 14th, before dawn:\n\n'For the trial of the 17th, and those to follow: the report must be signed by a commissioner the departments trust. I propose the man of law Morel. In February he had the printer Ribault acquitted, and the Girondin papers praised him for it. If Morel says it, Caen will believe it. He is said to be honest. That is exactly what we need. F.-T.'" } },
+            text:"In a black portfolio left on the side table, a note in a narrow, careful hand, addressed to Maubert and dated the 14th, before dawn:\n\n'For the trial of the 17th, and those to follow: the report must be signed by a commissioner the departments trust. I propose the man of law Morel. In February he had the printer Ribault acquitted, and the Girondin papers praised him for it. If Morel says it, Caen will believe it. He is said to be honest. That is exactly what we need. F.-T.'" } },
 
-        { id:'witness_statement', label:'The Witness Statement', x:0.695, y:0.71, type:'document', kind:'clue',
+        { id:'witness_statement', label:'The Witness Statement', x:0.785, y:0.600, type:'document', kind:'clue',
           content:{ title:'The Witness Statement',
             text:"Also in the portfolio: the sworn statement of Marie Moulin, laundress, written out by a clerk and signed at the bottom with a cross, because she cannot write her name.\n\n'...that she saw the deputy Fauchet in the gallery of the Convention on the 12th, in close conversation with the woman Corday, who armed her hand...'\n\nYou have read those words before: 'who armed her hand.' They are in the report already written, and in your commission." } },
 
-        { id:'clock', label:'The Clock', x:0.785, y:0.30, type:'object', kind:'trivial',
+        { id:'clock', label:'The Clock', x:0.470, y:0.440, type:'object', kind:'trivial',
           content:{ title:'The Clock',
-            text:"A gilt clock ticks on the wall: a quarter to two.\n\nThis autumn the Republic will try to change time itself. A new calendar will start the years again from the founding of the Republic, with months named after the weather and the harvest. And for a while, clocks will be made with ten hours in a day and a hundred minutes in an hour. Nobody will like them." } },
+            text:"A gilt clock ticks on the mantelpiece: a quarter to two.\n\nThis autumn the Republic will try to change time itself. A new calendar will start the years again from the founding of the Republic, with months named after the weather and the harvest. And for a while, clocks will be made with ten hours in a day and a hundred minutes in an hour. Nobody will like them." } },
 
-        { id:'brutus_night', label:'Brutus, by Moonlight', x:0.835, y:0.42, type:'object', kind:'trivial',
+        { id:'brutus_night', label:'Brutus, by Moonlight', x:0.605, y:0.430, type:'object', kind:'trivial',
           content:{ title:'Brutus, by Moonlight',
             text:"The marble Brutus, white in the moonlight. He drove out a king. His namesake, Marcus Brutus, killed one man to save a republic. So did she.\n\nRome got an emperor anyway." } },
 
-        { id:'garden_night', label:'The Tuileries Garden', x:0.92, y:0.36, type:'object', kind:'trivial',
+        { id:'garden_night', label:'The Tuileries Garden', x:0.900, y:0.300, type:'object', kind:'trivial',
           content:{ title:'The Tuileries Garden',
             text:"Outside, the royal garden lies silver under the moon. Before long, parts of it will be dug up and planted with potatoes, to feed Paris.\n\nA year from now, in this garden, Robespierre will lead a great festival to a new god he calls the Supreme Being. Seven weeks after that, he will be dead." } }
       ]

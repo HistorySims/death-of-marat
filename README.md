@@ -80,7 +80,7 @@ Whatever you choose, Lauze de Perret and Fauchet die on 31 October 1793, because
 
 ## Art
 
-The scenes currently use placeholder drawings in `art/*.svg`, drawn by `tools/make_art.py` with every person and object at its hotspot. To get paintings:
+All nine scenes use painted panoramas (`art/*.jpg`), made with Gemini, upscaled with Real-ESRGAN, and with any garbled lettering repainted by hand. The original placeholder drawings are still in `art/*.svg`; `tools/make_art.py` draws them with every person and object at its hotspot, and they double as layout references for Gemini. To replace a painting:
 
 1. Give Gemini a reference image from `gemini/` plus its prompt from `gemini/GEMINI_PROMPTS.md`.
 2. Upscale it to about 1,300 pixels tall with `tools/upscale.py` (Real-ESRGAN; setup steps are at the top of the script), save it in `art/` (for example `art/committee_day.jpg`), and point that scene's `image:` at it in `index.html`.
