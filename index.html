@@ -1716,16 +1716,16 @@ const GAME_DATA = {
       name:     'The National Convention',
       subtitle: 'The Tuileries Palace',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/convention.svg',
+      image:    'art/convention.jpg',
 
       hotspots: [
-        { id:'back_from_convention', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_convention', label:'Back into Paris', x:0.030, y:0.880, type:'navigation', goto:'paris_map' },
 
-        { id:'mountain', label:'The Mountain', x:0.09, y:0.42, type:'object', kind:'trivial',
+        { id:'mountain', label:'The Mountain', x:0.080, y:0.550, type:'object', kind:'trivial',
           content:{ title:'The Mountain and the Plain',
             text:"The benches on the left rise steeply toward the ceiling, and the radical deputies sit up there at the top. Everyone calls them the Mountain. Marat sat with them, and so do Robespierre and Danton.\n\nThe deputies who don't belong to either side sit lower down, in the middle of the hall. People call them the Plain, or more rudely, the Marsh. Since the Girondins were thrown out in June, the Mountain usually gets its way, and the Plain usually keeps its head down." } },
 
-        { id:'marie_moulin', label:'Marie Moulin', x:0.175, y:0.22, type:'dialogue', kind:'herring',
+        { id:'marie_moulin', label:'Marie Moulin', x:0.145, y:0.220, type:'dialogue', kind:'herring',
           debunk:"Fauchet really was accused of having been seen with Corday, and he really did say he had never met her. Corday said the same at her trial. The laundress is invented, but the way her memory works is real: people often 'remember' what an official has already told them they saw.",
           content:{ title:'Marie Moulin',
             desc:"A laundress in a damp apron, leaning over the rail of the public gallery. She has been brought here to point, and she is pointing.",
@@ -1744,19 +1744,19 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'galleries', label:'The Galleries', x:0.27, y:0.16, type:'object', kind:'trivial',
+        { id:'galleries', label:'The Galleries', x:0.250, y:0.120, type:'object', kind:'trivial',
           content:{ title:'The Galleries',
             text:"The public galleries run all the way round the hall, under the roof, and anyone can come in and watch. Market women, workers, students and children pack them every day. They cheer the speakers they like and hiss the ones they don't, and the deputies hear every word.\n\nSome of the women bring their knitting. Women cannot vote or sit in the Convention, but nobody can stop them from watching it, or from shouting." } },
 
-        { id:'lepeletier', label:'The Portrait of Le Peletier', x:0.335, y:0.40, type:'object', kind:'clue',
+        { id:'lepeletier', label:'The Portrait of Le Peletier', x:0.500, y:0.220, type:'object', kind:'clue',
           content:{ title:'The Portrait of Le Peletier',
-            text:"A painting by David hangs on the wall: a pale young man lying on a bed, with a sword hanging over him by a thread. Louis-Michel Le Peletier was a deputy who voted for the King's death. On 20 January 1793, the night before the execution, a former royal guardsman found him eating dinner in the Palais-Royal and stabbed him to death.\n\nSo deputies had been murdered for their votes before. When the Convention heard that Marat had been killed, it remembered Le Peletier at once. The fear in this hall is not imaginary." } },
+            text:"A large painting hangs high on the wall: a pale young man lying dead, with grieving men around him. Louis-Michel Le Peletier was a deputy who voted for the King's death. On 20 January 1793, the night before the execution, a former royal guardsman found him eating dinner in the Palais-Royal and stabbed him to death.\n\nSo deputies had been murdered for their votes before. When the Convention heard that Marat had been killed, it remembered Le Peletier at once. The fear in this hall is not imaginary." } },
 
-        { id:'bell', label:"The President's Bell", x:0.445, y:0.36, type:'object', kind:'trivial',
+        { id:'bell', label:"The President's Bell", x:0.365, y:0.590, type:'object', kind:'trivial',
           content:{ title:"The President's Bell",
             text:"A brass bell on the president's desk. When the hall gets too loud, which is most of the time, the president rings it, and when that fails he puts on his hat, which means the session is suspended until people calm down.\n\nThe president changes every two weeks. Being president of the Convention is an honour, and lately also a good way to be noticed by people who keep lists." } },
 
-        { id:'maubert_rostrum', label:'Citizen Maubert', x:0.48, y:0.50, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'maubert_rostrum', label:'Citizen Maubert', x:0.465, y:0.570, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'Maubert at the Rostrum',
             desc:"Maubert is at the speaker's rostrum, one fist raised. The galleries are packed to the roof, and silent for him.",
             lines:[
@@ -1767,11 +1767,11 @@ const GAME_DATA = {
               { narr:"You have not reported a single word to anyone." }
             ] } },
 
-        { id:'decree_perret', label:'The Decree', x:0.555, y:0.66, type:'document', kind:'clue', requires:['maubert_rostrum'],
+        { id:'decree_perret', label:'The Decree', x:0.315, y:0.820, type:'document', kind:'clue', requires:['maubert_rostrum'],
           content:{ title:'The Decree',
-            text:"An usher is handing round copies still damp from the press.\n\nDECREE OF THE NATIONAL CONVENTION. On the report of its Committee of General Security, and upon the findings of Citizen Morel, commissioner of inquiry, the Convention decrees that seals be placed upon the papers of the deputy Lauze de Perret, and that the deputy Fauchet be examined by the Committee.\n\nYour name is printed in the second line.\n\nIt is very good paper. By tomorrow it will be pasted on walls all over Paris." } },
+            text:"Copies are being passed along the benches, still damp from the press.\n\nDECREE OF THE NATIONAL CONVENTION. On the report of its Committee of General Security, and upon the findings of Citizen Morel, commissioner of inquiry, the Convention decrees that seals be placed upon the papers of the deputy Lauze de Perret, and that the deputy Fauchet be examined by the Committee.\n\nYour name is printed in the second line.\n\nIt is very good paper. By tomorrow it will be pasted on walls all over Paris." } },
 
-        { id:'duperret', label:'Lauze de Perret', x:0.62, y:0.52, type:'dialogue', kind:'clue',
+        { id:'duperret', label:'Lauze de Perret', x:0.395, y:0.740, type:'dialogue', kind:'clue',
           content:{ title:'Lauze de Perret',
             desc:"Claude-Romain Lauze de Perret, deputy for the Bouches-du-Rhône, a dignified man from Provence in his forties. He has just heard his name read out. His hands are shaking, and he has made them into fists so nobody will see.",
             lines:[
@@ -1789,7 +1789,7 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'fauchet', label:'Claude Fauchet', x:0.70, y:0.52, type:'dialogue', kind:'clue',
+        { id:'fauchet', label:'Claude Fauchet', x:0.665, y:0.670, type:'dialogue', kind:'clue',
           content:{ title:'Claude Fauchet',
             desc:"Claude Fauchet, the Revolution's bishop of Calvados, the department around Caen. Four years ago he was the most famous preacher in Paris, and blessed the flags of the people who took the Bastille. Now he is grey and frightened.",
             lines:[
@@ -1799,7 +1799,7 @@ const GAME_DATA = {
               "I voted with the Girondins. I don't deny it. Perhaps that is my real crime."
             ] } },
 
-        { id:'chauveau', label:'Chauveau-Lagarde', x:0.79, y:0.24, type:'dialogue', kind:'clue',
+        { id:'chauveau', label:'Chauveau-Lagarde', x:0.935, y:0.350, type:'dialogue', kind:'clue',
           content:{ title:'Chauveau-Lagarde',
             desc:"Claude-François Chauveau-Lagarde, a fellow man of law, thirty-seven, slim, in sober black. He watches the floor of the Convention the way a doctor watches a fever.",
             lines:[
@@ -1817,11 +1817,11 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'constitution', label:'The Constitution of 1793', x:0.87, y:0.36, type:'object', kind:'trivial',
+        { id:'constitution', label:'The Constitution of 1793', x:0.860, y:0.220, type:'object', kind:'trivial',
           content:{ title:'The Constitution of 1793',
             text:"Two stone tablets on the wall carry the Declaration of the Rights of Man, carved like the Ten Commandments.\n\nBeneath them, freshly printed, hangs the new Constitution, voted by the Convention three weeks ago. It gives the vote to every adult man, promises work or relief to the poor and schooling to every child, and even declares a right to rise up against a government that breaks the people's rights. This month the whole country is voting on it, and almost everyone who votes says yes.\n\nIn October the Convention will declare the government 'revolutionary until the peace.' The Constitution will be put away in a cedar box in this hall, and it will never be used." } },
 
-        { id:'robespierre', label:'Robespierre', x:0.935, y:0.58, type:'object', kind:'trivial',
+        { id:'robespierre', label:'Robespierre', x:0.930, y:0.760, type:'object', kind:'trivial',
           content:{ title:'Robespierre',
             text:"On a lower bench, writing steadily, sits a small, neat man in a striped coat: Maximilien Robespierre, deputy for Paris. He is the only member of the Mountain who still powders his hair and wears the knee breeches of the old days. His admirers call him the Incorruptible, because nobody has ever been able to bribe him.\n\nIn twelve days he will join the Committee of Public Safety, which runs the war and the government. A little over a year from now he will be guillotined himself." } }
       ]
