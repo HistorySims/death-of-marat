@@ -103,6 +103,7 @@ The story's outline, Corday's recorded words, and the fates of real people are w
 ## Files
 
 - `index.html`: the whole game. Scenes, hotspots, follow-up topics, the report and the endings live in `GAME_DATA` near the top of the script.
-- `art/*.svg`: placeholder panoramas. `tools/make_art.py` regenerates them from the hotspot positions.
+- `art/*.jpg`: the painted panoramas the game uses. `art/*.svg`: the placeholder drawings, which `tools/make_art.py` regenerates from the hotspot positions.
 - `gemini/`: numbered reference images and `GEMINI_PROMPTS.md`.
-- `tools/dump_scenes.js`: prints each scene's hotspot positions, for `make_art.py`.
+- `tools/dump_scenes.js`: prints each scene's hotspot positions, for `make_art.py`. `tools/upscale.py`: upscales a painting with Real-ESRGAN.
+- `promo/`: a trailer, a poster frame and four square thumbnails for listing the game, with the scripts that make them. See `promo/README.md`.
