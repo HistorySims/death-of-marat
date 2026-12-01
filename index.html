@@ -1468,12 +1468,12 @@ const GAME_DATA = {
       name:     "Marat's Rooms",
       subtitle: 'No. 30, rue des Cordeliers',
       actLabel: 'Act II · Three Days in Paris',
-      image:    'art/marat_rooms.svg',
+      image:    'art/marat_rooms.jpg',
 
       hotspots: [
-        { id:'back_from_marat', label:'Back into Paris', x:0.03, y:0.86, type:'navigation', goto:'paris_map' },
+        { id:'back_from_marat', label:'Back into Paris', x:0.035, y:0.900, type:'navigation', goto:'paris_map' },
 
-        { id:'portiere', label:'The Doorkeeper', x:0.075, y:0.54, type:'dialogue', kind:'herring',
+        { id:'portiere', label:'The Doorkeeper', x:0.065, y:0.430, type:'dialogue', kind:'herring',
           debunk:"The 'man in grey' was the water carrier, who climbed those stairs with water for the bath every morning. After a famous crime, witnesses often remember ordinary things as sinister ones, once they know what happened later.",
           content:{ title:'The Doorkeeper',
             desc:"The doorkeeper of number 30, a sharp-eyed woman who sees everyone who comes up these stairs, and wants you to know it.",
@@ -1483,7 +1483,7 @@ const GAME_DATA = {
               "You find the man in grey, citizen, and you'll find who sent her."
             ] } },
 
-        { id:'water_carrier', label:'The Water Carrier', x:0.145, y:0.54, type:'dialogue', kind:'clue', requires:['portiere'],
+        { id:'water_carrier', label:'The Water Carrier', x:0.165, y:0.450, type:'dialogue', kind:'clue', requires:['portiere'],
           content:{ title:'The Water Carrier',
             desc:"A broad, quiet man from the Auvergne in a grey coat, with a wooden yoke and two buckets. He has carried water to this house for six years.",
             lines:[
@@ -1492,11 +1492,11 @@ const GAME_DATA = {
               "He was a good customer, Marat. Paid on the nail, which is more than I can say for some."
             ] } },
 
-        { id:'newspaper', label:'The Newspaper', x:0.205, y:0.80, type:'object', kind:'trivial',
+        { id:'newspaper', label:'The Newspaper', x:0.265, y:0.680, type:'object', kind:'trivial',
           content:{ title:'The Newspaper',
             text:"Bales of the latest issue, tied with string, waiting for the post. Marat started his paper, The Friend of the People, in 1789, and kept writing it through poverty, illness, and months of hiding from the police in cellars. It has a new name now, but everybody still calls him by the old one.\n\nA paper like this is set in type by hand, one letter at a time, printed on a hand press, folded by people like Laurent, and cried in the streets by sellers. Marat wrote for the poor of Paris, against grain hoarders, crooked army suppliers, and generals who changed sides. They loved him for it." } },
 
-        { id:'laurent_bas', label:'Laurent Bas', x:0.245, y:0.50, type:'dialogue', kind:'clue',
+        { id:'laurent_bas', label:'Laurent Bas', x:0.315, y:0.400, type:'dialogue', kind:'clue',
           content:{ title:'Laurent Bas',
             desc:"A young man in shirtsleeves who folds Marat's newspapers for the post. His hand is bandaged and he cannot keep it still.",
             lines:[
@@ -1505,11 +1505,11 @@ const GAME_DATA = {
               "Here's what I keep thinking about. She didn't run. The door was open, the stairs were right there, and she didn't even try. She stood by the window like a person who's finished a job of work."
             ] } },
 
-        { id:'chair', label:'The Broken Chair', x:0.30, y:0.84, type:'object', kind:'ambiance',
+        { id:'chair', label:'The Broken Chair', x:0.380, y:0.800, type:'object', kind:'ambiance',
           content:{ title:'The Broken Chair',
             text:"A plain rush-seated chair on its side, one leg cracked through. Laurent Bas knocked her down with it. Nobody has thought to pick it up." } },
 
-        { id:'simonne', label:'Simonne Évrard', x:0.355, y:0.49, type:'dialogue', kind:'clue',
+        { id:'simonne', label:'Simonne Évrard', x:0.415, y:0.420, type:'dialogue', kind:'clue',
           content:{ title:'Simonne Évrard',
             desc:"Marat's companion for three years. He declared her his wife privately, 'before the Supreme Being,' and the neighbours call her Citizeness Marat. She is twenty-nine, in black, and perfectly upright.",
             lines:[
@@ -1535,35 +1535,35 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'last_list', label:"Marat's Last List", x:0.47, y:0.60, type:'document', kind:'clue',
+        { id:'last_list', label:"Marat's Last List", x:0.565, y:0.620, type:'document', kind:'clue',
           content:{ title:"Marat's Last List",
             text:"A sheet of paper on the plank across the bath, in Marat's hurried hand, a little stained by water. A list of names:\n\nBarbaroux. Pétion. Buzot. Louvet. Guadet. Gorsas...\n\nThe deputies in Caen. She sat beside the bath and told them to him one by one, and he wrote them down. By her own account, when he had finished he said: 'Good. In a few days I will have them all guillotined in Paris.'\n\nThat was when she took out the knife.\n\nThe last thing Marat ever did was write down a list of names." } },
 
-        { id:'bath', label:'The Bath', x:0.50, y:0.72, type:'object', kind:'clue',
+        { id:'bath', label:'The Bath', x:0.510, y:0.800, type:'object', kind:'clue',
           content:{ title:'The Bath',
             text:"A copper bath shaped like a big slipper, so that a man can sit in it with only his head and shoulders showing. It has been emptied and scrubbed, and a sheet laid over it. A plank rests across the top as a desk.\n\nMarat had a skin disease that itched and burned all over his body, and the only relief was a medicinal bath. So he spent hours in it every day, with a cloth soaked in vinegar wrapped round his head. He wrote his newspaper in it, and received visitors in it.\n\nThat is where he was when she came in. He was writing. She sat on a stool beside the bath and told him about Caen." } },
 
-        { id:'corday_note', label:'Her Note', x:0.565, y:0.70, type:'document', kind:'clue',
+        { id:'corday_note', label:'Her Note', x:0.660, y:0.750, type:'document', kind:'clue',
           content:{ title:'Her Note',
             text:"On the wooden crate beside the bath, the note she sent up that morning to get in:\n\n'Citizen, I have arrived from Caen. Your love for your country makes me think you will want to know about the unhappy events in that part of the Republic. I will put you in a position to do France a great service.'\n\nShe carried a second note too, found on her later, saying that being so unhappy gave her the right to his kindness.\n\nMarat spent his life listening to informers. His newspaper begged readers every day to bring him the names of traitors." } },
 
-        { id:'heads_issue', label:'An Old Issue', x:0.635, y:0.36, type:'document', kind:'clue',
+        { id:'heads_issue', label:'An Old Issue', x:0.665, y:0.360, type:'document', kind:'clue',
           content:{ title:'An Old Issue of His Paper',
             text:"On a shelf, piles of old numbers of The Friend of the People, kept for reference. One from July 1790 is marked in the margin.\n\nIn it Marat wrote that if five or six hundred heads had been cut off a year earlier, the Revolution would now be safe and happy. In later issues the number grew. He asked for thousands, then tens of thousands.\n\nPeople who loved Marat said he only wrote that way to frighten the Revolution's enemies. People who hated him read every word as a promise.\n\nCharlotte Corday read his newspaper in Caen." } },
 
-        { id:'september_circular', label:'The September Letter', x:0.69, y:0.50, type:'document', kind:'clue',
+        { id:'september_circular', label:'The September Letter', x:0.795, y:0.300, type:'document', kind:'clue',
           content:{ title:'The September Letter',
             text:"Pinned above the writing desk, a printed letter Marat was proud of.\n\nIn September 1792, as Prussian armies marched toward Paris, crowds broke into the city's prisons and killed more than a thousand prisoners in four days: priests, soldiers, thieves, and some women and boys.\n\nWhile it was still going on, the surveillance committee of the Paris Commune, with Marat among its members, sent this letter to the towns of France. It called the killings an act of justice, and urged the rest of the country to do the same.\n\nFor many people in France, the September massacres were the moment the Revolution turned into something frightening. Many of them blamed one man above all." } },
 
-        { id:'science', label:'Marat the Scientist', x:0.745, y:0.33, type:'object', kind:'trivial',
+        { id:'science', label:'Marat the Scientist', x:0.762, y:0.480, type:'object', kind:'trivial',
           content:{ title:'Marat the Scientist',
             text:"A shelf of books and brass instruments: a prism, a lens, a small electrical machine. Before the Revolution Marat was a doctor, and he wrote books about fire, light and electricity. He badly wanted to be elected to the Academy of Sciences. The scientists there turned him down.\n\nHe never forgave them, least of all the great chemist Antoine Lavoisier, whom he attacked in print. Lavoisier also worked as a royal tax collector. In May 1794 he will be guillotined." } },
 
-        { id:'window_crowd', label:'The Street Below', x:0.81, y:0.36, type:'object', kind:'trivial',
+        { id:'window_crowd', label:'The Street Below', x:0.920, y:0.420, type:'object', kind:'trivial',
           content:{ title:'The Street Below',
             text:"Down in the rue des Cordeliers, a crowd that has not gone home all night. Women weeping. A man in a red cap swearing that Caen will burn for this. A boy selling Marat's last issue at double the price.\n\nThis is the quarter of printers, booksellers and surgeons. The School of Surgery is right across the street. The Cordeliers Club meets in the old convent church round the corner, and Danton lives just up the road." } },
 
-        { id:'commissioner', label:'The Police Commissioner', x:0.875, y:0.50, type:'dialogue', kind:'clue', noPoi:true,
+        { id:'commissioner', label:'The Police Commissioner', x:0.880, y:0.550, type:'dialogue', kind:'clue', noPoi:true,
           content:{ title:'The Police Commissioner',
             desc:"The police commissioner of the section, still in last night's clothes, finishing his report at Marat's dining table.",
             lines:[
@@ -1580,11 +1580,11 @@ const GAME_DATA = {
                 ] }
             ] } },
 
-        { id:'twenty_five_sous', label:'Twenty-Five Sous', x:0.86, y:0.74, type:'object', kind:'trivial',
+        { id:'twenty_five_sous', label:'Twenty-Five Sous', x:0.860, y:0.780, type:'object', kind:'trivial',
           content:{ title:'Twenty-Five Sous',
             text:"On the table, Simonne has laid out all the money that was found in the flat: a single paper banknote worth twenty-five sous. That is about the price of a few loaves of bread.\n\nMarat had plenty of enemies who called him bloodthirsty and mad. Nobody could ever show that he was rich. Whatever else he was, he died poor." } },
 
-        { id:'police_report', label:'The Police Report', x:0.925, y:0.73, type:'document', kind:'clue',
+        { id:'police_report', label:'The Police Report', x:0.915, y:0.740, type:'document', kind:'clue',
           content:{ title:'The Police Report',
             text:"The commissioner's report of the arrest, written that night.\n\n'Asked if she had any accomplices: replied that she had none, and that she alone had made the plan.'\n\n'Asked how long she had had this plan: replied, since the 31st of May, when the representatives of the people were arrested.'\n\n'Asked whether anyone had advised her to do it: replied that nobody had, and that she was quite capable of having her own ideas.'" } }
       ]
