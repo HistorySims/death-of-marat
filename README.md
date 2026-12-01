@@ -45,7 +45,7 @@ Open `index.html` in a browser to play. Everything runs locally, with no server 
 - **Road to Normandy:** talk to the hostess at the Palais-Royal (she mentions the Caen coach), then go back to Gaspard.
 - **Barbaroux's letter:** talk to Lauze de Perret at the Convention, then go back to Gaspard. He puts the letter on the Committee's table.
 - **Corday's trunk:** talk to the hostess. The trunk then appears at the Committee.
-- **Nightfall needs:** Simonne (Marat's rooms), the cutler (Palais-Royal), Maubert's speech (Convention), Jean-Baptiste Hue (Vernon), and Corday (Abbaye).
+- **Nightfall needs:** Simonne (Marat's rooms), the cutler (Palais-Royal), Maubert's speech (Convention), the letter about you (Gaspard's desk at the Committee, after the speech), the Place de la Révolution (on the map), Jean-Baptiste Hue (Vernon), and Corday (Abbaye).
 - **Filing the report needs:** Corday, and the report already written (the Committee by night).
 
 ## How the mystery unfolds

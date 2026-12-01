@@ -1238,7 +1238,8 @@ const GAME_DATA = {
               "A word of advice, since you're new here. Drag left and right to look around the room. Anything that catches your eye, click it: people, papers, things on the table. Whatever you learn goes into your dossier.",
               "The gold lights are people and evidence. Those matter. The pale blue ones are just Paris, the way things are now. Read them if you're curious, skip them if you're in a hurry.",
               "When they're done with you, you'll go out into the city. You can come and go as you please: back here, across the river, wherever the trail takes you. People remember more the second time you ask them, and things turn up while you're away.",
-              "And don't say 'Monsieur' in here. It's 'Citizen' for everyone now. A man who still says 'Monsieur' gets written down."
+              "And don't say 'Monsieur' in here. It's 'Citizen' for everyone now. A man who still says 'Monsieur' gets written down.",
+              "One more thing. Keep your security card on you. The section patrols are stopping people in the street, and a man without one spends the night in a guardhouse while somebody decides what he is."
             ] } },
 
         { id:'denouncers', label:'The Bench by the Door', x:0.180, y:0.620, type:'object', kind:'ambiance',
@@ -1285,6 +1286,13 @@ const GAME_DATA = {
                   "His papers were sealed and brought here this morning, on the Convention's orders. The letter's among them.",
                   "I've put it on the table for you. Don't tell anyone I'm helpful. It's bad for my reputation."
                 ] },
+              { id:'gaspard_denounced', requires:['denunciation'],
+                q:"You ask Gaspard about the letter on his desk.",
+                lines:[
+                  "Did I leave that out? How careless of me.",
+                  "Every name in this building has a file, citizen. Yours was very thin when you arrived. It is a little thicker now.",
+                  "Letters like that cost nothing to write. They stay in the drawer until somebody needs them."
+                ] },
               { id:'gaspard_rostrum', requires:['maubert_rostrum'], kind:'clue', title:"Gaspard Says Nothing",
                 q:"You tell him Maubert announced your findings to the Convention before you had found anything.",
                 lines:[
@@ -1293,6 +1301,10 @@ const GAME_DATA = {
                   "The Committee is very busy, citizen. Sometimes it gets ahead of itself."
                 ] }
             ] } },
+
+        { id:'denunciation', label:'A Letter About You', x:0.345, y:0.525, type:'document', kind:'clue', requires:['maubert_rostrum'],
+          content:{ title:'A Letter About You',
+            text:"A folded letter on Gaspard's desk, left face up where you can't miss it. It came in this morning with the others from the bench by the door.\n\n'To the Committee of General Security. Citizens, beware of the man of law Morel, whom you have charged with the inquiry into the murder of Marat. Last winter he defended the Girondin printer Ribault, and the Girondin papers praised him for it. His father stamped papers for the tyrant at the Châtelet for thirty years. Watch whom he protects. A good patriot of the Théâtre-Français section.'\n\nThere is no signature. In the margin, in Maubert's heavy hand: 'Keep. M.'\n\nThey haven't thrown it away. They have filed it." } },
 
         { id:'barbaroux_letter', label:"Barbaroux's Letter", x:0.400, y:0.720, type:'document', kind:'clue', requires:['gaspard_seized'],
           content:{ title:"Barbaroux's Letter",
@@ -1327,6 +1339,7 @@ const GAME_DATA = {
               "Her name is Corday. She comes straight from Caen, where the traitor deputies ran in June, and where they are raising an army against Paris. She went to their headquarters there. On Friday a Girondin deputy called on her at her hotel. On Saturday she killed Marat, on the very day their army marched. Do you think that is a coincidence? I do not.",
               "I want the whole thread. Who sent her, who paid her, who hid her, who helped her. The Tribunal tries her on the morning of the 17th. Give me your report before then.",
               "Why you? Because you're honest, and everybody knows it. Even the Girondin papers praised you last winter, when you got that printer off. When you find the truth, nobody in Caen or Bordeaux will be able to call it Jacobin lies.",
+              "And your father kept the King's seals at the Châtelet for thirty years, I hear. Nobody holds that against him. Do good work, citizen, and nobody ever will.",
               { narr:"He grips your shoulder." },
               "Find them, citizen. For him."
             ],
@@ -1366,6 +1379,7 @@ const GAME_DATA = {
               "Citizen Morel. I have read about you. The printer Ribault, last February. You won on the evidence, they say.",
               "Then look at the evidence. She comes from Caen, where Barbaroux, Pétion and Buzot have set up their little government in the old Intendance. She went there to see Barbaroux, more than once. She says so herself.",
               "She came to Paris with a letter from Barbaroux in her pocket and a parcel of Girondin pamphlets, and called at once on a Girondin deputy, Lauze de Perret. And she struck on the very day the Norman army marched on Paris.",
+              "This morning the Tribunal sent two forgers of paper money to the Place de la Révolution. It is not a court that takes long over its work, citizen, and it does not like to be kept waiting.",
               "I have been a prosecutor for a long time, citizen. I know a conspiracy when I see one. Find me the threads, and on the 17th I will tie them together in front of a jury."
             ],
             topics:[
@@ -1410,11 +1424,13 @@ const GAME_DATA = {
         { id:'cordeliers_church', label:"Marat's Funeral", x:0.240, y:0.500, type:'object', kind:'ambiance', showLabel:true,
           goto:'cordeliers_night', gotoText:'Go to the Funeral at Nightfall',
           gotoNote:"Once night falls, the inquiry in the city is over. Make sure you have seen everything you need first.",
-          gotoRequires:['simonne', 'cutler', 'maubert_rostrum', 'jb_hue', 'corday'],
+          gotoRequires:['simonne', 'cutler', 'maubert_rostrum', 'denunciation', 'place_revolution', 'jb_hue', 'corday'],
           gotoLocked:{
             simonne:"You have not yet been to the scene of the crime, in the rue des Cordeliers.",
             cutler:"You have not yet found the man who sold her the knife.",
             maubert_rostrum:"You have not yet been to the Convention.",
+            denunciation:"Gaspard has left something on his desk at the Committee that you should read.",
+            place_revolution:"You have not yet looked toward the Place de la Révolution, beyond the Tuileries.",
             jb_hue:"You have not yet followed her trail back toward Caen.",
             corday:"You have not yet spoken to the prisoner herself."
           },
@@ -1444,6 +1460,10 @@ const GAME_DATA = {
         { id:'pont_neuf', label:'The Pont-Neuf', x:0.600, y:0.480, type:'object', kind:'trivial',
           content:{ title:'The Pont-Neuf',
             text:"Where the river meets the tip of the island, the Pont-Neuf: the 'New Bridge,' which is in fact the oldest bridge in Paris. It is always crowded with hawkers, tooth-pullers, singers and pickpockets.\n\nIn the middle of it stood a bronze statue of King Henri IV on horseback. Last August a crowd pulled it down, and it was melted for cannon. The empty pedestal is still there." } },
+
+        { id:'place_revolution', label:'The Place de la Révolution', x:0.605, y:0.210, type:'object', kind:'clue',
+          content:{ title:'The Place de la Révolution',
+            text:"Far off beyond the Tuileries garden, where the city starts to thin out, lies a great open square: the Place de la Révolution. Until last year it was called the Place Louis XV.\n\nThe guillotine stands there now. King Louis XVI died on it in January. Every so often an open cart, a tumbril, carries the people the Revolutionary Tribunal has condemned along the rue Saint-Honoré to the square, and crowds come out to watch them pass.\n\nThis summer the carts come a few times a month. A year from now they will come every afternoon. On the 17th, whatever your report says, one of them will carry Charlotte Corday." } },
 
         { id:'go_vernon', label:'The Road to Normandy', x:0.520, y:0.180, type:'navigation', goto:'vernon', requires:['post_order'],
           lockedTitle:'The Road to Normandy',
@@ -1619,6 +1639,7 @@ const GAME_DATA = {
             desc:"A barefoot girl of twelve with a bag of newspapers, who shouts the headlines louder than any of the grown men.",
             lines:[
               "Marat is dead! The Friend of the People murdered in his bath! Two sous! Paper, citizen?",
+              "Yesterday it was 'Two more condemned by the Tribunal!' and the day before it was a general. You can hear the carts go by on the rue Saint-Honoré. Everybody stops talking until they've passed.",
               "I can't read them. I don't need to. The printer tells me what's on the front and I shout it. I've cried every paper in Paris, and his were the best. People used to stop in the street to listen.",
               "Bread's three sous a pound, if the baker has any left by noon. My mother says the paper money's worth less every week, and that's why there's never enough.",
               "Are they going to kill her? Everybody says they are."
@@ -2171,7 +2192,7 @@ const GAME_DATA = {
             desc:"Maubert finds you in the crowd and steers you behind a pillar, one heavy arm round your shoulders, as if you were old friends.",
             lines:[
               "Tomorrow, seven o'clock, at the Committee. Bring the report. The Convention has already heard what you found. Don't make liars of us, Morel. That would be bad for everybody.",
-              "Your father was a notary at the Châtelet, wasn't he? The King's own court. Thirty years stamping the King's papers. Nobody holds that against him, of course. Not yet.",
+              "Your father. Thirty years stamping the King's papers at the Châtelet. I told you nobody holds that against him. That is still true. For now.",
               "And that little sister of yours, over there with the women in red caps. She speaks very loudly, doesn't she? Clubs of women. The Committee has been reading their speeches. Some people think they go too far.",
               { narr:"He pats your cheek, twice, and is gone." }
             ] } },
@@ -2275,7 +2296,7 @@ const GAME_DATA = {
   intro: {
     kicker: 'Paris, 13 July 1793',
     title:  'The Friend of the People',
-    text: "At seven o'clock this evening, a young woman from Normandy talked her way into the rooms of Jean-Paul Marat: deputy of the National Convention, journalist, and the man the poor of Paris call the Friend of the People. She found him working in his medicinal bath. She sat down beside him, told him the names of the enemies he wanted, and stabbed him with a kitchen knife.\n\nFrance is at war with half of Europe, and half of France is in revolt against Paris. Tonight the whole city wants to know who sent her.\n\nYou are Citizen Morel, a man of law, known for your honesty. A little before dawn, a gendarme knocks at your door. The Committee of General Security wants to see you.",
+    text: "At seven o'clock this evening, a young woman from Normandy talked her way into the rooms of Jean-Paul Marat: deputy of the National Convention, journalist, and the man the poor of Paris call the Friend of the People. She found him working in his medicinal bath. She sat down beside him, told him the names of the enemies he wanted, and stabbed him with a kitchen knife.\n\nFrance is at war with half of Europe, and half of France is in revolt against Paris. In the city, the Revolutionary Tribunal sits every day, and the guillotine stands in the Place de la Révolution, where the King died in January. Neighbours denounce neighbours. People who ask the wrong questions are noticed.\n\nTonight the whole city wants to know who sent her.\n\nYou are Citizen Morel, a man of law, known for your honesty. A little before dawn, a gendarme knocks at your door. The Committee of General Security wants to see you.",
     button: 'Answer the Door'
   },
 
@@ -2502,6 +2523,8 @@ const GAME_DATA = {
       the_list:"The arrest list existed long before the murder. The murder was only a reason to finish it.",
       fouquier_note:"You were chosen because the provinces would believe you.",
       witness_statement:"The witness's words were written for her, in the Committee's own phrases.",
+      place_revolution:"The guillotine was already at work in July 1793. Within a year it would be working every day.",
+      denunciation:"Anyone could be denounced, and the Committee kept every letter in case it was useful. Including the one about you.",
       warrants:"Arrests were signed before anyone knew whom they were for.",
       stove:"The villain was chosen to fit whoever they wanted to put on trial.",
       maubert_funeral:"When persuasion ran out, they threatened your family.",
@@ -2521,9 +2544,11 @@ const GAME_DATA = {
       { title:'The Girondins Knew Nothing', text:"The deputies in Caen and their friends in Paris had no idea what she meant to do, and her act ruined them.",
         ids:['duperret','barbaroux_letter','fauchet','agathe','jb_hue','caen_letters','gunner','corday_perret','corday_fauchet','duperret_corday','commissioner_fauchet','simonne_fan'] },
       { title:'Real Reasons to Worry', text:"A Republic at war on every frontier and in revolt at home, where deputies really had been murdered for their votes.",
-        ids:['map_france','lepeletier','proclamation','register','muster_roll'] },
+        ids:['map_france','lepeletier','proclamation','muster_roll'] },
+      { title:'The Terror Takes Shape', text:"A guillotine in the city's great square, prisons filling, warrants signed in advance, and letters denouncing anyone who asks the wrong questions, including you.",
+        ids:['place_revolution','register','warrants','denunciation'] },
       { title:'How a Plot Is Made', text:"A commission that assumed the answer, a speech before the evidence, a coached witness, and a report written before you were hired.",
-        ids:['commission','maubert','fouquier','gaspard','chauveau','maubert_rostrum','decree_perret','maubert_after_speech','maubert_after_vernon','maubert_after_corday','fouquier_witness','moulin_doubt','agathe_name','gaspard_rostrum','corday_others','gaspard_night','prewritten_report','the_list','fouquier_note','witness_statement','warrants','stove','maubert_funeral','gaspard_funeral'] },
+        ids:['commission','maubert','fouquier','gaspard','chauveau','maubert_rostrum','decree_perret','maubert_after_speech','maubert_after_vernon','maubert_after_corday','fouquier_witness','moulin_doubt','agathe_name','gaspard_rostrum','corday_others','gaspard_night','prewritten_report','the_list','fouquier_note','witness_statement','stove','maubert_funeral','gaspard_funeral'] },
       { title:'How a Martyr Is Made', text:"A bath, a bier, a painting, and a note that Marat never wrote.",
         ids:['bath','bier','bath_display','david','margot','simonne_list'] }
     ]
